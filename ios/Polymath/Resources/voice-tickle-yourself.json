@@ -1,0 +1,833 @@
+{
+ "voice": "af_heart",
+ "duration": 53.4,
+ "beats": [
+  0.0,
+  13.47,
+  23.68,
+  37.23
+ ],
+ "words": [
+  {
+   "text": "Why",
+   "start": 0.28,
+   "end": 0.49
+  },
+  {
+   "text": "can't",
+   "start": 0.49,
+   "end": 0.75
+  },
+  {
+   "text": "you",
+   "start": 0.75,
+   "end": 0.88
+  },
+  {
+   "text": "tickle",
+   "start": 0.88,
+   "end": 1.11
+  },
+  {
+   "text": "yourself?",
+   "start": 1.11,
+   "end": 1.98
+  },
+  {
+   "text": "When",
+   "start": 1.98,
+   "end": 2.11
+  },
+  {
+   "text": "a",
+   "start": 2.11,
+   "end": 2.17
+  },
+  {
+   "text": "friend",
+   "start": 2.17,
+   "end": 2.51
+  },
+  {
+   "text": "tickles",
+   "start": 2.51,
+   "end": 2.84
+  },
+  {
+   "text": "your",
+   "start": 2.84,
+   "end": 2.95
+  },
+  {
+   "text": "palm,",
+   "start": 2.95,
+   "end": 3.45
+  },
+  {
+   "text": "you",
+   "start": 3.45,
+   "end": 3.58
+  },
+  {
+   "text": "can't",
+   "start": 3.58,
+   "end": 3.85
+  },
+  {
+   "text": "bear",
+   "start": 3.85,
+   "end": 4.08
+  },
+  {
+   "text": "it.",
+   "start": 4.08,
+   "end": 4.66
+  },
+  {
+   "text": "Do",
+   "start": 4.66,
+   "end": 4.79
+  },
+  {
+   "text": "the",
+   "start": 4.79,
+   "end": 4.91
+  },
+  {
+   "text": "same",
+   "start": 4.91,
+   "end": 5.25
+  },
+  {
+   "text": "thing",
+   "start": 5.25,
+   "end": 5.47
+  },
+  {
+   "text": "with",
+   "start": 5.47,
+   "end": 5.61
+  },
+  {
+   "text": "your",
+   "start": 5.61,
+   "end": 5.75
+  },
+  {
+   "text": "own",
+   "start": 5.75,
+   "end": 6.01
+  },
+  {
+   "text": "finger,",
+   "start": 6.01,
+   "end": 6.58
+  },
+  {
+   "text": "and",
+   "start": 6.58,
+   "end": 6.69
+  },
+  {
+   "text": "it",
+   "start": 6.69,
+   "end": 6.78
+  },
+  {
+   "text": "hardly",
+   "start": 6.78,
+   "end": 7.15
+  },
+  {
+   "text": "tickles",
+   "start": 7.15,
+   "end": 7.47
+  },
+  {
+   "text": "at",
+   "start": 7.47,
+   "end": 7.58
+  },
+  {
+   "text": "all.",
+   "start": 7.58,
+   "end": 8.36
+  },
+  {
+   "text": "Your",
+   "start": 8.36,
+   "end": 8.6
+  },
+  {
+   "text": "skin",
+   "start": 8.6,
+   "end": 8.97
+  },
+  {
+   "text": "is",
+   "start": 8.97,
+   "end": 9.14
+  },
+  {
+   "text": "touched",
+   "start": 9.14,
+   "end": 9.54
+  },
+  {
+   "text": "in",
+   "start": 9.54,
+   "end": 9.61
+  },
+  {
+   "text": "the",
+   "start": 9.61,
+   "end": 9.71
+  },
+  {
+   "text": "same",
+   "start": 9.71,
+   "end": 10.05
+  },
+  {
+   "text": "way",
+   "start": 10.05,
+   "end": 10.25
+  },
+  {
+   "text": "both",
+   "start": 10.25,
+   "end": 10.53
+  },
+  {
+   "text": "times.",
+   "start": 10.53,
+   "end": 11.32
+  },
+  {
+   "text": "So",
+   "start": 11.32,
+   "end": 11.53
+  },
+  {
+   "text": "what",
+   "start": 11.53,
+   "end": 11.74
+  },
+  {
+   "text": "changes?",
+   "start": 11.74,
+   "end": 12.78
+  },
+  {
+   "text": "When",
+   "start": 13.72,
+   "end": 13.84
+  },
+  {
+   "text": "you",
+   "start": 13.84,
+   "end": 13.92
+  },
+  {
+   "text": "move,",
+   "start": 13.92,
+   "end": 14.38
+  },
+  {
+   "text": "a",
+   "start": 14.38,
+   "end": 14.49
+  },
+  {
+   "text": "part",
+   "start": 14.49,
+   "end": 14.79
+  },
+  {
+   "text": "at",
+   "start": 14.79,
+   "end": 14.86
+  },
+  {
+   "text": "the",
+   "start": 14.86,
+   "end": 14.95
+  },
+  {
+   "text": "back",
+   "start": 14.95,
+   "end": 15.19
+  },
+  {
+   "text": "of",
+   "start": 15.19,
+   "end": 15.26
+  },
+  {
+   "text": "your",
+   "start": 15.26,
+   "end": 15.38
+  },
+  {
+   "text": "brain",
+   "start": 15.38,
+   "end": 15.7
+  },
+  {
+   "text": "guesses",
+   "start": 15.7,
+   "end": 16.15
+  },
+  {
+   "text": "what",
+   "start": 16.15,
+   "end": 16.29
+  },
+  {
+   "text": "you're",
+   "start": 16.29,
+   "end": 16.39
+  },
+  {
+   "text": "about",
+   "start": 16.39,
+   "end": 16.68
+  },
+  {
+   "text": "to",
+   "start": 16.68,
+   "end": 16.81
+  },
+  {
+   "text": "feel.",
+   "start": 16.81,
+   "end": 17.65
+  },
+  {
+   "text": "It",
+   "start": 17.65,
+   "end": 17.82
+  },
+  {
+   "text": "knows",
+   "start": 17.82,
+   "end": 18.06
+  },
+  {
+   "text": "your",
+   "start": 18.06,
+   "end": 18.21
+  },
+  {
+   "text": "finger",
+   "start": 18.21,
+   "end": 18.55
+  },
+  {
+   "text": "is",
+   "start": 18.55,
+   "end": 18.7
+  },
+  {
+   "text": "coming,",
+   "start": 18.7,
+   "end": 19.27
+  },
+  {
+   "text": "where",
+   "start": 19.27,
+   "end": 19.48
+  },
+  {
+   "text": "it",
+   "start": 19.48,
+   "end": 19.56
+  },
+  {
+   "text": "will",
+   "start": 19.56,
+   "end": 19.73
+  },
+  {
+   "text": "land,",
+   "start": 19.73,
+   "end": 20.31
+  },
+  {
+   "text": "and",
+   "start": 20.31,
+   "end": 20.48
+  },
+  {
+   "text": "when.",
+   "start": 20.48,
+   "end": 21.29
+  },
+  {
+   "text": "What",
+   "start": 21.29,
+   "end": 21.44
+  },
+  {
+   "text": "does",
+   "start": 21.44,
+   "end": 21.56
+  },
+  {
+   "text": "it",
+   "start": 21.56,
+   "end": 21.65
+  },
+  {
+   "text": "do",
+   "start": 21.65,
+   "end": 21.82
+  },
+  {
+   "text": "with",
+   "start": 21.82,
+   "end": 21.98
+  },
+  {
+   "text": "that",
+   "start": 21.98,
+   "end": 22.2
+  },
+  {
+   "text": "guess?",
+   "start": 22.2,
+   "end": 22.98
+  },
+  {
+   "text": "If",
+   "start": 23.93,
+   "end": 24.06
+  },
+  {
+   "text": "the",
+   "start": 24.06,
+   "end": 24.16
+  },
+  {
+   "text": "touch",
+   "start": 24.16,
+   "end": 24.5
+  },
+  {
+   "text": "matches",
+   "start": 24.5,
+   "end": 24.93
+  },
+  {
+   "text": "the",
+   "start": 24.93,
+   "end": 25.03
+  },
+  {
+   "text": "guess,",
+   "start": 25.03,
+   "end": 25.53
+  },
+  {
+   "text": "your",
+   "start": 25.53,
+   "end": 25.7
+  },
+  {
+   "text": "brain",
+   "start": 25.7,
+   "end": 26.06
+  },
+  {
+   "text": "turns",
+   "start": 26.06,
+   "end": 26.44
+  },
+  {
+   "text": "the",
+   "start": 26.44,
+   "end": 26.53
+  },
+  {
+   "text": "feeling",
+   "start": 26.53,
+   "end": 26.88
+  },
+  {
+   "text": "down.",
+   "start": 26.88,
+   "end": 27.7
+  },
+  {
+   "text": "That",
+   "start": 27.7,
+   "end": 28.02
+  },
+  {
+   "text": "leaves",
+   "start": 28.02,
+   "end": 28.36
+  },
+  {
+   "text": "room",
+   "start": 28.36,
+   "end": 28.68
+  },
+  {
+   "text": "to",
+   "start": 28.68,
+   "end": 28.8
+  },
+  {
+   "text": "notice",
+   "start": 28.8,
+   "end": 29.15
+  },
+  {
+   "text": "things",
+   "start": 29.15,
+   "end": 29.45
+  },
+  {
+   "text": "you",
+   "start": 29.45,
+   "end": 29.55
+  },
+  {
+   "text": "didn't",
+   "start": 29.55,
+   "end": 29.76
+  },
+  {
+   "text": "expect.",
+   "start": 29.76,
+   "end": 30.79
+  },
+  {
+   "text": "A",
+   "start": 30.79,
+   "end": 30.91
+  },
+  {
+   "text": "friend's",
+   "start": 30.91,
+   "end": 31.3
+  },
+  {
+   "text": "finger",
+   "start": 31.3,
+   "end": 31.7
+  },
+  {
+   "text": "is",
+   "start": 31.7,
+   "end": 31.81
+  },
+  {
+   "text": "a",
+   "start": 31.81,
+   "end": 31.88
+  },
+  {
+   "text": "surprise,",
+   "start": 31.88,
+   "end": 32.75
+  },
+  {
+   "text": "so",
+   "start": 32.75,
+   "end": 32.92
+  },
+  {
+   "text": "you",
+   "start": 32.92,
+   "end": 33.1
+  },
+  {
+   "text": "feel",
+   "start": 33.1,
+   "end": 33.31
+  },
+  {
+   "text": "it",
+   "start": 33.31,
+   "end": 33.4
+  },
+  {
+   "text": "at",
+   "start": 33.4,
+   "end": 33.56
+  },
+  {
+   "text": "full",
+   "start": 33.56,
+   "end": 33.81
+  },
+  {
+   "text": "strength.",
+   "start": 33.81,
+   "end": 34.71
+  },
+  {
+   "text": "Can",
+   "start": 34.71,
+   "end": 34.88
+  },
+  {
+   "text": "you",
+   "start": 34.88,
+   "end": 35.02
+  },
+  {
+   "text": "fool",
+   "start": 35.02,
+   "end": 35.33
+  },
+  {
+   "text": "your",
+   "start": 35.33,
+   "end": 35.45
+  },
+  {
+   "text": "own",
+   "start": 35.45,
+   "end": 35.65
+  },
+  {
+   "text": "brain?",
+   "start": 35.65,
+   "end": 36.52
+  },
+  {
+   "text": "Scientists",
+   "start": 37.55,
+   "end": 38.19
+  },
+  {
+   "text": "built",
+   "start": 38.19,
+   "end": 38.48
+  },
+  {
+   "text": "a",
+   "start": 38.48,
+   "end": 38.59
+  },
+  {
+   "text": "robot",
+   "start": 38.59,
+   "end": 39.05
+  },
+  {
+   "text": "that",
+   "start": 39.05,
+   "end": 39.18
+  },
+  {
+   "text": "copied",
+   "start": 39.18,
+   "end": 39.52
+  },
+  {
+   "text": "people's",
+   "start": 39.52,
+   "end": 39.95
+  },
+  {
+   "text": "hands",
+   "start": 39.95,
+   "end": 40.44
+  },
+  {
+   "text": "and",
+   "start": 40.44,
+   "end": 40.61
+  },
+  {
+   "text": "stroked",
+   "start": 40.61,
+   "end": 40.98
+  },
+  {
+   "text": "their",
+   "start": 40.98,
+   "end": 41.15
+  },
+  {
+   "text": "palms.",
+   "start": 41.15,
+   "end": 42.18
+  },
+  {
+   "text": "With",
+   "start": 42.18,
+   "end": 42.38
+  },
+  {
+   "text": "no",
+   "start": 42.38,
+   "end": 42.55
+  },
+  {
+   "text": "delay,",
+   "start": 42.55,
+   "end": 43.21
+  },
+  {
+   "text": "it",
+   "start": 43.21,
+   "end": 43.35
+  },
+  {
+   "text": "hardly",
+   "start": 43.35,
+   "end": 43.73
+  },
+  {
+   "text": "tickled.",
+   "start": 43.73,
+   "end": 44.7
+  },
+  {
+   "text": "When",
+   "start": 44.7,
+   "end": 44.84
+  },
+  {
+   "text": "the",
+   "start": 44.84,
+   "end": 44.93
+  },
+  {
+   "text": "robot",
+   "start": 44.93,
+   "end": 45.39
+  },
+  {
+   "text": "lagged",
+   "start": 45.39,
+   "end": 45.85
+  },
+  {
+   "text": "by",
+   "start": 45.85,
+   "end": 46.03
+  },
+  {
+   "text": "a",
+   "start": 46.03,
+   "end": 46.12
+  },
+  {
+   "text": "fraction",
+   "start": 46.12,
+   "end": 46.51
+  },
+  {
+   "text": "of",
+   "start": 46.51,
+   "end": 46.59
+  },
+  {
+   "text": "a",
+   "start": 46.59,
+   "end": 46.65
+  },
+  {
+   "text": "second,",
+   "start": 46.65,
+   "end": 47.33
+  },
+  {
+   "text": "the",
+   "start": 47.33,
+   "end": 47.46
+  },
+  {
+   "text": "guess",
+   "start": 47.46,
+   "end": 47.78
+  },
+  {
+   "text": "was",
+   "start": 47.78,
+   "end": 47.96
+  },
+  {
+   "text": "wrong,",
+   "start": 47.96,
+   "end": 48.55
+  },
+  {
+   "text": "and",
+   "start": 48.55,
+   "end": 48.66
+  },
+  {
+   "text": "it",
+   "start": 48.66,
+   "end": 48.79
+  },
+  {
+   "text": "tickled",
+   "start": 48.79,
+   "end": 49.15
+  },
+  {
+   "text": "more.",
+   "start": 49.15,
+   "end": 50.04
+  },
+  {
+   "text": "You",
+   "start": 50.04,
+   "end": 50.2
+  },
+  {
+   "text": "can't",
+   "start": 50.2,
+   "end": 50.48
+  },
+  {
+   "text": "tickle",
+   "start": 50.48,
+   "end": 50.76
+  },
+  {
+   "text": "yourself,",
+   "start": 50.76,
+   "end": 51.33
+  },
+  {
+   "text": "because",
+   "start": 51.33,
+   "end": 51.62
+  },
+  {
+   "text": "you",
+   "start": 51.62,
+   "end": 51.75
+  },
+  {
+   "text": "can't",
+   "start": 51.75,
+   "end": 52.03
+  },
+  {
+   "text": "surprise",
+   "start": 52.03,
+   "end": 52.41
+  },
+  {
+   "text": "yourself.",
+   "start": 52.41,
+   "end": 53.3
+  }
+ ],
+ "keys": [
+  [],
+  [],
+  [],
+  []
+ ]
+}

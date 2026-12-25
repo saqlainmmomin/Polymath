@@ -1,0 +1,62 @@
+{
+  "id": "bridge-gaps",
+  "title": "Why do bridges have gaps in them?",
+  "kind": "full",
+  "theme": "cities",
+  "style": "blueprint",
+  "cards": [
+    {
+      "type": "card",
+      "title": "That bump under the car is a gap",
+      "text": "You know the bump you feel as a car drives on to a bridge? That's a gap in the road, often with metal teeth across it. It's there on purpose.",
+      "hook": "Why would you build a bridge with a gap?",
+      "visual": {
+        "type": "diagram",
+        "notes": [],
+        "labels": []
+      }
+    },
+    {
+      "type": "card",
+      "title": "A bridge gets longer on a hot day",
+      "text": "Because the bridge changes size. Everything is made of atoms, and they never stop jiggling. Heat makes them jiggle harder and push each other further apart. So the whole bridge gets longer.",
+      "hook": "How much longer?",
+      "visual": {
+        "type": "diagram",
+        "notes": [],
+        "labels": []
+      }
+    },
+    {
+      "type": "card",
+      "title": "A long bridge can grow by most of a metre",
+      "text": "Take the Golden Gate Bridge, where the main part is over a kilometre long. Between a freezing day and a very hot one, that much steel can grow about 80 centimetres. That's the width of a door.",
+      "hook": "What if there were no gap?",
+      "visual": {
+        "type": "diagram",
+        "notes": [],
+        "labels": []
+      }
+    },
+    {
+      "type": "card",
+      "title": "With no gap, the bridge would crush itself",
+      "text": "The bridge would have nowhere to grow. It would push against its ends until something bent or cracked. So engineers leave a gap, and rest the bridge on parts that slide or roll.",
+      "takeaway": "The gap is room for the bridge to grow.",
+      "visual": {
+        "type": "diagram",
+        "notes": [],
+        "labels": []
+      }
+    },
+    {
+      "type": "more",
+      "links": [
+        "tower-crane",
+        "cold-phone",
+        "train-turn"
+      ],
+      "note": "The Eiffel Tower does the same thing upwards. In the summer heat it stands a few centimetres taller than in winter."
+    }
+  ]
+}

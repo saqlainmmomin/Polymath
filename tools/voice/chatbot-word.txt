@@ -1,0 +1,7 @@
+How does a chatbot choose its next word? Ask a chatbot a question, and it seems to have the whole answer ready. But it writes one small piece at a time, usually a word or part of a word. How does it pick each piece?
+
+Say it has written, the cat sat on the. It looks at the words so far, and gives every word it knows a chance of coming next. Mat gets a big chance. Banana gets almost none. Where do those chances come from?
+
+From practice. It was shown a huge amount of writing, and had to guess each next word. Every wrong guess changed its settings a tiny bit. After billions of guesses, it got very good. So does it always pick the top word?
+
+Not always. It's like spinning a wheel where likely words get bigger slices. It adds the word it lands on, and starts again. That's why the same question can get different answers. A chatbot keeps asking itself what probably comes next.

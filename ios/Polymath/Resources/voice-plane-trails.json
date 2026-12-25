@@ -1,0 +1,933 @@
+{
+ "voice": "af_heart",
+ "duration": 58.92,
+ "beats": [
+  0.0,
+  14.18,
+  28.62,
+  44.95
+ ],
+ "words": [
+  {
+   "text": "Why",
+   "start": 0.3,
+   "end": 0.5
+  },
+  {
+   "text": "do",
+   "start": 0.5,
+   "end": 0.66
+  },
+  {
+   "text": "planes",
+   "start": 0.66,
+   "end": 1.12
+  },
+  {
+   "text": "leave",
+   "start": 1.12,
+   "end": 1.4
+  },
+  {
+   "text": "white",
+   "start": 1.4,
+   "end": 1.62
+  },
+  {
+   "text": "lines",
+   "start": 1.62,
+   "end": 1.94
+  },
+  {
+   "text": "in",
+   "start": 1.94,
+   "end": 2.01
+  },
+  {
+   "text": "the",
+   "start": 2.01,
+   "end": 2.1
+  },
+  {
+   "text": "sky?",
+   "start": 2.1,
+   "end": 2.95
+  },
+  {
+   "text": "The",
+   "start": 2.95,
+   "end": 3.09
+  },
+  {
+   "text": "white",
+   "start": 3.09,
+   "end": 3.4
+  },
+  {
+   "text": "line",
+   "start": 3.4,
+   "end": 3.75
+  },
+  {
+   "text": "behind",
+   "start": 3.75,
+   "end": 4.09
+  },
+  {
+   "text": "a",
+   "start": 4.09,
+   "end": 4.15
+  },
+  {
+   "text": "plane",
+   "start": 4.15,
+   "end": 4.5
+  },
+  {
+   "text": "looks",
+   "start": 4.5,
+   "end": 4.75
+  },
+  {
+   "text": "like",
+   "start": 4.75,
+   "end": 4.97
+  },
+  {
+   "text": "smoke.",
+   "start": 4.97,
+   "end": 5.83
+  },
+  {
+   "text": "But",
+   "start": 5.83,
+   "end": 5.97
+  },
+  {
+   "text": "look",
+   "start": 5.97,
+   "end": 6.17
+  },
+  {
+   "text": "closely,",
+   "start": 6.17,
+   "end": 7.08
+  },
+  {
+   "text": "and",
+   "start": 7.08,
+   "end": 7.19
+  },
+  {
+   "text": "there's",
+   "start": 7.19,
+   "end": 7.39
+  },
+  {
+   "text": "often",
+   "start": 7.39,
+   "end": 7.69
+  },
+  {
+   "text": "a",
+   "start": 7.69,
+   "end": 7.75
+  },
+  {
+   "text": "gap",
+   "start": 7.75,
+   "end": 8.09
+  },
+  {
+   "text": "right",
+   "start": 8.09,
+   "end": 8.3
+  },
+  {
+   "text": "behind",
+   "start": 8.3,
+   "end": 8.69
+  },
+  {
+   "text": "the",
+   "start": 8.69,
+   "end": 8.78
+  },
+  {
+   "text": "engine,",
+   "start": 8.78,
+   "end": 9.47
+  },
+  {
+   "text": "where",
+   "start": 9.47,
+   "end": 9.62
+  },
+  {
+   "text": "you",
+   "start": 9.62,
+   "end": 9.76
+  },
+  {
+   "text": "can't",
+   "start": 9.76,
+   "end": 10.05
+  },
+  {
+   "text": "see",
+   "start": 10.05,
+   "end": 10.25
+  },
+  {
+   "text": "anything",
+   "start": 10.25,
+   "end": 10.57
+  },
+  {
+   "text": "at",
+   "start": 10.57,
+   "end": 10.68
+  },
+  {
+   "text": "all.",
+   "start": 10.68,
+   "end": 11.49
+  },
+  {
+   "text": "So",
+   "start": 11.49,
+   "end": 11.88
+  },
+  {
+   "text": "what",
+   "start": 11.88,
+   "end": 12.07
+  },
+  {
+   "text": "is",
+   "start": 12.07,
+   "end": 12.22
+  },
+  {
+   "text": "the",
+   "start": 12.22,
+   "end": 12.32
+  },
+  {
+   "text": "line",
+   "start": 12.32,
+   "end": 12.65
+  },
+  {
+   "text": "made",
+   "start": 12.65,
+   "end": 12.89
+  },
+  {
+   "text": "of?",
+   "start": 12.89,
+   "end": 13.47
+  },
+  {
+   "text": "It",
+   "start": 14.43,
+   "end": 14.55
+  },
+  {
+   "text": "starts",
+   "start": 14.55,
+   "end": 14.9
+  },
+  {
+   "text": "as",
+   "start": 14.9,
+   "end": 15.06
+  },
+  {
+   "text": "water.",
+   "start": 15.06,
+   "end": 15.95
+  },
+  {
+   "text": "Burning",
+   "start": 15.95,
+   "end": 16.38
+  },
+  {
+   "text": "jet",
+   "start": 16.38,
+   "end": 16.61
+  },
+  {
+   "text": "fuel",
+   "start": 16.61,
+   "end": 16.95
+  },
+  {
+   "text": "makes",
+   "start": 16.95,
+   "end": 17.19
+  },
+  {
+   "text": "a",
+   "start": 17.19,
+   "end": 17.25
+  },
+  {
+   "text": "lot",
+   "start": 17.25,
+   "end": 17.46
+  },
+  {
+   "text": "of",
+   "start": 17.46,
+   "end": 17.55
+  },
+  {
+   "text": "it,",
+   "start": 17.55,
+   "end": 17.94
+  },
+  {
+   "text": "as",
+   "start": 17.94,
+   "end": 18.07
+  },
+  {
+   "text": "a",
+   "start": 18.07,
+   "end": 18.19
+  },
+  {
+   "text": "hot",
+   "start": 18.19,
+   "end": 18.5
+  },
+  {
+   "text": "gas",
+   "start": 18.5,
+   "end": 18.83
+  },
+  {
+   "text": "you",
+   "start": 18.83,
+   "end": 18.95
+  },
+  {
+   "text": "can't",
+   "start": 18.95,
+   "end": 19.26
+  },
+  {
+   "text": "see.",
+   "start": 19.26,
+   "end": 20.15
+  },
+  {
+   "text": "One",
+   "start": 20.15,
+   "end": 20.51
+  },
+  {
+   "text": "kilo",
+   "start": 20.51,
+   "end": 20.86
+  },
+  {
+   "text": "of",
+   "start": 20.86,
+   "end": 20.99
+  },
+  {
+   "text": "fuel",
+   "start": 20.99,
+   "end": 21.38
+  },
+  {
+   "text": "makes",
+   "start": 21.38,
+   "end": 21.61
+  },
+  {
+   "text": "a",
+   "start": 21.61,
+   "end": 21.68
+  },
+  {
+   "text": "bit",
+   "start": 21.68,
+   "end": 21.83
+  },
+  {
+   "text": "over",
+   "start": 21.83,
+   "end": 22.08
+  },
+  {
+   "text": "a",
+   "start": 22.08,
+   "end": 22.19
+  },
+  {
+   "text": "kilo",
+   "start": 22.19,
+   "end": 22.54
+  },
+  {
+   "text": "of",
+   "start": 22.54,
+   "end": 22.65
+  },
+  {
+   "text": "water,",
+   "start": 22.65,
+   "end": 23.27
+  },
+  {
+   "text": "by",
+   "start": 23.27,
+   "end": 23.49
+  },
+  {
+   "text": "joining",
+   "start": 23.49,
+   "end": 23.91
+  },
+  {
+   "text": "with",
+   "start": 23.91,
+   "end": 24.09
+  },
+  {
+   "text": "oxygen",
+   "start": 24.09,
+   "end": 24.6
+  },
+  {
+   "text": "from",
+   "start": 24.6,
+   "end": 24.74
+  },
+  {
+   "text": "the",
+   "start": 24.74,
+   "end": 24.88
+  },
+  {
+   "text": "air.",
+   "start": 24.88,
+   "end": 25.71
+  },
+  {
+   "text": "How",
+   "start": 25.71,
+   "end": 25.86
+  },
+  {
+   "text": "does",
+   "start": 25.86,
+   "end": 25.99
+  },
+  {
+   "text": "a",
+   "start": 25.99,
+   "end": 26.05
+  },
+  {
+   "text": "gas",
+   "start": 26.05,
+   "end": 26.38
+  },
+  {
+   "text": "you",
+   "start": 26.38,
+   "end": 26.5
+  },
+  {
+   "text": "can't",
+   "start": 26.5,
+   "end": 26.75
+  },
+  {
+   "text": "see",
+   "start": 26.75,
+   "end": 26.93
+  },
+  {
+   "text": "turn",
+   "start": 26.93,
+   "end": 27.2
+  },
+  {
+   "text": "white?",
+   "start": 27.2,
+   "end": 27.93
+  },
+  {
+   "text": "Up",
+   "start": 28.88,
+   "end": 29.05
+  },
+  {
+   "text": "there",
+   "start": 29.05,
+   "end": 29.32
+  },
+  {
+   "text": "it",
+   "start": 29.32,
+   "end": 29.43
+  },
+  {
+   "text": "can",
+   "start": 29.43,
+   "end": 29.54
+  },
+  {
+   "text": "be",
+   "start": 29.54,
+   "end": 29.68
+  },
+  {
+   "text": "minus",
+   "start": 29.68,
+   "end": 30.05
+  },
+  {
+   "text": "50",
+   "start": 30.05,
+   "end": 30.35
+  },
+  {
+   "text": "degrees.",
+   "start": 30.35,
+   "end": 31.32
+  },
+  {
+   "text": "The",
+   "start": 31.32,
+   "end": 31.46
+  },
+  {
+   "text": "hot,",
+   "start": 31.46,
+   "end": 31.99
+  },
+  {
+   "text": "damp",
+   "start": 31.99,
+   "end": 32.33
+  },
+  {
+   "text": "gas",
+   "start": 32.33,
+   "end": 32.71
+  },
+  {
+   "text": "cools",
+   "start": 32.71,
+   "end": 33.16
+  },
+  {
+   "text": "almost",
+   "start": 33.16,
+   "end": 33.56
+  },
+  {
+   "text": "at",
+   "start": 33.56,
+   "end": 33.65
+  },
+  {
+   "text": "once,",
+   "start": 33.65,
+   "end": 34.33
+  },
+  {
+   "text": "and",
+   "start": 34.33,
+   "end": 34.44
+  },
+  {
+   "text": "the",
+   "start": 34.44,
+   "end": 34.54
+  },
+  {
+   "text": "water",
+   "start": 34.54,
+   "end": 34.94
+  },
+  {
+   "text": "freezes",
+   "start": 34.94,
+   "end": 35.41
+  },
+  {
+   "text": "into",
+   "start": 35.41,
+   "end": 35.66
+  },
+  {
+   "text": "tiny",
+   "start": 35.66,
+   "end": 36.08
+  },
+  {
+   "text": "bits",
+   "start": 36.08,
+   "end": 36.31
+  },
+  {
+   "text": "of",
+   "start": 36.31,
+   "end": 36.4
+  },
+  {
+   "text": "ice.",
+   "start": 36.4,
+   "end": 37.26
+  },
+  {
+   "text": "Your",
+   "start": 37.26,
+   "end": 37.46
+  },
+  {
+   "text": "breath",
+   "start": 37.46,
+   "end": 37.85
+  },
+  {
+   "text": "makes",
+   "start": 37.85,
+   "end": 38.09
+  },
+  {
+   "text": "a",
+   "start": 38.09,
+   "end": 38.2
+  },
+  {
+   "text": "small",
+   "start": 38.2,
+   "end": 38.61
+  },
+  {
+   "text": "cloud",
+   "start": 38.61,
+   "end": 39.04
+  },
+  {
+   "text": "on",
+   "start": 39.04,
+   "end": 39.14
+  },
+  {
+   "text": "a",
+   "start": 39.14,
+   "end": 39.24
+  },
+  {
+   "text": "cold",
+   "start": 39.24,
+   "end": 39.6
+  },
+  {
+   "text": "day",
+   "start": 39.6,
+   "end": 39.94
+  },
+  {
+   "text": "in",
+   "start": 39.94,
+   "end": 40.08
+  },
+  {
+   "text": "much",
+   "start": 40.08,
+   "end": 40.33
+  },
+  {
+   "text": "the",
+   "start": 40.33,
+   "end": 40.44
+  },
+  {
+   "text": "same",
+   "start": 40.44,
+   "end": 40.77
+  },
+  {
+   "text": "way.",
+   "start": 40.77,
+   "end": 41.61
+  },
+  {
+   "text": "Then",
+   "start": 41.61,
+   "end": 41.96
+  },
+  {
+   "text": "why",
+   "start": 41.96,
+   "end": 42.17
+  },
+  {
+   "text": "do",
+   "start": 42.17,
+   "end": 42.36
+  },
+  {
+   "text": "some",
+   "start": 42.36,
+   "end": 42.58
+  },
+  {
+   "text": "planes",
+   "start": 42.58,
+   "end": 43.0
+  },
+  {
+   "text": "leave",
+   "start": 43.0,
+   "end": 43.27
+  },
+  {
+   "text": "no",
+   "start": 43.27,
+   "end": 43.45
+  },
+  {
+   "text": "line?",
+   "start": 43.45,
+   "end": 44.25
+  },
+  {
+   "text": "It",
+   "start": 45.2,
+   "end": 45.31
+  },
+  {
+   "text": "depends",
+   "start": 45.31,
+   "end": 45.66
+  },
+  {
+   "text": "on",
+   "start": 45.66,
+   "end": 45.76
+  },
+  {
+   "text": "the",
+   "start": 45.76,
+   "end": 45.9
+  },
+  {
+   "text": "air.",
+   "start": 45.9,
+   "end": 46.71
+  },
+  {
+   "text": "In",
+   "start": 46.71,
+   "end": 46.85
+  },
+  {
+   "text": "dry",
+   "start": 46.85,
+   "end": 47.18
+  },
+  {
+   "text": "air,",
+   "start": 47.18,
+   "end": 47.6
+  },
+  {
+   "text": "the",
+   "start": 47.6,
+   "end": 47.75
+  },
+  {
+   "text": "ice",
+   "start": 47.75,
+   "end": 48.01
+  },
+  {
+   "text": "soon",
+   "start": 48.01,
+   "end": 48.28
+  },
+  {
+   "text": "turns",
+   "start": 48.28,
+   "end": 48.6
+  },
+  {
+   "text": "back",
+   "start": 48.6,
+   "end": 48.84
+  },
+  {
+   "text": "into",
+   "start": 48.84,
+   "end": 49.08
+  },
+  {
+   "text": "gas,",
+   "start": 49.08,
+   "end": 49.65
+  },
+  {
+   "text": "and",
+   "start": 49.65,
+   "end": 49.76
+  },
+  {
+   "text": "the",
+   "start": 49.76,
+   "end": 49.85
+  },
+  {
+   "text": "line",
+   "start": 49.85,
+   "end": 50.24
+  },
+  {
+   "text": "fades",
+   "start": 50.24,
+   "end": 50.62
+  },
+  {
+   "text": "fast.",
+   "start": 50.62,
+   "end": 51.54
+  },
+  {
+   "text": "In",
+   "start": 51.54,
+   "end": 51.7
+  },
+  {
+   "text": "damp",
+   "start": 51.7,
+   "end": 52.03
+  },
+  {
+   "text": "air,",
+   "start": 52.03,
+   "end": 52.43
+  },
+  {
+   "text": "the",
+   "start": 52.43,
+   "end": 52.55
+  },
+  {
+   "text": "line",
+   "start": 52.55,
+   "end": 52.88
+  },
+  {
+   "text": "can",
+   "start": 52.88,
+   "end": 53.05
+  },
+  {
+   "text": "last",
+   "start": 53.05,
+   "end": 53.38
+  },
+  {
+   "text": "for",
+   "start": 53.38,
+   "end": 53.53
+  },
+  {
+   "text": "hours",
+   "start": 53.53,
+   "end": 53.98
+  },
+  {
+   "text": "and",
+   "start": 53.98,
+   "end": 54.1
+  },
+  {
+   "text": "spread",
+   "start": 54.1,
+   "end": 54.39
+  },
+  {
+   "text": "out",
+   "start": 54.39,
+   "end": 54.58
+  },
+  {
+   "text": "wide.",
+   "start": 54.58,
+   "end": 55.49
+  },
+  {
+   "text": "The",
+   "start": 55.49,
+   "end": 55.64
+  },
+  {
+   "text": "white",
+   "start": 55.64,
+   "end": 55.95
+  },
+  {
+   "text": "line",
+   "start": 55.95,
+   "end": 56.33
+  },
+  {
+   "text": "is",
+   "start": 56.33,
+   "end": 56.45
+  },
+  {
+   "text": "a",
+   "start": 56.45,
+   "end": 56.59
+  },
+  {
+   "text": "thin",
+   "start": 56.59,
+   "end": 56.91
+  },
+  {
+   "text": "cloud,",
+   "start": 56.91,
+   "end": 57.55
+  },
+  {
+   "text": "made",
+   "start": 57.55,
+   "end": 57.75
+  },
+  {
+   "text": "by",
+   "start": 57.75,
+   "end": 57.89
+  },
+  {
+   "text": "the",
+   "start": 57.89,
+   "end": 57.98
+  },
+  {
+   "text": "plane.",
+   "start": 57.98,
+   "end": 58.83
+  }
+ ],
+ "keys": [
+  [],
+  [],
+  [],
+  []
+ ]
+}

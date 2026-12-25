@@ -1,0 +1,62 @@
+{
+  "id": "bee-dance",
+  "title": "How do bees tell each other where the flowers are?",
+  "kind": "full",
+  "theme": "animals",
+  "style": "airbrush",
+  "cards": [
+    {
+      "type": "card",
+      "title": "A bee comes home and dances",
+      "text": "A honeybee finds flowers more than a kilometre away. She flies home, climbs on to the honeycomb, and dances. Soon other bees fly out to the same place.",
+      "hook": "How can a dance be a map?",
+      "visual": {
+        "type": "diagram",
+        "notes": [],
+        "labels": []
+      }
+    },
+    {
+      "type": "card",
+      "title": "The angle of the dance gives the direction",
+      "text": "She walks in a straight line, waggling her body, then circles back and does it again. Straight up means fly towards the sun. Tilted to the right means fly that far to the right of the sun.",
+      "hook": "And how far should they fly?",
+      "visual": {
+        "type": "diagram",
+        "notes": [],
+        "labels": []
+      }
+    },
+    {
+      "type": "card",
+      "title": "The longer she waggles, the further it is",
+      "text": "The time she spends waggling gives the distance. One second of waggling means roughly a kilometre. Two seconds means about twice as far.",
+      "hook": "But a hive is dark, so how do the others see it?",
+      "visual": {
+        "type": "diagram",
+        "notes": [],
+        "labels": []
+      }
+    },
+    {
+      "type": "card",
+      "title": "The others feel the dance in the dark",
+      "text": "They feel it. Bees crowd round her, and their antennae brush against her as she waggles. That tells them which way she's pointing. Then they fly out and follow the directions.",
+      "takeaway": "The angle says which way, and the waggle says how far.",
+      "visual": {
+        "type": "diagram",
+        "notes": [],
+        "labels": []
+      }
+    },
+    {
+      "type": "more",
+      "links": [
+        "gps",
+        "bird-wire",
+        "gecko-wall"
+      ],
+      "note": "The sun moves across the sky all day. So a bee dancing about the same flowers has to change her angle as the hours pass."
+    }
+  ]
+}

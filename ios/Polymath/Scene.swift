@@ -147,6 +147,8 @@ struct SceneRenderer {
     }
 
     func draw(_ c: inout GraphicsContext) {
+        DR.blue = look.blue
+        defer { DR.blue = false }
         for (i, e) in scene.elements.enumerated() { draw(e, &c, key: i + 1) }
     }
 

@@ -1,0 +1,7 @@
+Why can't you tickle yourself? When a friend tickles your palm, you can't bear it. Do the same thing with your own finger, and it hardly tickles at all. Your skin is touched in the same way both times. So what changes?
+
+When you move, a part at the back of your brain guesses what you're about to feel. It knows your finger is coming, where it will land, and when. What does it do with that guess?
+
+If the touch matches the guess, your brain turns the feeling down. That leaves room to notice things you didn't expect. A friend's finger is a surprise, so you feel it at full strength. Can you fool your own brain?
+
+Scientists built a robot that copied people's hands and stroked their palms. With no delay, it hardly tickled. When the robot lagged by a fraction of a second, the guess was wrong, and it tickled more. You can't tickle yourself, because you can't surprise yourself.

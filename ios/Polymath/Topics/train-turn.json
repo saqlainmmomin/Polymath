@@ -1,0 +1,62 @@
+{
+  "id": "train-turn",
+  "title": "How do trains turn without a steering wheel?",
+  "kind": "full",
+  "theme": "machines",
+  "style": "drafting",
+  "cards": [
+    {
+      "type": "card",
+      "title": "A train has no steering wheel, yet it follows every bend",
+      "text": "A train driver can speed up and slow down, but can't steer. And there's a second puzzle. Each pair of wheels is fixed to one solid axle, so both wheels must turn together.",
+      "hook": "Why is that a problem on a bend?",
+      "visual": {
+        "type": "diagram",
+        "notes": [],
+        "labels": []
+      }
+    },
+    {
+      "type": "card",
+      "title": "On a bend, the outside wheel has further to go",
+      "text": "On a bend, the outside rail is longer than the inside one. So the outside wheel has to cover more ground in the same number of turns. Two equal wheels would have to skid.",
+      "hook": "So how do both wheels keep up?",
+      "visual": {
+        "type": "diagram",
+        "notes": [],
+        "labels": []
+      }
+    },
+    {
+      "type": "card",
+      "title": "Train wheels are shaped like cones",
+      "text": "Look closely, and train wheels aren't flat. Each one is slightly cone-shaped, wider on the side nearest the middle of the train. The wide part rolls further in one turn than the narrow part.",
+      "hook": "What does that do on a bend?",
+      "visual": {
+        "type": "diagram",
+        "notes": [],
+        "labels": []
+      }
+    },
+    {
+      "type": "card",
+      "title": "The wheels drift across and steer themselves",
+      "text": "As the track bends, the wheels drift towards the outside rail. Now the outside wheel rolls on its wide part, and the inside wheel on its narrow part. The outside wheel covers more ground with every turn, so the pair follows the bend.",
+      "takeaway": "The shape of the wheels does the steering.",
+      "visual": {
+        "type": "diagram",
+        "notes": [],
+        "labels": []
+      }
+    },
+    {
+      "type": "more",
+      "links": [
+        "bike-gears",
+        "car-engine",
+        "bridge-gaps"
+      ],
+      "note": "Each wheel also has a lip on its inner side, to stop it slipping off the rail. On sharp bends that lip rubs, and that's part of the squeal you hear."
+    }
+  ]
+}

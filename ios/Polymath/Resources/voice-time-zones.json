@@ -1,0 +1,838 @@
+{
+ "voice": "af_heart",
+ "duration": 61.48,
+ "beats": [
+  0.0,
+  12.2,
+  27.18,
+  45.95
+ ],
+ "words": [
+  {
+   "text": "Why",
+   "start": 0.28,
+   "end": 0.5
+  },
+  {
+   "text": "isn't",
+   "start": 0.5,
+   "end": 0.74
+  },
+  {
+   "text": "it",
+   "start": 0.74,
+   "end": 0.81
+  },
+  {
+   "text": "the",
+   "start": 0.81,
+   "end": 0.95
+  },
+  {
+   "text": "same",
+   "start": 0.95,
+   "end": 1.3
+  },
+  {
+   "text": "time",
+   "start": 1.3,
+   "end": 1.64
+  },
+  {
+   "text": "everywhere",
+   "start": 1.64,
+   "end": 2.14
+  },
+  {
+   "text": "in",
+   "start": 2.14,
+   "end": 2.21
+  },
+  {
+   "text": "the",
+   "start": 2.21,
+   "end": 2.3
+  },
+  {
+   "text": "world?",
+   "start": 2.3,
+   "end": 3.1
+  },
+  {
+   "text": "For",
+   "start": 3.1,
+   "end": 3.25
+  },
+  {
+   "text": "most",
+   "start": 3.25,
+   "end": 3.49
+  },
+  {
+   "text": "of",
+   "start": 3.49,
+   "end": 3.58
+  },
+  {
+   "text": "history,",
+   "start": 3.58,
+   "end": 4.3
+  },
+  {
+   "text": "each",
+   "start": 4.3,
+   "end": 4.59
+  },
+  {
+   "text": "town",
+   "start": 4.59,
+   "end": 4.95
+  },
+  {
+   "text": "set",
+   "start": 4.95,
+   "end": 5.11
+  },
+  {
+   "text": "its",
+   "start": 5.11,
+   "end": 5.3
+  },
+  {
+   "text": "clocks",
+   "start": 5.3,
+   "end": 5.7
+  },
+  {
+   "text": "by",
+   "start": 5.7,
+   "end": 5.85
+  },
+  {
+   "text": "the",
+   "start": 5.85,
+   "end": 5.99
+  },
+  {
+   "text": "sun.",
+   "start": 5.99,
+   "end": 6.9
+  },
+  {
+   "text": "Noon",
+   "start": 6.9,
+   "end": 7.25
+  },
+  {
+   "text": "was",
+   "start": 7.25,
+   "end": 7.41
+  },
+  {
+   "text": "the",
+   "start": 7.41,
+   "end": 7.5
+  },
+  {
+   "text": "moment",
+   "start": 7.5,
+   "end": 7.86
+  },
+  {
+   "text": "the",
+   "start": 7.86,
+   "end": 7.99
+  },
+  {
+   "text": "sun",
+   "start": 7.99,
+   "end": 8.28
+  },
+  {
+   "text": "stood",
+   "start": 8.28,
+   "end": 8.56
+  },
+  {
+   "text": "highest",
+   "start": 8.56,
+   "end": 9.07
+  },
+  {
+   "text": "in",
+   "start": 9.07,
+   "end": 9.19
+  },
+  {
+   "text": "the",
+   "start": 9.19,
+   "end": 9.29
+  },
+  {
+   "text": "sky.",
+   "start": 9.29,
+   "end": 10.19
+  },
+  {
+   "text": "What's",
+   "start": 10.19,
+   "end": 10.45
+  },
+  {
+   "text": "wrong",
+   "start": 10.45,
+   "end": 10.69
+  },
+  {
+   "text": "with",
+   "start": 10.69,
+   "end": 10.82
+  },
+  {
+   "text": "that?",
+   "start": 10.82,
+   "end": 11.5
+  },
+  {
+   "text": "The",
+   "start": 12.45,
+   "end": 12.57
+  },
+  {
+   "text": "Earth",
+   "start": 12.57,
+   "end": 12.85
+  },
+  {
+   "text": "turns,",
+   "start": 12.85,
+   "end": 13.59
+  },
+  {
+   "text": "so",
+   "start": 13.59,
+   "end": 13.81
+  },
+  {
+   "text": "noon",
+   "start": 13.81,
+   "end": 14.1
+  },
+  {
+   "text": "reaches",
+   "start": 14.1,
+   "end": 14.49
+  },
+  {
+   "text": "one",
+   "start": 14.49,
+   "end": 14.74
+  },
+  {
+   "text": "town",
+   "start": 14.74,
+   "end": 15.15
+  },
+  {
+   "text": "before",
+   "start": 15.15,
+   "end": 15.46
+  },
+  {
+   "text": "it",
+   "start": 15.46,
+   "end": 15.55
+  },
+  {
+   "text": "reaches",
+   "start": 15.55,
+   "end": 15.95
+  },
+  {
+   "text": "the",
+   "start": 15.95,
+   "end": 16.05
+  },
+  {
+   "text": "next",
+   "start": 16.05,
+   "end": 16.34
+  },
+  {
+   "text": "one",
+   "start": 16.34,
+   "end": 16.52
+  },
+  {
+   "text": "to",
+   "start": 16.52,
+   "end": 16.61
+  },
+  {
+   "text": "the",
+   "start": 16.61,
+   "end": 16.7
+  },
+  {
+   "text": "west.",
+   "start": 16.7,
+   "end": 17.66
+  },
+  {
+   "text": "In",
+   "start": 17.66,
+   "end": 17.82
+  },
+  {
+   "text": "Britain,",
+   "start": 17.82,
+   "end": 18.45
+  },
+  {
+   "text": "Bristol's",
+   "start": 18.45,
+   "end": 18.89
+  },
+  {
+   "text": "clocks",
+   "start": 18.89,
+   "end": 19.31
+  },
+  {
+   "text": "ran",
+   "start": 19.31,
+   "end": 19.59
+  },
+  {
+   "text": "about",
+   "start": 19.59,
+   "end": 19.91
+  },
+  {
+   "text": "ten",
+   "start": 19.91,
+   "end": 20.17
+  },
+  {
+   "text": "minutes",
+   "start": 20.17,
+   "end": 20.5
+  },
+  {
+   "text": "behind",
+   "start": 20.5,
+   "end": 20.9
+  },
+  {
+   "text": "London's.",
+   "start": 20.9,
+   "end": 21.95
+  },
+  {
+   "text": "Nobody",
+   "start": 21.95,
+   "end": 22.32
+  },
+  {
+   "text": "minded,",
+   "start": 22.32,
+   "end": 22.9
+  },
+  {
+   "text": "because",
+   "start": 22.9,
+   "end": 23.23
+  },
+  {
+   "text": "nobody",
+   "start": 23.23,
+   "end": 23.59
+  },
+  {
+   "text": "travelled",
+   "start": 23.59,
+   "end": 24.05
+  },
+  {
+   "text": "that",
+   "start": 24.05,
+   "end": 24.3
+  },
+  {
+   "text": "fast.",
+   "start": 24.3,
+   "end": 25.15
+  },
+  {
+   "text": "So",
+   "start": 25.15,
+   "end": 25.38
+  },
+  {
+   "text": "what",
+   "start": 25.38,
+   "end": 25.56
+  },
+  {
+   "text": "changed?",
+   "start": 25.56,
+   "end": 26.48
+  },
+  {
+   "text": "Trains",
+   "start": 27.43,
+   "end": 27.88
+  },
+  {
+   "text": "did.",
+   "start": 27.88,
+   "end": 28.54
+  },
+  {
+   "text": "A",
+   "start": 28.54,
+   "end": 28.66
+  },
+  {
+   "text": "timetable",
+   "start": 28.66,
+   "end": 29.35
+  },
+  {
+   "text": "makes",
+   "start": 29.35,
+   "end": 29.64
+  },
+  {
+   "text": "no",
+   "start": 29.64,
+   "end": 29.89
+  },
+  {
+   "text": "sense",
+   "start": 29.89,
+   "end": 30.25
+  },
+  {
+   "text": "if",
+   "start": 30.25,
+   "end": 30.4
+  },
+  {
+   "text": "every",
+   "start": 30.4,
+   "end": 30.7
+  },
+  {
+   "text": "station",
+   "start": 30.7,
+   "end": 31.18
+  },
+  {
+   "text": "has",
+   "start": 31.18,
+   "end": 31.34
+  },
+  {
+   "text": "its",
+   "start": 31.34,
+   "end": 31.48
+  },
+  {
+   "text": "own",
+   "start": 31.48,
+   "end": 31.7
+  },
+  {
+   "text": "noon.",
+   "start": 31.7,
+   "end": 32.58
+  },
+  {
+   "text": "So",
+   "start": 32.58,
+   "end": 32.85
+  },
+  {
+   "text": "in",
+   "start": 32.85,
+   "end": 33.0
+  },
+  {
+   "text": "1840,",
+   "start": 33.0,
+   "end": 34.15
+  },
+  {
+   "text": "a",
+   "start": 34.15,
+   "end": 34.26
+  },
+  {
+   "text": "British",
+   "start": 34.26,
+   "end": 34.75
+  },
+  {
+   "text": "railway",
+   "start": 34.75,
+   "end": 35.25
+  },
+  {
+   "text": "put",
+   "start": 35.25,
+   "end": 35.44
+  },
+  {
+   "text": "all",
+   "start": 35.44,
+   "end": 35.64
+  },
+  {
+   "text": "its",
+   "start": 35.64,
+   "end": 35.77
+  },
+  {
+   "text": "stations",
+   "start": 35.77,
+   "end": 36.35
+  },
+  {
+   "text": "on",
+   "start": 36.35,
+   "end": 36.55
+  },
+  {
+   "text": "London",
+   "start": 36.55,
+   "end": 36.9
+  },
+  {
+   "text": "time.",
+   "start": 36.9,
+   "end": 37.88
+  },
+  {
+   "text": "Later,",
+   "start": 37.88,
+   "end": 38.56
+  },
+  {
+   "text": "railways",
+   "start": 38.56,
+   "end": 39.17
+  },
+  {
+   "text": "in",
+   "start": 39.17,
+   "end": 39.3
+  },
+  {
+   "text": "North",
+   "start": 39.3,
+   "end": 39.54
+  },
+  {
+   "text": "America",
+   "start": 39.54,
+   "end": 40.05
+  },
+  {
+   "text": "split",
+   "start": 40.05,
+   "end": 40.38
+  },
+  {
+   "text": "the",
+   "start": 40.38,
+   "end": 40.48
+  },
+  {
+   "text": "land",
+   "start": 40.48,
+   "end": 40.81
+  },
+  {
+   "text": "into",
+   "start": 40.81,
+   "end": 41.06
+  },
+  {
+   "text": "wide",
+   "start": 41.06,
+   "end": 41.42
+  },
+  {
+   "text": "strips,",
+   "start": 41.42,
+   "end": 42.16
+  },
+  {
+   "text": "each",
+   "start": 42.16,
+   "end": 42.44
+  },
+  {
+   "text": "with",
+   "start": 42.44,
+   "end": 42.6
+  },
+  {
+   "text": "one",
+   "start": 42.6,
+   "end": 42.83
+  },
+  {
+   "text": "time.",
+   "start": 42.83,
+   "end": 43.62
+  },
+  {
+   "text": "What",
+   "start": 43.62,
+   "end": 43.76
+  },
+  {
+   "text": "about",
+   "start": 43.76,
+   "end": 43.96
+  },
+  {
+   "text": "the",
+   "start": 43.96,
+   "end": 44.05
+  },
+  {
+   "text": "rest",
+   "start": 44.05,
+   "end": 44.29
+  },
+  {
+   "text": "of",
+   "start": 44.29,
+   "end": 44.36
+  },
+  {
+   "text": "the",
+   "start": 44.36,
+   "end": 44.45
+  },
+  {
+   "text": "world?",
+   "start": 44.45,
+   "end": 45.25
+  },
+  {
+   "text": "The",
+   "start": 46.2,
+   "end": 46.33
+  },
+  {
+   "text": "Earth",
+   "start": 46.33,
+   "end": 46.62
+  },
+  {
+   "text": "takes",
+   "start": 46.62,
+   "end": 46.94
+  },
+  {
+   "text": "24",
+   "start": 46.94,
+   "end": 47.54
+  },
+  {
+   "text": "hours",
+   "start": 47.54,
+   "end": 47.95
+  },
+  {
+   "text": "to",
+   "start": 47.95,
+   "end": 48.05
+  },
+  {
+   "text": "turn",
+   "start": 48.05,
+   "end": 48.33
+  },
+  {
+   "text": "once.",
+   "start": 48.33,
+   "end": 49.18
+  },
+  {
+   "text": "So",
+   "start": 49.18,
+   "end": 49.38
+  },
+  {
+   "text": "the",
+   "start": 49.38,
+   "end": 49.5
+  },
+  {
+   "text": "world",
+   "start": 49.5,
+   "end": 49.81
+  },
+  {
+   "text": "was",
+   "start": 49.81,
+   "end": 49.99
+  },
+  {
+   "text": "cut",
+   "start": 49.99,
+   "end": 50.21
+  },
+  {
+   "text": "into",
+   "start": 50.21,
+   "end": 50.43
+  },
+  {
+   "text": "24",
+   "start": 50.43,
+   "end": 50.98
+  },
+  {
+   "text": "strips,",
+   "start": 50.98,
+   "end": 51.62
+  },
+  {
+   "text": "an",
+   "start": 51.62,
+   "end": 51.76
+  },
+  {
+   "text": "hour",
+   "start": 51.76,
+   "end": 52.08
+  },
+  {
+   "text": "apart,",
+   "start": 52.08,
+   "end": 52.81
+  },
+  {
+   "text": "counted",
+   "start": 52.81,
+   "end": 53.23
+  },
+  {
+   "text": "from",
+   "start": 53.23,
+   "end": 53.43
+  },
+  {
+   "text": "Greenwich",
+   "start": 53.43,
+   "end": 53.85
+  },
+  {
+   "text": "in",
+   "start": 53.85,
+   "end": 53.98
+  },
+  {
+   "text": "London.",
+   "start": 53.98,
+   "end": 54.96
+  },
+  {
+   "text": "Countries",
+   "start": 54.96,
+   "end": 55.51
+  },
+  {
+   "text": "bend",
+   "start": 55.51,
+   "end": 55.79
+  },
+  {
+   "text": "the",
+   "start": 55.79,
+   "end": 55.9
+  },
+  {
+   "text": "edges",
+   "start": 55.9,
+   "end": 56.28
+  },
+  {
+   "text": "to",
+   "start": 56.28,
+   "end": 56.41
+  },
+  {
+   "text": "suit",
+   "start": 56.41,
+   "end": 56.65
+  },
+  {
+   "text": "themselves.",
+   "start": 56.65,
+   "end": 57.7
+  },
+  {
+   "text": "We",
+   "start": 57.7,
+   "end": 57.83
+  },
+  {
+   "text": "have",
+   "start": 57.83,
+   "end": 58.04
+  },
+  {
+   "text": "time",
+   "start": 58.04,
+   "end": 58.38
+  },
+  {
+   "text": "zones",
+   "start": 58.38,
+   "end": 58.88
+  },
+  {
+   "text": "because",
+   "start": 58.88,
+   "end": 59.21
+  },
+  {
+   "text": "trains",
+   "start": 59.21,
+   "end": 59.7
+  },
+  {
+   "text": "needed",
+   "start": 59.7,
+   "end": 60.03
+  },
+  {
+   "text": "clocks",
+   "start": 60.03,
+   "end": 60.4
+  },
+  {
+   "text": "to",
+   "start": 60.4,
+   "end": 60.55
+  },
+  {
+   "text": "agree.",
+   "start": 60.55,
+   "end": 61.38
+  }
+ ],
+ "keys": [
+  [],
+  [],
+  [],
+  []
+ ]
+}

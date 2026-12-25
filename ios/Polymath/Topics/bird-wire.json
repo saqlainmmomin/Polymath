@@ -1,0 +1,62 @@
+{
+  "id": "bird-wire",
+  "title": "Why don't birds get electrocuted on power lines?",
+  "kind": "full",
+  "theme": "animals",
+  "style": "drafting",
+  "cards": [
+    {
+      "type": "card",
+      "title": "A bird can sit on a live wire and feel nothing",
+      "text": "The wire under this bird can carry thousands of volts. The bird has nothing to protect it, and it sits there quite happily.",
+      "hook": "So why doesn't it get a shock?",
+      "visual": {
+        "type": "diagram",
+        "notes": [],
+        "labels": []
+      }
+    },
+    {
+      "type": "card",
+      "title": "Electricity only flows where there's a difference",
+      "text": "Think of water in a pipe. It flows from high pressure to low pressure. Electricity is similar, and its pressure is called voltage. With no difference in voltage, nothing flows.",
+      "hook": "So what's the difference between the bird's two feet?",
+      "visual": {
+        "type": "diagram",
+        "notes": [],
+        "labels": []
+      }
+    },
+    {
+      "type": "card",
+      "title": "Both feet are on the same wire",
+      "text": "Almost none. Both feet are on the same wire, a few centimetres apart, so the voltage is nearly the same at each. The electricity stays in the wire, because the bird is no shortcut.",
+      "hook": "So is a bird always safe up there?",
+      "visual": {
+        "type": "diagram",
+        "notes": [],
+        "labels": []
+      }
+    },
+    {
+      "type": "card",
+      "title": "Touching two things at once is what kills",
+      "text": "No. If it touches a second wire, or a pole that leads to the ground, there's suddenly a big difference. Electricity rushes through the bird. Big birds like eagles can reach both, so some poles get covers.",
+      "takeaway": "One wire is safe for a bird. Two can kill it.",
+      "visual": {
+        "type": "diagram",
+        "notes": [],
+        "labels": []
+      }
+    },
+    {
+      "type": "more",
+      "links": [
+        "bee-dance",
+        "card-payment",
+        "gecko-wall"
+      ],
+      "note": "Never copy the birds. A person near a power line is usually touching the ground, or something that is, and electricity can jump across a gap."
+    }
+  ]
+}

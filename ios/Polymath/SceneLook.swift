@@ -7,8 +7,9 @@ import SwiftUI
 
 struct SceneLook {
     let style: TopicStyle
-    /// Blueprint has no scene kit; it draws as Drafting.
-    init(_ s: TopicStyle) { style = s == .blueprint ? .drafting : s }
+    /// Blueprint draws with Drafting's parts and lines, in its own colours (`DR.blue`).
+    let blue: Bool
+    init(_ s: TopicStyle) { style = s == .blueprint ? .drafting : s; blue = s == .blueprint }
 
     var wire: Bool { style == .wireframe }
     var brush: Bool { style == .airbrush }

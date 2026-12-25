@@ -1,0 +1,62 @@
+{
+  "id": "tickle-yourself",
+  "title": "Why can't you tickle yourself?",
+  "kind": "full",
+  "theme": "body",
+  "style": "airbrush",
+  "cards": [
+    {
+      "type": "card",
+      "title": "The same touch, but it hardly tickles",
+      "text": "When a friend tickles your palm, you can't bear it. Do the same thing with your own finger, and it hardly tickles at all. Your skin is touched in the same way both times.",
+      "hook": "So what changes?",
+      "visual": {
+        "type": "diagram",
+        "notes": [],
+        "labels": []
+      }
+    },
+    {
+      "type": "card",
+      "title": "Your brain guesses what you're about to feel",
+      "text": "When you move, a part at the back of your brain guesses what you're about to feel. It knows your finger is coming, where it will land, and when.",
+      "hook": "What does it do with that guess?",
+      "visual": {
+        "type": "diagram",
+        "notes": [],
+        "labels": []
+      }
+    },
+    {
+      "type": "card",
+      "title": "If the guess is right, the feeling is turned down",
+      "text": "If the touch matches the guess, your brain turns the feeling down. That leaves room to notice things you didn't expect. A friend's finger is a surprise, so you feel it at full strength.",
+      "hook": "Can you fool your own brain?",
+      "visual": {
+        "type": "diagram",
+        "notes": [],
+        "labels": []
+      }
+    },
+    {
+      "type": "card",
+      "title": "A robot can bring the tickle back",
+      "text": "Scientists built a robot that copied people's hands and stroked their palms. With no delay, it hardly tickled. When the robot lagged by a fraction of a second, the guess was wrong, and it tickled more.",
+      "takeaway": "You can't tickle yourself, because you can't surprise yourself.",
+      "visual": {
+        "type": "diagram",
+        "notes": [],
+        "labels": []
+      }
+    },
+    {
+      "type": "more",
+      "links": [
+        "own-voice",
+        "feel-wet",
+        "memory-recall"
+      ],
+      "note": "The part that makes the guess is called the cerebellum, which means little brain. It also helps you balance and catch a ball."
+    }
+  ]
+}

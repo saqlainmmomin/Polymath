@@ -1,0 +1,62 @@
+{
+  "id": "cloud-float",
+  "title": "How does a cloud float if it's made of water?",
+  "kind": "full",
+  "theme": "nature",
+  "style": "airbrush",
+  "cards": [
+    {
+      "type": "card",
+      "title": "A fluffy white cloud can hold 500 tonnes of water",
+      "text": "A fluffy white cloud looks weightless. But if it's a kilometre wide, long and tall, the water in it weighs about 500 tonnes. That's around 100 elephants.",
+      "hook": "So why doesn't it all fall down?",
+      "visual": {
+        "type": "diagram",
+        "notes": [],
+        "labels": []
+      }
+    },
+    {
+      "type": "card",
+      "title": "The water is split into tiny drops",
+      "text": "The water is split into countless tiny drops, each much thinner than a hair. Drops that small fall very slowly, because the air holds them back. A typical one sinks about a centimetre each second.",
+      "hook": "So is the cloud slowly sinking?",
+      "visual": {
+        "type": "diagram",
+        "notes": [],
+        "labels": []
+      }
+    },
+    {
+      "type": "card",
+      "title": "Rising air holds the drops up",
+      "text": "The sun warms the ground, and the ground warms the air above it. Warm air rises, and it rises faster than the tiny drops can sink. So the air carries them up.",
+      "hook": "Then why does it ever rain?",
+      "visual": {
+        "type": "diagram",
+        "notes": [],
+        "labels": []
+      }
+    },
+    {
+      "type": "card",
+      "title": "Rain falls when the drops grow too big",
+      "text": "Inside the cloud, drops bump into each other and join up. It takes around a million cloud drops to make one raindrop. That's too heavy for the air to hold, so it falls.",
+      "takeaway": "A cloud is falling water that the air keeps lifting.",
+      "visual": {
+        "type": "diagram",
+        "notes": [],
+        "labels": []
+      }
+    },
+    {
+      "type": "more",
+      "links": [
+        "plane-trails",
+        "sky-blue",
+        "steel-ship"
+      ],
+      "note": "Fog is a cloud too. It's just one that sits on the ground, so you can walk through it."
+    }
+  ]
+}

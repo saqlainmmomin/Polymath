@@ -1,0 +1,88 @@
+{
+ "scenes": [
+  {"card": 0, "label": "A bird sits calmly on a power line between two poles while electricity streams along the wire under its feet.",
+   "elements": [
+    {"part": "ground", "at": [150, 262], "params": {"w": 270}},
+    {"rect": [31, 60, 10, 202, 1], "fill": "side", "width": 1.3},
+    {"rect": [265, 60, 10, 202, 1], "fill": "side", "width": 1.3},
+    {"rect": [20, 84, 32, 8, 1], "fill": "face"},
+    {"rect": [254, 84, 32, 8, 1], "fill": "face"},
+    {"path": "M0 100 L343 100", "width": 3},
+    {"group": [{"circle": [0, 0, 3.6], "fill": "accent", "width": 0.9}, {"circle": [42, 0, 3.6], "fill": "accent", "width": 0.9}, {"circle": [84, 0, 3.6], "fill": "accent", "width": 0.9}, {"circle": [126, 0, 3.6], "fill": "accent", "width": 0.9}, {"circle": [168, 0, 3.6], "fill": "accent", "width": 0.9}, {"circle": [210, 0, 3.6], "fill": "accent", "width": 0.9}, {"circle": [252, 0, 3.6], "fill": "accent", "width": 0.9}, {"circle": [294, 0, 3.6], "fill": "accent", "width": 0.9}, {"circle": [336, 0, 3.6], "fill": "accent", "width": 0.9}], "at": [-30, 100], "id": "e"},
+    {"group": [{"path": "M-30 -8 C-24 -26 2 -30 14 -24 C16 -38 32 -40 36 -28 L46 -25 L36 -21 C34 -6 18 4 -2 2 C-14 2 -22 0 -30 -8 L-52 -2 L-50 -10 Z", "fill": "face", "width": 1.7}, {"path": "M-16 -10 C-6 -20 8 -16 12 -8 C2 -2 -8 -2 -16 -10 Z", "fill": "side", "width": 1.1}, {"circle": [28, -29, 1.6], "fill": "ink"}, {"path": "M-3 1 L-5 16 M8 1 L8 16", "width": 1.6}], "at": [166, 83], "scale": 1.35, "id": "bd", "wobble": [{"prop": "y", "amp": 0.8, "speed": 3}]},
+    {"label": "THOUSANDS OF VOLTS", "anchor": [90, 102], "at": [110, 176], "align": "center", "word": "volts"},
+    {"label": "NOTHING HAPPENS", "anchor": [208, 42], "at": [236, 24], "align": "leading", "word": "happily"}
+   ],
+   "moves": [
+    {"move": "e", "prop": "x", "to": 40, "dur": 12, "at": 0, "ease": "linear"}
+   ]},
+  {"card": 1, "label": "Two water tanks joined by a pipe. Water flows from the full one to the low one. When both levels are the same, the flow stops.",
+   "elements": [
+    {"group": [{"group": [{"rect": [58, 40, 56, 130, 0], "fill": "accent@0.7", "stroke": "none"}], "at": [0, 40], "id": "l"}], "clip": {"rect": [58, 60, 56, 120]}},
+    {"path": "M58 60 L58 180 L114 180 L114 60", "width": 1.8},
+    {"group": [{"group": [{"rect": [228, 40, 56, 130, 0], "fill": "accent@0.7", "stroke": "none"}], "at": [0, 110], "id": "r"}], "clip": {"rect": [228, 60, 56, 120]}},
+    {"path": "M228 60 L228 180 L284 180 L284 60", "width": 1.8},
+    {"rect": [114, 160, 114, 16, 0], "fill": "accent@0.7", "width": 1.6},
+    {"group": [{"part": "arrow", "at": [130, 168], "params": {"len": 34}, "rotate": 0}, {"part": "arrow", "at": [182, 168], "params": {"len": 34}, "rotate": 0}], "hidden": true, "at": [0, 0], "id": "fl", "word": "flows#1", "wobble": [{"prop": "x", "amp": 4, "speed": 5}]},
+    {"text": "HIGH PRESSURE", "at": [86, 34], "word": "high"},
+    {"path": "M86 42 L76 140", "width": 0.8, "word": "high"},
+    {"circle": [76, 140, 1.6], "fill": "ink", "word": "high"},
+    {"text": "LOW PRESSURE", "at": [256, 34], "word": "low"},
+    {"path": "M256 42 L256 150", "width": 0.8, "word": "low"},
+    {"circle": [256, 150, 1.6], "fill": "ink", "word": "low"},
+    {"text": "PRESSURE IN A PIPE", "at": [171, 206], "word": "pressure"},
+    {"text": "IS LIKE VOLTAGE IN A WIRE", "at": [171, 220], "word": "voltage"},
+    {"text": "NO DIFFERENCE, NO FLOW", "at": [171, 246], "weight": "bold", "word": "nothing"}
+   ],
+   "moves": [
+    {"move": "fl", "prop": "opacity", "to": 1, "dur": 0.3, "word": "flows#1"},
+    {"move": "l", "prop": "y", "to": 58, "dur": 3.5, "word": "high", "ease": "linear"},
+    {"move": "r", "prop": "y", "to": 92, "dur": 3.5, "word": "high", "ease": "linear"},
+    {"move": "l", "prop": "y", "to": 75, "dur": 1.4, "word": "no"},
+    {"move": "r", "prop": "y", "to": 75, "dur": 1.4, "word": "no"},
+    {"move": "fl", "prop": "opacity", "to": 0, "dur": 0.3, "word": "nothing"}
+   ]},
+  {"card": 2, "label": "A close-up of a bird's two feet on one wire, a few centimetres apart. Both feet are marked with the same voltage. The electricity streams past inside the wire.",
+   "elements": [
+    {"rect": [-10, 176, 363, 24, 3], "fill": "face", "width": 1.8},
+    {"group": [{"circle": [0, 0, 3.6], "fill": "accent", "width": 0.9}, {"circle": [44, 0, 3.6], "fill": "accent", "width": 0.9}, {"circle": [88, 0, 3.6], "fill": "accent", "width": 0.9}, {"circle": [132, 0, 3.6], "fill": "accent", "width": 0.9}, {"circle": [176, 0, 3.6], "fill": "accent", "width": 0.9}, {"circle": [220, 0, 3.6], "fill": "accent", "width": 0.9}, {"circle": [264, 0, 3.6], "fill": "accent", "width": 0.9}, {"circle": [308, 0, 3.6], "fill": "accent", "width": 0.9}, {"circle": [352, 0, 3.6], "fill": "accent", "width": 0.9}, {"circle": [396, 0, 3.6], "fill": "accent", "width": 0.9}], "at": [-60, 188], "id": "e"},
+    {"path": "M148 106 L132 168 M186 106 L216 168", "width": 5},
+    {"group": [{"path": "M-30 -8 C-24 -26 2 -30 14 -24 C16 -38 32 -40 36 -28 L46 -25 L36 -21 C34 -6 18 4 -2 2 C-14 2 -22 0 -30 -8 L-52 -2 L-50 -10 Z", "fill": "face", "width": 1.7}, {"path": "M-16 -10 C-6 -20 8 -16 12 -8 C2 -2 -8 -2 -16 -10 Z", "fill": "side", "width": 1.1}, {"circle": [28, -29, 1.6], "fill": "ink"}], "at": [166, 108], "scale": 2.4},
+    {"path": "M112 176 C114 164 128 164 132 168 C138 162 152 166 154 176 M196 176 C198 164 212 164 216 168 C222 162 236 166 238 176", "width": 2.6},
+    {"part": "dim", "at": [132, 212], "params": {"len": 84}, "word": "centimetres"},
+    {"text": "A FEW CENTIMETRES", "at": [174, 228], "word": "centimetres"},
+    {"label": "SAME VOLTAGE", "anchor": [122, 178], "at": [78, 254], "align": "center", "word": "voltage"},
+    {"label": "SAME VOLTAGE", "anchor": [226, 178], "at": [240, 254], "align": "center", "word": "each"}
+   ],
+   "moves": [
+    {"move": "e", "prop": "x", "to": 14, "dur": 6.5, "at": 0, "ease": "linear"},
+    {"move": "e", "prop": "x", "to": 34, "dur": 7, "word": "electricity", "ease": "linear"}
+   ]},
+  {"card": 3, "label": "A big bird on a wire stretches a wing and touches a second wire. Electricity rushes through its body. Then yellow covers slide on to the wires.",
+   "elements": [
+    {"part": "ground", "at": [145, 262], "params": {"w": 270}},
+    {"rect": [257, 40, 10, 222, 1], "fill": "side", "width": 1.3},
+    {"path": "M0 62 L343 62", "width": 3},
+    {"path": "M0 214 L343 214", "width": 3},
+    {"group": [{"circle": [0, 0, 3.6], "fill": "accent", "width": 0.9}, {"circle": [42, 0, 3.6], "fill": "accent", "width": 0.9}, {"circle": [84, 0, 3.6], "fill": "accent", "width": 0.9}, {"circle": [126, 0, 3.6], "fill": "accent", "width": 0.9}, {"circle": [168, 0, 3.6], "fill": "accent", "width": 0.9}, {"circle": [210, 0, 3.6], "fill": "accent", "width": 0.9}, {"circle": [252, 0, 3.6], "fill": "accent", "width": 0.9}, {"circle": [294, 0, 3.6], "fill": "accent", "width": 0.9}, {"circle": [336, 0, 3.6], "fill": "accent", "width": 0.9}], "at": [-30, 214], "id": "e"},
+    {"group": [{"path": "M0 0 C-16 -20 -16 -52 2 -66 C14 -72 30 -62 28 -48 L38 -42 L27 -38 C28 -18 18 -2 0 0 Z", "fill": "face", "width": 1.7}, {"circle": [18, -54, 1.8], "fill": "ink"}, {"path": "M-10 -10 L-30 6 L-4 0", "fill": "face", "width": 1.4}, {"path": "M0 0 L-2 14 M10 -4 L10 14", "width": 1.8}], "at": [170, 200], "id": "bd"},
+    {"path": "M168 172 C130 160 100 110 92 62 C112 84 134 96 150 104 C166 114 172 140 178 152 Z", "fill": "side", "width": 1.7, "id": "wg", "word": "second", "draw": 0.7},
+    {"path": "M94 64 L122 104 L116 112 L152 148 L148 156 L170 186 L168 212", "id": "z", "stroke": "accent", "width": 6, "word": "rushes", "draw": 0.4},
+    {"path": "M94 64 L122 104 L116 112 L152 148 L148 156 L170 186 L168 212", "width": 1.2, "word": "rushes", "draw": 0.4},
+    {"text": "SECOND WIRE", "at": [60, 28], "word": "second"},
+    {"path": "M60 36 L60 62", "width": 0.8, "word": "second"},
+    {"circle": [60, 62, 1.6], "fill": "ink", "word": "second"},
+    {"label": "FIRST WIRE", "anchor": [60, 214], "at": [60, 248], "align": "center", "word": "wire"},
+    {"label": "SHOCK", "anchor": [134, 130], "at": [216, 112], "align": "leading", "word": "rushes"},
+    {"rect": [226, 54, 72, 16, 6], "hidden": true, "fill": "accent", "width": 1.6, "id": "cv"},
+    {"text": "COVER", "at": [256, 28], "word": "covers"},
+    {"path": "M256 36 L262 54", "width": 0.8, "word": "covers"},
+    {"circle": [262, 54, 1.6], "fill": "ink", "word": "covers"}
+   ],
+   "moves": [
+    {"move": "e", "prop": "x", "to": -15, "dur": 6.5, "at": 0, "ease": "linear"},
+    {"move": "e", "prop": "x", "to": 12, "dur": 7, "word": "electricity", "ease": "linear"},
+    {"move": "cv", "prop": "opacity", "to": 1, "dur": 0.3, "word": "covers"}
+   ]}
+ ]
+}

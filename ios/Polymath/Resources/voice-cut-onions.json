@@ -1,0 +1,873 @@
+{
+ "voice": "af_heart",
+ "duration": 55.98,
+ "beats": [
+  0.0,
+  13.72,
+  27.88,
+  40.2
+ ],
+ "words": [
+  {
+   "text": "Why",
+   "start": 0.28,
+   "end": 0.46
+  },
+  {
+   "text": "do",
+   "start": 0.46,
+   "end": 0.61
+  },
+  {
+   "text": "cut",
+   "start": 0.61,
+   "end": 0.88
+  },
+  {
+   "text": "onions",
+   "start": 0.88,
+   "end": 1.38
+  },
+  {
+   "text": "make",
+   "start": 1.38,
+   "end": 1.56
+  },
+  {
+   "text": "your",
+   "start": 1.56,
+   "end": 1.68
+  },
+  {
+   "text": "eyes",
+   "start": 1.68,
+   "end": 1.95
+  },
+  {
+   "text": "water?",
+   "start": 1.95,
+   "end": 2.64
+  },
+  {
+   "text": "Hold",
+   "start": 2.64,
+   "end": 2.89
+  },
+  {
+   "text": "a",
+   "start": 2.89,
+   "end": 2.96
+  },
+  {
+   "text": "whole",
+   "start": 2.96,
+   "end": 3.23
+  },
+  {
+   "text": "onion",
+   "start": 3.23,
+   "end": 3.62
+  },
+  {
+   "text": "under",
+   "start": 3.62,
+   "end": 3.85
+  },
+  {
+   "text": "your",
+   "start": 3.85,
+   "end": 4.03
+  },
+  {
+   "text": "nose",
+   "start": 4.03,
+   "end": 4.47
+  },
+  {
+   "text": "and",
+   "start": 4.47,
+   "end": 4.6
+  },
+  {
+   "text": "nothing",
+   "start": 4.6,
+   "end": 4.92
+  },
+  {
+   "text": "happens.",
+   "start": 4.92,
+   "end": 5.89
+  },
+  {
+   "text": "Cut",
+   "start": 5.89,
+   "end": 6.12
+  },
+  {
+   "text": "it,",
+   "start": 6.12,
+   "end": 6.42
+  },
+  {
+   "text": "and",
+   "start": 6.42,
+   "end": 6.58
+  },
+  {
+   "text": "soon",
+   "start": 6.58,
+   "end": 6.83
+  },
+  {
+   "text": "your",
+   "start": 6.83,
+   "end": 6.99
+  },
+  {
+   "text": "eyes",
+   "start": 6.99,
+   "end": 7.3
+  },
+  {
+   "text": "sting.",
+   "start": 7.3,
+   "end": 8.22
+  },
+  {
+   "text": "The",
+   "start": 8.22,
+   "end": 8.39
+  },
+  {
+   "text": "onion",
+   "start": 8.39,
+   "end": 8.86
+  },
+  {
+   "text": "only",
+   "start": 8.86,
+   "end": 9.18
+  },
+  {
+   "text": "makes",
+   "start": 9.18,
+   "end": 9.44
+  },
+  {
+   "text": "its",
+   "start": 9.44,
+   "end": 9.6
+  },
+  {
+   "text": "stinging",
+   "start": 9.6,
+   "end": 9.97
+  },
+  {
+   "text": "gas",
+   "start": 9.97,
+   "end": 10.32
+  },
+  {
+   "text": "once",
+   "start": 10.32,
+   "end": 10.54
+  },
+  {
+   "text": "it's",
+   "start": 10.54,
+   "end": 10.72
+  },
+  {
+   "text": "cut.",
+   "start": 10.72,
+   "end": 11.4
+  },
+  {
+   "text": "Where",
+   "start": 11.4,
+   "end": 11.54
+  },
+  {
+   "text": "does",
+   "start": 11.54,
+   "end": 11.66
+  },
+  {
+   "text": "the",
+   "start": 11.66,
+   "end": 11.75
+  },
+  {
+   "text": "gas",
+   "start": 11.75,
+   "end": 12.07
+  },
+  {
+   "text": "come",
+   "start": 12.07,
+   "end": 12.32
+  },
+  {
+   "text": "from?",
+   "start": 12.32,
+   "end": 13.03
+  },
+  {
+   "text": "An",
+   "start": 14.0,
+   "end": 14.14
+  },
+  {
+   "text": "onion",
+   "start": 14.14,
+   "end": 14.55
+  },
+  {
+   "text": "is",
+   "start": 14.55,
+   "end": 14.7
+  },
+  {
+   "text": "built",
+   "start": 14.7,
+   "end": 14.97
+  },
+  {
+   "text": "from",
+   "start": 14.97,
+   "end": 15.19
+  },
+  {
+   "text": "tiny",
+   "start": 15.19,
+   "end": 15.64
+  },
+  {
+   "text": "cells,",
+   "start": 15.64,
+   "end": 16.15
+  },
+  {
+   "text": "like",
+   "start": 16.15,
+   "end": 16.39
+  },
+  {
+   "text": "rooms",
+   "start": 16.39,
+   "end": 16.79
+  },
+  {
+   "text": "with",
+   "start": 16.79,
+   "end": 16.95
+  },
+  {
+   "text": "walls.",
+   "start": 16.95,
+   "end": 17.99
+  },
+  {
+   "text": "Inside",
+   "start": 17.99,
+   "end": 18.46
+  },
+  {
+   "text": "each",
+   "start": 18.46,
+   "end": 18.68
+  },
+  {
+   "text": "one,",
+   "start": 18.68,
+   "end": 19.07
+  },
+  {
+   "text": "it",
+   "start": 19.07,
+   "end": 19.2
+  },
+  {
+   "text": "keeps",
+   "start": 19.2,
+   "end": 19.49
+  },
+  {
+   "text": "two",
+   "start": 19.49,
+   "end": 19.7
+  },
+  {
+   "text": "kinds",
+   "start": 19.7,
+   "end": 19.99
+  },
+  {
+   "text": "of",
+   "start": 19.99,
+   "end": 20.1
+  },
+  {
+   "text": "chemical",
+   "start": 20.1,
+   "end": 20.52
+  },
+  {
+   "text": "apart.",
+   "start": 20.52,
+   "end": 21.46
+  },
+  {
+   "text": "Your",
+   "start": 21.46,
+   "end": 21.62
+  },
+  {
+   "text": "knife",
+   "start": 21.62,
+   "end": 21.9
+  },
+  {
+   "text": "breaks",
+   "start": 21.9,
+   "end": 22.2
+  },
+  {
+   "text": "the",
+   "start": 22.2,
+   "end": 22.3
+  },
+  {
+   "text": "walls,",
+   "start": 22.3,
+   "end": 22.92
+  },
+  {
+   "text": "the",
+   "start": 22.92,
+   "end": 23.02
+  },
+  {
+   "text": "chemicals",
+   "start": 23.02,
+   "end": 23.52
+  },
+  {
+   "text": "mix,",
+   "start": 23.52,
+   "end": 23.98
+  },
+  {
+   "text": "and",
+   "start": 23.98,
+   "end": 24.09
+  },
+  {
+   "text": "they",
+   "start": 24.09,
+   "end": 24.23
+  },
+  {
+   "text": "make",
+   "start": 24.23,
+   "end": 24.41
+  },
+  {
+   "text": "a",
+   "start": 24.41,
+   "end": 24.48
+  },
+  {
+   "text": "gas.",
+   "start": 24.48,
+   "end": 25.41
+  },
+  {
+   "text": "How",
+   "start": 25.41,
+   "end": 25.56
+  },
+  {
+   "text": "does",
+   "start": 25.56,
+   "end": 25.69
+  },
+  {
+   "text": "a",
+   "start": 25.69,
+   "end": 25.75
+  },
+  {
+   "text": "gas",
+   "start": 25.75,
+   "end": 26.07
+  },
+  {
+   "text": "make",
+   "start": 26.07,
+   "end": 26.3
+  },
+  {
+   "text": "you",
+   "start": 26.3,
+   "end": 26.42
+  },
+  {
+   "text": "cry?",
+   "start": 26.42,
+   "end": 27.17
+  },
+  {
+   "text": "The",
+   "start": 28.12,
+   "end": 28.23
+  },
+  {
+   "text": "gas",
+   "start": 28.23,
+   "end": 28.57
+  },
+  {
+   "text": "drifts",
+   "start": 28.57,
+   "end": 28.91
+  },
+  {
+   "text": "up",
+   "start": 28.91,
+   "end": 29.1
+  },
+  {
+   "text": "to",
+   "start": 29.1,
+   "end": 29.19
+  },
+  {
+   "text": "your",
+   "start": 29.19,
+   "end": 29.36
+  },
+  {
+   "text": "eyes,",
+   "start": 29.36,
+   "end": 29.84
+  },
+  {
+   "text": "which",
+   "start": 29.84,
+   "end": 29.99
+  },
+  {
+   "text": "are",
+   "start": 29.99,
+   "end": 30.11
+  },
+  {
+   "text": "always",
+   "start": 30.11,
+   "end": 30.5
+  },
+  {
+   "text": "wet.",
+   "start": 30.5,
+   "end": 31.25
+  },
+  {
+   "text": "It",
+   "start": 31.25,
+   "end": 31.4
+  },
+  {
+   "text": "reacts",
+   "start": 31.4,
+   "end": 31.79
+  },
+  {
+   "text": "with",
+   "start": 31.79,
+   "end": 31.93
+  },
+  {
+   "text": "that",
+   "start": 31.93,
+   "end": 32.17
+  },
+  {
+   "text": "water",
+   "start": 32.17,
+   "end": 32.59
+  },
+  {
+   "text": "and",
+   "start": 32.59,
+   "end": 32.73
+  },
+  {
+   "text": "makes",
+   "start": 32.73,
+   "end": 32.96
+  },
+  {
+   "text": "a",
+   "start": 32.96,
+   "end": 33.01
+  },
+  {
+   "text": "little",
+   "start": 33.01,
+   "end": 33.26
+  },
+  {
+   "text": "acid.",
+   "start": 33.26,
+   "end": 34.2
+  },
+  {
+   "text": "Nerves",
+   "start": 34.2,
+   "end": 34.59
+  },
+  {
+   "text": "in",
+   "start": 34.59,
+   "end": 34.66
+  },
+  {
+   "text": "your",
+   "start": 34.66,
+   "end": 34.8
+  },
+  {
+   "text": "eye",
+   "start": 34.8,
+   "end": 35.06
+  },
+  {
+   "text": "feel",
+   "start": 35.06,
+   "end": 35.33
+  },
+  {
+   "text": "the",
+   "start": 35.33,
+   "end": 35.46
+  },
+  {
+   "text": "sting,",
+   "start": 35.46,
+   "end": 36.08
+  },
+  {
+   "text": "and",
+   "start": 36.08,
+   "end": 36.21
+  },
+  {
+   "text": "tears",
+   "start": 36.21,
+   "end": 36.62
+  },
+  {
+   "text": "come",
+   "start": 36.62,
+   "end": 36.8
+  },
+  {
+   "text": "to",
+   "start": 36.8,
+   "end": 36.9
+  },
+  {
+   "text": "wash",
+   "start": 36.9,
+   "end": 37.19
+  },
+  {
+   "text": "it",
+   "start": 37.19,
+   "end": 37.26
+  },
+  {
+   "text": "away.",
+   "start": 37.26,
+   "end": 38.12
+  },
+  {
+   "text": "So",
+   "start": 38.12,
+   "end": 38.33
+  },
+  {
+   "text": "can",
+   "start": 38.33,
+   "end": 38.45
+  },
+  {
+   "text": "you",
+   "start": 38.45,
+   "end": 38.58
+  },
+  {
+   "text": "stop",
+   "start": 38.58,
+   "end": 38.92
+  },
+  {
+   "text": "it?",
+   "start": 38.92,
+   "end": 39.5
+  },
+  {
+   "text": "A",
+   "start": 40.48,
+   "end": 40.56
+  },
+  {
+   "text": "blunt",
+   "start": 40.56,
+   "end": 40.85
+  },
+  {
+   "text": "knife",
+   "start": 40.85,
+   "end": 41.16
+  },
+  {
+   "text": "squashes",
+   "start": 41.16,
+   "end": 41.7
+  },
+  {
+   "text": "the",
+   "start": 41.7,
+   "end": 41.86
+  },
+  {
+   "text": "onion",
+   "start": 41.86,
+   "end": 42.23
+  },
+  {
+   "text": "before",
+   "start": 42.23,
+   "end": 42.54
+  },
+  {
+   "text": "it",
+   "start": 42.54,
+   "end": 42.62
+  },
+  {
+   "text": "cuts,",
+   "start": 42.62,
+   "end": 43.15
+  },
+  {
+   "text": "and",
+   "start": 43.15,
+   "end": 43.29
+  },
+  {
+   "text": "sprays",
+   "start": 43.29,
+   "end": 43.66
+  },
+  {
+   "text": "out",
+   "start": 43.66,
+   "end": 43.9
+  },
+  {
+   "text": "far",
+   "start": 43.9,
+   "end": 44.2
+  },
+  {
+   "text": "more",
+   "start": 44.2,
+   "end": 44.44
+  },
+  {
+   "text": "tiny",
+   "start": 44.44,
+   "end": 44.8
+  },
+  {
+   "text": "drops.",
+   "start": 44.8,
+   "end": 45.71
+  },
+  {
+   "text": "So",
+   "start": 45.71,
+   "end": 45.9
+  },
+  {
+   "text": "use",
+   "start": 45.9,
+   "end": 46.09
+  },
+  {
+   "text": "a",
+   "start": 46.09,
+   "end": 46.2
+  },
+  {
+   "text": "sharp",
+   "start": 46.2,
+   "end": 46.55
+  },
+  {
+   "text": "one,",
+   "start": 46.55,
+   "end": 46.9
+  },
+  {
+   "text": "and",
+   "start": 46.9,
+   "end": 47.04
+  },
+  {
+   "text": "cut",
+   "start": 47.04,
+   "end": 47.3
+  },
+  {
+   "text": "slowly.",
+   "start": 47.3,
+   "end": 48.29
+  },
+  {
+   "text": "Cooking",
+   "start": 48.29,
+   "end": 48.73
+  },
+  {
+   "text": "stops",
+   "start": 48.73,
+   "end": 49.08
+  },
+  {
+   "text": "the",
+   "start": 49.08,
+   "end": 49.18
+  },
+  {
+   "text": "gas",
+   "start": 49.18,
+   "end": 49.48
+  },
+  {
+   "text": "for",
+   "start": 49.48,
+   "end": 49.62
+  },
+  {
+   "text": "good,",
+   "start": 49.62,
+   "end": 50.18
+  },
+  {
+   "text": "because",
+   "start": 50.18,
+   "end": 50.49
+  },
+  {
+   "text": "heat",
+   "start": 50.49,
+   "end": 50.78
+  },
+  {
+   "text": "breaks",
+   "start": 50.78,
+   "end": 51.08
+  },
+  {
+   "text": "the",
+   "start": 51.08,
+   "end": 51.18
+  },
+  {
+   "text": "chemical",
+   "start": 51.18,
+   "end": 51.62
+  },
+  {
+   "text": "that",
+   "start": 51.62,
+   "end": 51.78
+  },
+  {
+   "text": "makes",
+   "start": 51.78,
+   "end": 52.09
+  },
+  {
+   "text": "it.",
+   "start": 52.09,
+   "end": 52.71
+  },
+  {
+   "text": "Your",
+   "start": 52.71,
+   "end": 52.88
+  },
+  {
+   "text": "knife",
+   "start": 52.88,
+   "end": 53.15
+  },
+  {
+   "text": "makes",
+   "start": 53.15,
+   "end": 53.43
+  },
+  {
+   "text": "the",
+   "start": 53.43,
+   "end": 53.53
+  },
+  {
+   "text": "gas,",
+   "start": 53.53,
+   "end": 54.08
+  },
+  {
+   "text": "and",
+   "start": 54.08,
+   "end": 54.19
+  },
+  {
+   "text": "your",
+   "start": 54.19,
+   "end": 54.34
+  },
+  {
+   "text": "tears",
+   "start": 54.34,
+   "end": 54.73
+  },
+  {
+   "text": "wash",
+   "start": 54.73,
+   "end": 55.01
+  },
+  {
+   "text": "it",
+   "start": 55.01,
+   "end": 55.09
+  },
+  {
+   "text": "away.",
+   "start": 55.09,
+   "end": 55.88
+  }
+ ],
+ "keys": [
+  [],
+  [],
+  [],
+  []
+ ]
+}
