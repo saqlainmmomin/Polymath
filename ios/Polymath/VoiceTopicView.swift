@@ -134,20 +134,25 @@ struct Narration: Decodable {
 struct VoiceTopicView: View {
     @Environment(Store.self) private var store
     @Environment(Shelf.self) private var shelf
+    @Environment(History.self) private var history
     let topic: Topic
     let narration: Narration
     let isCurrent: Bool
+    let covered: Bool   // the profile is open on top: the voice waits
     let audio: URL
+    @State private var held = false     // `covered` as it is now, for the start-up task below
+    @State private var resume = false   // play again once it is uncovered
     @State private var player: NarrationPlayer?   // made once, on first appearance: building it in init redid it on every redraw of the feed
     @State private var beat = 0
     @State private var chrome = true   // the player bar and its buttons; tapping the picture hides and shows them, as on X
     @State private var share = TopicShare()
     private let lines: [Range<Int>]
 
-    init(topic: Topic, narration: Narration, audio: URL, isCurrent: Bool) {
+    init(topic: Topic, narration: Narration, audio: URL, isCurrent: Bool, covered: Bool = false) {
         self.topic = topic
         self.narration = narration
         self.isCurrent = isCurrent
+        self.covered = covered
         self.audio = audio
         lines = narration.lines()
     }
@@ -188,7 +193,15 @@ struct VoiceTopicView: View {
                     .padding(.horizontal, 21).padding(.bottom, 18)
                 }
                 .onChange(of: narration.beat(at: t)) { _, b in withAnimation(.easeInOut(duration: 0.45)) { beat = b } }
+                .onChange(of: History.progress(at: t, of: narration.duration)) { _, p in
+                    if isCurrent, Launch.seek == nil { history.record(p, topic.id) }
+                }
             }
+        }
+        .onChange(of: covered, initial: true) { _, c in
+            held = c
+            if c { resume = player?.playing ?? false; player?.pause() }
+            else if resume, isCurrent { player?.play() }
         }
         .onDisappear { player?.rewind(); beat = 0 }   // switching to the text version must stop the voice
         .task(id: isCurrent) {
@@ -199,7 +212,7 @@ struct VoiceTopicView: View {
                 player.seek(s); chrome = false
             } else if isCurrent {
                 try? await Task.sleep(for: .milliseconds(500))   // let the feed's spring finish before the voice starts
-                if !Task.isCancelled { Launch.share ? shareVideo() : player.play() }
+                if !Task.isCancelled { if held { resume = true } else if Launch.share { shareVideo() } else { player.play() } }
             } else {
                 share.cancel(); player.rewind(); beat = 0
             }

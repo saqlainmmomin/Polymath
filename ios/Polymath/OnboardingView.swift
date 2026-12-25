@@ -64,7 +64,7 @@ private struct InterestsStep: View {
     @Binding var picked: Set<String>
     let back: () -> Void
     let done: () -> Void
-    private let maximum = 7
+    private let maximum = SubjectGrid.maximum
 
     // Zinc greys from the design, inverted for dark mode.
     private let bg = Color(light: 0xFFFFFF, dark: 0x09090B)
@@ -72,7 +72,6 @@ private struct InterestsStep: View {
     private let body2 = Color(light: 0x71717A, dark: 0xA1A1AA)
     private let label = Color(light: 0x3F3F46, dark: 0xD4D4D8)
     private let faint = Color(light: 0xA1A1AA, dark: 0x71717A)
-    private let border = Color(light: 0xE4E4E7, dark: 0x27272A)
     private let off = Color(light: 0xF4F4F5, dark: 0x18181B)
 
     var body: some View {
@@ -86,25 +85,13 @@ private struct InterestsStep: View {
                     Text("Pick up to \(maximum) subjects you're curious about.").font(.system(size: 16, design: .rounded)).foregroundStyle(body2)
                         .lineSpacing(3).fixedSize(horizontal: false, vertical: true)
                 }
-                LazyVGrid(columns: [GridItem(.flexible(), spacing: 12), GridItem(.flexible(), spacing: 12)], spacing: 12) {
-                    ForEach(Subject.all, id: \.name) { s in
-                        let on = picked.contains(s.name)
-                        Tile(subject: s, on: on, full: !on && picked.count >= maximum, label: label, faint: faint, border: border) { toggle(s.name) }
-                    }
-                }
+                SubjectGrid(picked: $picked)
             }
             .padding(.horizontal, 21)
         }
         .scrollIndicators(.hidden)
         .safeAreaInset(edge: .bottom, spacing: 0) { bottomBar }
         .background(bg.ignoresSafeArea())
-    }
-
-    private func toggle(_ s: String) {
-        if picked.contains(s) { picked.remove(s) }
-        else if picked.count < maximum { picked.insert(s) }
-        else { UINotificationFeedbackGenerator().notificationOccurred(.warning); return }
-        UIImpactFeedbackGenerator(style: .light).impactOccurred()
     }
 
     private var bottomBar: some View {
@@ -129,6 +116,29 @@ private struct InterestsStep: View {
                 .allowsHitTesting(false)
         }
         .background(bg.ignoresSafeArea(edges: .bottom))
+    }
+}
+
+/// Every subject as a tile, up to `maximum` picked. Used at first launch and when editing the profile.
+struct SubjectGrid: View {
+    @Binding var picked: Set<String>
+    static let maximum = 7
+
+    var body: some View {
+        LazyVGrid(columns: [GridItem(.flexible(), spacing: 12), GridItem(.flexible(), spacing: 12)], spacing: 12) {
+            ForEach(Subject.all, id: \.name) { s in
+                let on = picked.contains(s.name)
+                Tile(subject: s, on: on, full: !on && picked.count >= Self.maximum, label: Color(light: 0x3F3F46, dark: 0xD4D4D8),
+                     faint: Color(light: 0xA1A1AA, dark: 0x71717A), border: Color(light: 0xE4E4E7, dark: 0x27272A)) { toggle(s.name) }
+            }
+        }
+    }
+
+    private func toggle(_ s: String) {
+        if picked.contains(s) { picked.remove(s) }
+        else if picked.count < Self.maximum { picked.insert(s) }
+        else { UINotificationFeedbackGenerator().notificationOccurred(.warning); return }
+        UIImpactFeedbackGenerator(style: .light).impactOccurred()
     }
 }
 
@@ -161,16 +171,17 @@ private struct Tile: View {
             }
             .contentShape(RoundedRectangle(cornerRadius: 16))
         }
-        .buttonStyle(Press())
+        .buttonStyle(TapOnly())
         .animation(.spring(response: 0.3, dampingFraction: 0.7), value: on)
         .accessibilityLabel(subject.name)
         .accessibilityAddTraits(on ? .isSelected : [])
     }
 }
 
-private struct Press: ButtonStyle {
+/// For buttons in a scrolling sheet: a slow scroll that starts on an ordinary button also presses it when the finger lifts.
+struct TapOnly: PrimitiveButtonStyle {
     func makeBody(configuration: Configuration) -> some View {
-        configuration.label.scaleEffect(configuration.isPressed ? 0.96 : 1).animation(.easeOut(duration: 0.15), value: configuration.isPressed)
+        configuration.label.onTapGesture { configuration.trigger() }
     }
 }
 

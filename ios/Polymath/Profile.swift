@@ -57,3 +57,32 @@ enum Subject {
     func toggleLike(_ id: String) { liked.formSymmetricDifference([id]); UserDefaults.standard.set(Array(liked), forKey: Self.likedKey) }
     func toggleSave(_ id: String) { saved.formSymmetricDifference([id]); UserDefaults.standard.set(Array(saved), forKey: Self.savedKey) }
 }
+
+/// Which topics have been played, kept on the device. It orders the feed at the next launch (Store) and fills "Watched lately" on the profile.
+@Observable final class History {
+    private static let startedKey = "history.started", watchedKey = "history.watched"
+    private(set) var started: Set<String>            // played for a few seconds
+    private(set) var watched: [String: Double]       // played almost to the end: when, in seconds since 1970
+
+    init() {
+        let d = UserDefaults.standard
+        if ProcessInfo.processInfo.arguments.contains("--reset-history") {
+            [Self.startedKey, Self.watchedKey].forEach(d.removeObject(forKey:))
+        }
+        started = Set(d.stringArray(forKey: Self.startedKey) ?? [])
+        watched = d.dictionary(forKey: Self.watchedKey) as? [String: Double] ?? [:]
+    }
+
+    enum Progress { case none, started, watched }
+    /// Swiping straight past a topic doesn't count as starting it, and the last few seconds aren't needed to have watched it.
+    static func progress(at t: Double, of duration: Double) -> Progress { t >= duration * 0.85 ? .watched : t >= 3 ? .started : .none }
+
+    func record(_ p: Progress, _ id: String) {
+        guard p != .none else { return }
+        if started.insert(id).inserted { UserDefaults.standard.set(Array(started), forKey: Self.startedKey) }
+        if p == .watched {
+            watched[id] = Date().timeIntervalSince1970
+            UserDefaults.standard.set(watched, forKey: Self.watchedKey)
+        }
+    }
+}
