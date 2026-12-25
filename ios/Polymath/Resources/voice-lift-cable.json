@@ -1,0 +1,1088 @@
+{
+ "voice": "af_heart",
+ "duration": 67.6,
+ "beats": [
+  0.0,
+  19.3,
+  37.35,
+  53.6
+ ],
+ "words": [
+  {
+   "text": "What",
+   "start": 0.25,
+   "end": 0.42
+  },
+  {
+   "text": "stops",
+   "start": 0.42,
+   "end": 0.74
+  },
+  {
+   "text": "a",
+   "start": 0.74,
+   "end": 0.82
+  },
+  {
+   "text": "lift",
+   "start": 0.82,
+   "end": 1.11
+  },
+  {
+   "text": "falling",
+   "start": 1.11,
+   "end": 1.52
+  },
+  {
+   "text": "if",
+   "start": 1.52,
+   "end": 1.64
+  },
+  {
+   "text": "its",
+   "start": 1.64,
+   "end": 1.8
+  },
+  {
+   "text": "cable",
+   "start": 1.8,
+   "end": 2.16
+  },
+  {
+   "text": "snaps?",
+   "start": 2.16,
+   "end": 3.1
+  },
+  {
+   "text": "You",
+   "start": 3.1,
+   "end": 3.23
+  },
+  {
+   "text": "step",
+   "start": 3.23,
+   "end": 3.5
+  },
+  {
+   "text": "in,",
+   "start": 3.5,
+   "end": 3.83
+  },
+  {
+   "text": "the",
+   "start": 3.83,
+   "end": 3.92
+  },
+  {
+   "text": "doors",
+   "start": 3.92,
+   "end": 4.29
+  },
+  {
+   "text": "close,",
+   "start": 4.29,
+   "end": 4.75
+  },
+  {
+   "text": "and",
+   "start": 4.75,
+   "end": 4.86
+  },
+  {
+   "text": "you're",
+   "start": 4.86,
+   "end": 5.0
+  },
+  {
+   "text": "hanging",
+   "start": 5.0,
+   "end": 5.38
+  },
+  {
+   "text": "in",
+   "start": 5.38,
+   "end": 5.46
+  },
+  {
+   "text": "a",
+   "start": 5.46,
+   "end": 5.58
+  },
+  {
+   "text": "tall,",
+   "start": 5.58,
+   "end": 6.1
+  },
+  {
+   "text": "empty",
+   "start": 6.1,
+   "end": 6.46
+  },
+  {
+   "text": "shaft.",
+   "start": 6.46,
+   "end": 7.35
+  },
+  {
+   "text": "But",
+   "start": 7.35,
+   "end": 7.49
+  },
+  {
+   "text": "a",
+   "start": 7.49,
+   "end": 7.59
+  },
+  {
+   "text": "lift",
+   "start": 7.59,
+   "end": 7.88
+  },
+  {
+   "text": "doesn't",
+   "start": 7.88,
+   "end": 8.15
+  },
+  {
+   "text": "hang",
+   "start": 8.15,
+   "end": 8.43
+  },
+  {
+   "text": "from",
+   "start": 8.43,
+   "end": 8.62
+  },
+  {
+   "text": "one",
+   "start": 8.62,
+   "end": 8.86
+  },
+  {
+   "text": "steel",
+   "start": 8.86,
+   "end": 9.22
+  },
+  {
+   "text": "rope.",
+   "start": 9.22,
+   "end": 9.95
+  },
+  {
+   "text": "It",
+   "start": 9.95,
+   "end": 10.1
+  },
+  {
+   "text": "usually",
+   "start": 10.1,
+   "end": 10.47
+  },
+  {
+   "text": "has",
+   "start": 10.47,
+   "end": 10.74
+  },
+  {
+   "text": "four",
+   "start": 10.74,
+   "end": 10.97
+  },
+  {
+   "text": "to",
+   "start": 10.97,
+   "end": 11.12
+  },
+  {
+   "text": "eight,",
+   "start": 11.12,
+   "end": 11.53
+  },
+  {
+   "text": "and",
+   "start": 11.53,
+   "end": 11.65
+  },
+  {
+   "text": "any",
+   "start": 11.65,
+   "end": 11.85
+  },
+  {
+   "text": "one",
+   "start": 11.85,
+   "end": 11.99
+  },
+  {
+   "text": "of",
+   "start": 11.99,
+   "end": 12.06
+  },
+  {
+   "text": "them",
+   "start": 12.06,
+   "end": 12.2
+  },
+  {
+   "text": "could",
+   "start": 12.2,
+   "end": 12.32
+  },
+  {
+   "text": "hold",
+   "start": 12.32,
+   "end": 12.56
+  },
+  {
+   "text": "it",
+   "start": 12.56,
+   "end": 12.65
+  },
+  {
+   "text": "alone.",
+   "start": 12.65,
+   "end": 13.57
+  },
+  {
+   "text": "So",
+   "start": 13.57,
+   "end": 13.78
+  },
+  {
+   "text": "if",
+   "start": 13.78,
+   "end": 13.89
+  },
+  {
+   "text": "a",
+   "start": 13.89,
+   "end": 13.97
+  },
+  {
+   "text": "rope",
+   "start": 13.97,
+   "end": 14.29
+  },
+  {
+   "text": "snaps,",
+   "start": 14.29,
+   "end": 14.85
+  },
+  {
+   "text": "the",
+   "start": 14.85,
+   "end": 14.97
+  },
+  {
+   "text": "lift",
+   "start": 14.97,
+   "end": 15.25
+  },
+  {
+   "text": "just",
+   "start": 15.25,
+   "end": 15.45
+  },
+  {
+   "text": "stays",
+   "start": 15.45,
+   "end": 15.82
+  },
+  {
+   "text": "there.",
+   "start": 15.82,
+   "end": 16.52
+  },
+  {
+   "text": "But",
+   "start": 16.52,
+   "end": 16.68
+  },
+  {
+   "text": "what",
+   "start": 16.68,
+   "end": 16.81
+  },
+  {
+   "text": "if",
+   "start": 16.81,
+   "end": 16.95
+  },
+  {
+   "text": "every",
+   "start": 16.95,
+   "end": 17.25
+  },
+  {
+   "text": "rope",
+   "start": 17.25,
+   "end": 17.55
+  },
+  {
+   "text": "broke",
+   "start": 17.55,
+   "end": 17.76
+  },
+  {
+   "text": "at",
+   "start": 17.76,
+   "end": 17.85
+  },
+  {
+   "text": "once?",
+   "start": 17.85,
+   "end": 18.6
+  },
+  {
+   "text": "Then",
+   "start": 19.55,
+   "end": 19.76
+  },
+  {
+   "text": "something",
+   "start": 19.76,
+   "end": 20.1
+  },
+  {
+   "text": "at",
+   "start": 20.1,
+   "end": 20.19
+  },
+  {
+   "text": "the",
+   "start": 20.19,
+   "end": 20.29
+  },
+  {
+   "text": "top",
+   "start": 20.29,
+   "end": 20.54
+  },
+  {
+   "text": "of",
+   "start": 20.54,
+   "end": 20.61
+  },
+  {
+   "text": "the",
+   "start": 20.61,
+   "end": 20.74
+  },
+  {
+   "text": "shaft",
+   "start": 20.74,
+   "end": 21.1
+  },
+  {
+   "text": "would",
+   "start": 21.1,
+   "end": 21.25
+  },
+  {
+   "text": "notice.",
+   "start": 21.25,
+   "end": 22.31
+  },
+  {
+   "text": "A",
+   "start": 22.31,
+   "end": 22.45
+  },
+  {
+   "text": "thin",
+   "start": 22.45,
+   "end": 22.81
+  },
+  {
+   "text": "extra",
+   "start": 22.81,
+   "end": 23.23
+  },
+  {
+   "text": "rope",
+   "start": 23.23,
+   "end": 23.56
+  },
+  {
+   "text": "runs",
+   "start": 23.56,
+   "end": 23.85
+  },
+  {
+   "text": "from",
+   "start": 23.85,
+   "end": 23.99
+  },
+  {
+   "text": "the",
+   "start": 23.99,
+   "end": 24.08
+  },
+  {
+   "text": "lift",
+   "start": 24.08,
+   "end": 24.31
+  },
+  {
+   "text": "up",
+   "start": 24.31,
+   "end": 24.5
+  },
+  {
+   "text": "around",
+   "start": 24.5,
+   "end": 24.81
+  },
+  {
+   "text": "a",
+   "start": 24.81,
+   "end": 24.88
+  },
+  {
+   "text": "wheel,",
+   "start": 24.88,
+   "end": 25.5
+  },
+  {
+   "text": "so",
+   "start": 25.5,
+   "end": 25.65
+  },
+  {
+   "text": "the",
+   "start": 25.65,
+   "end": 25.79
+  },
+  {
+   "text": "wheel",
+   "start": 25.79,
+   "end": 26.11
+  },
+  {
+   "text": "turns",
+   "start": 26.11,
+   "end": 26.55
+  },
+  {
+   "text": "whenever",
+   "start": 26.55,
+   "end": 26.89
+  },
+  {
+   "text": "the",
+   "start": 26.89,
+   "end": 26.98
+  },
+  {
+   "text": "lift",
+   "start": 26.98,
+   "end": 27.25
+  },
+  {
+   "text": "moves.",
+   "start": 27.25,
+   "end": 28.25
+  },
+  {
+   "text": "If",
+   "start": 28.25,
+   "end": 28.45
+  },
+  {
+   "text": "the",
+   "start": 28.45,
+   "end": 28.55
+  },
+  {
+   "text": "lift",
+   "start": 28.55,
+   "end": 28.83
+  },
+  {
+   "text": "drops",
+   "start": 28.83,
+   "end": 29.19
+  },
+  {
+   "text": "too",
+   "start": 29.19,
+   "end": 29.39
+  },
+  {
+   "text": "fast,",
+   "start": 29.39,
+   "end": 30.2
+  },
+  {
+   "text": "small",
+   "start": 30.2,
+   "end": 30.6
+  },
+  {
+   "text": "weights",
+   "start": 30.6,
+   "end": 30.86
+  },
+  {
+   "text": "on",
+   "start": 30.86,
+   "end": 30.96
+  },
+  {
+   "text": "the",
+   "start": 30.96,
+   "end": 31.05
+  },
+  {
+   "text": "wheel",
+   "start": 31.05,
+   "end": 31.36
+  },
+  {
+   "text": "swing",
+   "start": 31.36,
+   "end": 31.64
+  },
+  {
+   "text": "outward",
+   "start": 31.64,
+   "end": 32.16
+  },
+  {
+   "text": "and",
+   "start": 32.16,
+   "end": 32.31
+  },
+  {
+   "text": "jam",
+   "start": 32.31,
+   "end": 32.62
+  },
+  {
+   "text": "it",
+   "start": 32.62,
+   "end": 32.79
+  },
+  {
+   "text": "solid.",
+   "start": 32.79,
+   "end": 33.67
+  },
+  {
+   "text": "So",
+   "start": 33.67,
+   "end": 33.88
+  },
+  {
+   "text": "how",
+   "start": 33.88,
+   "end": 34.04
+  },
+  {
+   "text": "does",
+   "start": 34.04,
+   "end": 34.19
+  },
+  {
+   "text": "a",
+   "start": 34.19,
+   "end": 34.29
+  },
+  {
+   "text": "jammed",
+   "start": 34.29,
+   "end": 34.69
+  },
+  {
+   "text": "wheel",
+   "start": 34.69,
+   "end": 35.05
+  },
+  {
+   "text": "catch",
+   "start": 35.05,
+   "end": 35.26
+  },
+  {
+   "text": "a",
+   "start": 35.26,
+   "end": 35.39
+  },
+  {
+   "text": "falling",
+   "start": 35.39,
+   "end": 35.85
+  },
+  {
+   "text": "lift?",
+   "start": 35.85,
+   "end": 36.65
+  },
+  {
+   "text": "When",
+   "start": 37.6,
+   "end": 37.71
+  },
+  {
+   "text": "the",
+   "start": 37.71,
+   "end": 37.8
+  },
+  {
+   "text": "wheel",
+   "start": 37.8,
+   "end": 38.05
+  },
+  {
+   "text": "stops,",
+   "start": 38.05,
+   "end": 38.6
+  },
+  {
+   "text": "its",
+   "start": 38.6,
+   "end": 38.84
+  },
+  {
+   "text": "thin",
+   "start": 38.84,
+   "end": 39.08
+  },
+  {
+   "text": "rope",
+   "start": 39.08,
+   "end": 39.35
+  },
+  {
+   "text": "stops",
+   "start": 39.35,
+   "end": 39.74
+  },
+  {
+   "text": "too,",
+   "start": 39.74,
+   "end": 40.38
+  },
+  {
+   "text": "but",
+   "start": 40.38,
+   "end": 40.51
+  },
+  {
+   "text": "the",
+   "start": 40.51,
+   "end": 40.64
+  },
+  {
+   "text": "lift",
+   "start": 40.64,
+   "end": 40.98
+  },
+  {
+   "text": "is",
+   "start": 40.98,
+   "end": 41.1
+  },
+  {
+   "text": "still",
+   "start": 41.1,
+   "end": 41.38
+  },
+  {
+   "text": "going",
+   "start": 41.38,
+   "end": 41.7
+  },
+  {
+   "text": "down.",
+   "start": 41.7,
+   "end": 42.58
+  },
+  {
+   "text": "So",
+   "start": 42.58,
+   "end": 42.77
+  },
+  {
+   "text": "the",
+   "start": 42.77,
+   "end": 42.9
+  },
+  {
+   "text": "rope",
+   "start": 42.9,
+   "end": 43.25
+  },
+  {
+   "text": "yanks",
+   "start": 43.25,
+   "end": 43.62
+  },
+  {
+   "text": "a",
+   "start": 43.62,
+   "end": 43.73
+  },
+  {
+   "text": "lever",
+   "start": 43.73,
+   "end": 44.05
+  },
+  {
+   "text": "on",
+   "start": 44.05,
+   "end": 44.16
+  },
+  {
+   "text": "the",
+   "start": 44.16,
+   "end": 44.25
+  },
+  {
+   "text": "lift.",
+   "start": 44.25,
+   "end": 45.15
+  },
+  {
+   "text": "That",
+   "start": 45.15,
+   "end": 45.4
+  },
+  {
+   "text": "lever",
+   "start": 45.4,
+   "end": 45.73
+  },
+  {
+   "text": "closes",
+   "start": 45.73,
+   "end": 46.21
+  },
+  {
+   "text": "steel",
+   "start": 46.21,
+   "end": 46.59
+  },
+  {
+   "text": "jaws",
+   "start": 46.59,
+   "end": 46.99
+  },
+  {
+   "text": "on",
+   "start": 46.99,
+   "end": 47.09
+  },
+  {
+   "text": "the",
+   "start": 47.09,
+   "end": 47.17
+  },
+  {
+   "text": "rails",
+   "start": 47.17,
+   "end": 47.6
+  },
+  {
+   "text": "at",
+   "start": 47.6,
+   "end": 47.7
+  },
+  {
+   "text": "both",
+   "start": 47.7,
+   "end": 47.99
+  },
+  {
+   "text": "sides,",
+   "start": 47.99,
+   "end": 48.7
+  },
+  {
+   "text": "and",
+   "start": 48.7,
+   "end": 48.81
+  },
+  {
+   "text": "they",
+   "start": 48.81,
+   "end": 48.91
+  },
+  {
+   "text": "squeeze",
+   "start": 48.91,
+   "end": 49.34
+  },
+  {
+   "text": "until",
+   "start": 49.34,
+   "end": 49.64
+  },
+  {
+   "text": "the",
+   "start": 49.64,
+   "end": 49.73
+  },
+  {
+   "text": "lift",
+   "start": 49.73,
+   "end": 49.98
+  },
+  {
+   "text": "stops.",
+   "start": 49.98,
+   "end": 50.94
+  },
+  {
+   "text": "What",
+   "start": 50.94,
+   "end": 51.09
+  },
+  {
+   "text": "if",
+   "start": 51.09,
+   "end": 51.19
+  },
+  {
+   "text": "the",
+   "start": 51.19,
+   "end": 51.29
+  },
+  {
+   "text": "power",
+   "start": 51.29,
+   "end": 51.7
+  },
+  {
+   "text": "is",
+   "start": 51.7,
+   "end": 51.83
+  },
+  {
+   "text": "out",
+   "start": 51.83,
+   "end": 52.03
+  },
+  {
+   "text": "as",
+   "start": 52.03,
+   "end": 52.17
+  },
+  {
+   "text": "well?",
+   "start": 52.17,
+   "end": 52.9
+  },
+  {
+   "text": "It",
+   "start": 53.85,
+   "end": 53.96
+  },
+  {
+   "text": "doesn't",
+   "start": 53.96,
+   "end": 54.23
+  },
+  {
+   "text": "matter,",
+   "start": 54.23,
+   "end": 54.68
+  },
+  {
+   "text": "because",
+   "start": 54.68,
+   "end": 55.01
+  },
+  {
+   "text": "none",
+   "start": 55.01,
+   "end": 55.19
+  },
+  {
+   "text": "of",
+   "start": 55.19,
+   "end": 55.26
+  },
+  {
+   "text": "these",
+   "start": 55.26,
+   "end": 55.48
+  },
+  {
+   "text": "brakes",
+   "start": 55.48,
+   "end": 55.91
+  },
+  {
+   "text": "need",
+   "start": 55.91,
+   "end": 56.15
+  },
+  {
+   "text": "electricity.",
+   "start": 56.15,
+   "end": 57.49
+  },
+  {
+   "text": "The",
+   "start": 57.49,
+   "end": 57.64
+  },
+  {
+   "text": "falling",
+   "start": 57.64,
+   "end": 58.05
+  },
+  {
+   "text": "lift",
+   "start": 58.05,
+   "end": 58.43
+  },
+  {
+   "text": "spins",
+   "start": 58.43,
+   "end": 58.88
+  },
+  {
+   "text": "the",
+   "start": 58.88,
+   "end": 59.01
+  },
+  {
+   "text": "wheel,",
+   "start": 59.01,
+   "end": 59.62
+  },
+  {
+   "text": "the",
+   "start": 59.62,
+   "end": 59.76
+  },
+  {
+   "text": "wheel",
+   "start": 59.76,
+   "end": 60.05
+  },
+  {
+   "text": "stops",
+   "start": 60.05,
+   "end": 60.4
+  },
+  {
+   "text": "the",
+   "start": 60.4,
+   "end": 60.5
+  },
+  {
+   "text": "rope,",
+   "start": 60.5,
+   "end": 61.1
+  },
+  {
+   "text": "and",
+   "start": 61.1,
+   "end": 61.21
+  },
+  {
+   "text": "the",
+   "start": 61.21,
+   "end": 61.3
+  },
+  {
+   "text": "rope",
+   "start": 61.3,
+   "end": 61.65
+  },
+  {
+   "text": "shuts",
+   "start": 61.65,
+   "end": 61.98
+  },
+  {
+   "text": "the",
+   "start": 61.98,
+   "end": 62.08
+  },
+  {
+   "text": "jaws.",
+   "start": 62.08,
+   "end": 63.08
+  },
+  {
+   "text": "If",
+   "start": 63.08,
+   "end": 63.25
+  },
+  {
+   "text": "a",
+   "start": 63.25,
+   "end": 63.36
+  },
+  {
+   "text": "lift",
+   "start": 63.36,
+   "end": 63.65
+  },
+  {
+   "text": "ever",
+   "start": 63.65,
+   "end": 63.95
+  },
+  {
+   "text": "starts",
+   "start": 63.95,
+   "end": 64.3
+  },
+  {
+   "text": "to",
+   "start": 64.3,
+   "end": 64.44
+  },
+  {
+   "text": "fall,",
+   "start": 64.44,
+   "end": 65.03
+  },
+  {
+   "text": "its",
+   "start": 65.03,
+   "end": 65.24
+  },
+  {
+   "text": "own",
+   "start": 65.24,
+   "end": 65.54
+  },
+  {
+   "text": "speed",
+   "start": 65.54,
+   "end": 66.0
+  },
+  {
+   "text": "slams",
+   "start": 66.0,
+   "end": 66.46
+  },
+  {
+   "text": "on",
+   "start": 66.46,
+   "end": 66.56
+  },
+  {
+   "text": "the",
+   "start": 66.56,
+   "end": 66.65
+  },
+  {
+   "text": "brakes.",
+   "start": 66.65,
+   "end": 67.5
+  }
+ ],
+ "keys": [
+  [],
+  [],
+  [],
+  []
+ ]
+}

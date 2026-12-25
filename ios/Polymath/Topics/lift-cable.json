@@ -1,0 +1,87 @@
+{
+  "id": "lift-cable",
+  "title": "What stops a lift falling if its cable snaps?",
+  "kind": "full",
+  "theme": "machines",
+  "style": "blueprint",
+  "cards": [
+    {
+      "type": "card",
+      "title": "A lift hangs from several ropes, not one",
+      "text": "You step in, the doors close, and you're hanging in a tall, empty shaft. But a lift doesn't hang from one steel rope. It usually has four to eight, and any one of them could hold it alone. So if a rope snaps, the lift just stays there.",
+      "hook": "But what if every rope broke at once?",
+      "visual": {
+        "type": "diagram",
+        "notes": [
+          "A lift hangs in its shaft on five ropes",
+          "One rope snaps and the lift stays"
+        ],
+        "labels": [
+          "STEEL ROPES",
+          "LIFT"
+        ]
+      }
+    },
+    {
+      "type": "card",
+      "title": "A wheel at the top feels the lift speeding up",
+      "text": "Then something at the top of the shaft would notice. A thin extra rope runs from the lift up around a wheel, so the wheel turns whenever the lift moves. If the lift drops too fast, small weights on the wheel swing outward and jam it solid.",
+      "hook": "So how does a jammed wheel catch a falling lift?",
+      "visual": {
+        "type": "diagram",
+        "notes": [
+          "The wheel turns with the lift",
+          "It spins faster, weights swing out, it jams"
+        ],
+        "labels": [
+          "WHEEL",
+          "THIN ROPE",
+          "WEIGHTS"
+        ]
+      }
+    },
+    {
+      "type": "card",
+      "title": "The stopped rope pulls the brakes on",
+      "text": "When the wheel stops, its thin rope stops too, but the lift is still going down. So the rope yanks a lever on the lift. That lever closes steel jaws on the rails at both sides, and they squeeze until the lift stops.",
+      "hook": "What if the power is out as well?",
+      "visual": {
+        "type": "diagram",
+        "notes": [
+          "The rope holds still while the lift sinks",
+          "The lever tips up and the jaws bite the rails"
+        ],
+        "labels": [
+          "LEVER",
+          "JAWS",
+          "RAIL"
+        ]
+      }
+    },
+    {
+      "type": "card",
+      "title": "The fall sets off its own brakes",
+      "text": "It doesn't matter, because none of these brakes need electricity. The falling lift spins the wheel, the wheel stops the rope, and the rope shuts the jaws.",
+      "takeaway": "If a lift ever starts to fall, its own speed slams on the brakes.",
+      "visual": {
+        "type": "diagram",
+        "notes": [
+          "The whole shaft: the lift drops, the wheel jams, the jaws bite, the lift stops"
+        ],
+        "labels": [
+          "NO POWER",
+          "TOO FAST",
+          "JAWS SHUT"
+        ]
+      }
+    },
+    {
+      "type": "more",
+      "links": [
+        "bike-gears",
+        "car-engine",
+        "cold-phone"
+      ]
+    }
+  ]
+}

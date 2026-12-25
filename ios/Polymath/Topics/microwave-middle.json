@@ -1,0 +1,87 @@
+{
+  "id": "microwave-middle",
+  "title": "Why can microwaved food stay cold in the middle?",
+  "kind": "full",
+  "theme": "food",
+  "style": "airbrush",
+  "cards": [
+    {
+      "type": "card",
+      "title": "The edge burns while the middle stays cold",
+      "text": "You bite into last night's leftovers, and the edge burns your tongue while the middle is still fridge cold. The heat didn't come from the oven's walls, because microwaves just bounce off the metal. They pass straight through the plate, and go into the food.",
+      "hook": "So what do they do once they're in there?",
+      "visual": {
+        "type": "diagram",
+        "notes": [
+          "A bowl of leftovers, red at the edge and blue in the middle",
+          "Waves bounce off the walls and enter the food"
+        ],
+        "labels": [
+          "HOT EDGE",
+          "COLD MIDDLE",
+          "MICROWAVES"
+        ]
+      }
+    },
+    {
+      "type": "card",
+      "title": "The waves twist the water in your food",
+      "text": "They grab hold of the water. Each tiny piece of water, called a molecule, has a positive end and a negative end. The wave keeps flipping its pull, so the molecules twist back and forth and bump into their neighbours. All that jostling is heat.",
+      "hook": "Then why doesn't the middle get just as hot?",
+      "visual": {
+        "type": "diagram",
+        "notes": [
+          "Water molecules sit still",
+          "The wave flips and they twist and bump, and the food reddens"
+        ],
+        "labels": [
+          "WATER MOLECULE",
+          "WAVE",
+          "HEAT"
+        ]
+      }
+    },
+    {
+      "type": "card",
+      "title": "The waves run out on the way in",
+      "text": "Because the waves get used up on the way in. In thick food, most of them are gone after about three centimetres, roughly the width of two fingers. Past that, the middle warms up only as heat creeps in from the hot part around it.",
+      "hook": "So how do you get the middle hot?",
+      "visual": {
+        "type": "diagram",
+        "notes": [
+          "Waves enter and fade",
+          "The outside goes red and the middle stays blue"
+        ],
+        "labels": [
+          "TWO FINGERS DEEP",
+          "COLD MIDDLE"
+        ]
+      }
+    },
+    {
+      "type": "card",
+      "title": "Stirring and waiting finish the job",
+      "text": "You help the heat travel. Stir halfway through, and cold food from the middle swaps places with hot food from the edge. Then let it stand for at least three minutes, because the heat keeps spreading after the oven stops.",
+      "takeaway": "Microwaves heat the outside of thick food, and the middle has to wait its turn.",
+      "visual": {
+        "type": "diagram",
+        "notes": [
+          "A spoon swaps hot and cold",
+          "The colour evens out"
+        ],
+        "labels": [
+          "STIR",
+          "WAIT"
+        ]
+      }
+    },
+    {
+      "type": "more",
+      "links": [
+        "cold-phone",
+        "feel-wet",
+        "sky-blue"
+      ]
+    }
+  ]
+}

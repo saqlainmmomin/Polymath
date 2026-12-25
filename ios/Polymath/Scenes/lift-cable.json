@@ -1,0 +1,1627 @@
+{
+ "scenes": [
+  {
+   "card": 0,
+   "label": "A lift car with a passenger hangs in a tall shaft on five steel ropes; one rope snaps and the car stays where it is.",
+   "elements": [
+    {
+     "rect": [
+      84,
+      0,
+      8,
+      272
+     ],
+     "stroke": "none",
+     "hatch": {
+      "spacing": 4,
+      "alpha": 0.5
+     }
+    },
+    {
+     "path": "M92 0 L92 272",
+     "width": 1.6
+    },
+    {
+     "rect": [
+      250,
+      0,
+      8,
+      272
+     ],
+     "stroke": "none",
+     "hatch": {
+      "spacing": 4,
+      "alpha": 0.5
+     }
+    },
+    {
+     "path": "M250 0 L250 272",
+     "width": 1.6
+    },
+    {
+     "id": "ropes",
+     "group": [
+      {
+       "path": "M151 0 L151 118",
+       "width": 1.6
+      },
+      {
+       "path": "M161 0 L161 118",
+       "width": 1.6
+      },
+      {
+       "path": "M171 0 L171 118",
+       "width": 1.6
+      },
+      {
+       "path": "M191 0 L191 118",
+       "width": 1.6
+      }
+     ]
+    },
+    {
+     "id": "whole",
+     "path": "M181 0 L181 118",
+     "width": 1.6
+    },
+    {
+     "id": "rt",
+     "hidden": true,
+     "group": [
+      {
+       "path": "M0 -60 L0 0 M0 0 L-3 5 M0 0 L0 7 M0 0 L3 5",
+       "width": 1.6
+      }
+     ],
+     "at": [
+      181,
+      60
+     ]
+    },
+    {
+     "id": "rb",
+     "group": [
+      {
+       "path": "M0 0 L0 -58 M0 -58 L-3 -63 M0 -58 L3 -63",
+       "width": 1.6
+      }
+     ],
+     "at": [
+      181,
+      118
+     ],
+     "hidden": true
+    },
+    {
+     "id": "car",
+     "group": [
+      {
+       "path": "M-32 0 L-26 -10 L26 -10 L32 0 Z",
+       "fill": "side"
+      },
+      {
+       "rect": [
+        -56.0,
+        0,
+        112,
+        128,
+        3
+       ],
+       "fill": "face",
+       "width": 1.8
+      },
+      {
+       "rect": [
+        -56.0,
+        0,
+        112,
+        8,
+        2
+       ],
+       "fill": "side",
+       "hatch": {
+        "spacing": 4
+       }
+      },
+      {
+       "rect": [
+        -56.0,
+        120,
+        112,
+        8,
+        2
+       ],
+       "fill": "side",
+       "hatch": {
+        "spacing": 4
+       }
+      },
+      {
+       "path": "M-50.0 8 L-50.0 120 M50.0 8 L50.0 120",
+       "width": 0.7
+      },
+      {
+       "path": "M-50.0 79.5 L50.0 79.5 M-50.0 83.7 L50.0 83.7",
+       "width": 0.7,
+       "stroke": "mid"
+      },
+      {
+       "path": "M-12 8 L-9 13 L9 13 L12 8",
+       "fill": "side"
+      },
+      {
+       "path": "M-9.6 120.0 L-8.5 83.7 L-13.9 83.7 C-17.1 68.8 -16.0 56.0 -7.5 53.9 L7.5 53.9 C16.0 56.0 17.1 68.8 13.9 83.7 L8.5 83.7 L9.6 120.0 L1.6 120.0 L0.0 88.0 L-1.6 120.0 Z",
+       "fill": "side"
+      },
+      {
+       "path": "M-8.5 83.7 L-8.5 64.5 M8.5 83.7 L8.5 64.5",
+       "width": 0.8
+      },
+      {
+       "circle": [
+        0,
+        43.2,
+        9.1
+       ],
+       "fill": "face"
+      },
+      {
+       "path": "M-9.0 41.1 C-8.5 30.4 8.5 30.4 9.0 41.1 C4.3 36.8 -4.3 36.8 -9.0 41.1 Z",
+       "fill": "side"
+      }
+     ],
+     "at": [
+      171,
+      126
+     ]
+    },
+    {
+     "label": "STEEL\nROPES",
+     "anchor": [
+      151,
+      46
+     ],
+     "at": [
+      76,
+      46
+     ],
+     "align": "trailing",
+     "word": "steel"
+    },
+    {
+     "label": "LIFT",
+     "anchor": [
+      116,
+      200
+     ],
+     "at": [
+      76,
+      214
+     ],
+     "align": "trailing",
+     "word": "lift#2"
+    },
+    {
+     "id": "one",
+     "part": "arrow",
+     "at": [
+      276,
+      150
+     ],
+     "rotate": -90,
+     "params": {
+      "len": 60,
+      "head": 9,
+      "col": 1,
+      "w": 2.6
+     },
+     "word": "hold"
+    },
+    {
+     "id": "ot",
+     "text": "ONE CAN\nHOLD IT",
+     "at": [
+      300,
+      166
+     ],
+     "word": "hold",
+     "size": 9.5
+    }
+   ],
+   "moves": [
+    {
+     "move": "whole",
+     "prop": "opacity",
+     "to": 0,
+     "word": "snaps#2",
+     "dur": 0.05
+    },
+    {
+     "move": "rt",
+     "prop": "opacity",
+     "to": 1,
+     "word": "snaps#2",
+     "dur": 0.05
+    },
+    {
+     "move": "rb",
+     "prop": "opacity",
+     "to": 1,
+     "word": "snaps#2",
+     "dur": 0.05
+    },
+    {
+     "move": "rb",
+     "prop": "y",
+     "to": 132,
+     "word": "broke",
+     "dur": 0.9,
+     "ease": "fall"
+    },
+    {
+     "move": "car",
+     "prop": "y",
+     "to": 122,
+     "word": "doors",
+     "dur": 0.5
+    },
+    {
+     "move": "car",
+     "prop": "y",
+     "to": 126,
+     "word": "hanging",
+     "dur": 0.7
+    },
+    {
+     "move": "rt",
+     "prop": "rotate",
+     "to": -24,
+     "word": "snaps#2",
+     "dur": 0.5,
+     "ease": "snap"
+    },
+    {
+     "move": "rt",
+     "prop": "y",
+     "to": 48,
+     "word": "snaps#2",
+     "dur": 0.4,
+     "ease": "eout"
+    },
+    {
+     "move": "rb",
+     "prop": "rotate",
+     "to": 74,
+     "word": "snaps#2",
+     "dur": 0.7,
+     "ease": "fall"
+    },
+    {
+     "move": "car",
+     "prop": "y",
+     "to": 131,
+     "word": "snaps#2",
+     "dur": 0.2,
+     "ease": "eout"
+    },
+    {
+     "move": "car",
+     "prop": "y",
+     "to": 126,
+     "word": "snaps#2",
+     "dur": 0.6,
+     "ease": "snap",
+     "delay": 0.2
+    },
+    {
+     "move": "ropes",
+     "prop": "opacity",
+     "to": 0.18,
+     "word": "broke",
+     "dur": 0.5
+    },
+    {
+     "move": "rt",
+     "prop": "opacity",
+     "to": 0.18,
+     "word": "broke",
+     "dur": 0.5
+    },
+    {
+     "move": "one",
+     "prop": "opacity",
+     "to": 0,
+     "word": "broke",
+     "dur": 0.3
+    },
+    {
+     "move": "ot",
+     "prop": "opacity",
+     "to": 0,
+     "word": "broke",
+     "dur": 0.3
+    },
+    {
+     "move": "car",
+     "prop": "y",
+     "to": 140,
+     "word": "broke",
+     "dur": 0.9,
+     "ease": "fall"
+    }
+   ]
+  },
+  {
+   "card": 1,
+   "label": "A large wheel at the top of the shaft with a thin rope over it that runs down to the lift; as the lift drops the wheel spins, two weights swing outward and catch in a toothed ring.",
+   "elements": [
+    {
+     "id": "ring",
+     "group": [
+      {
+       "circle": [
+        0,
+        0,
+        70
+       ],
+       "fill": "side",
+       "width": 1.6
+      },
+      {
+       "circle": [
+        0,
+        0,
+        61
+       ],
+       "fill": "face",
+       "stroke": "none"
+      },
+      {
+       "path": "M70.0 0.0 L60.9 3.0 L66.9 20.7 M60.6 35.0 L51.2 33.1 L47.6 51.4 M35.0 60.6 L27.8 54.3 L15.5 68.3 M0.0 70.0 L-3.0 60.9 L-20.7 66.9 M-35.0 60.6 L-33.1 51.2 L-51.4 47.6 M-60.6 35.0 L-54.3 27.8 L-68.3 15.5 M-70.0 0.0 L-60.9 -3.0 L-66.9 -20.7 M-60.6 -35.0 L-51.2 -33.1 L-47.6 -51.4 M-35.0 -60.6 L-27.8 -54.3 L-15.5 -68.3 M-0.0 -70.0 L3.0 -60.9 L20.7 -66.9 M35.0 -60.6 L33.1 -51.2 L51.4 -47.6 M60.6 -35.0 L54.3 -27.8 L68.3 -15.5",
+       "width": 1.2
+      }
+     ],
+     "at": [
+      206,
+      84
+     ]
+    },
+    {
+     "path": "M152 84 L152 200 M260 84 L260 272",
+     "stroke": "accent",
+     "width": 2.2,
+     "id": "thin"
+    },
+    {
+     "id": "wheel",
+     "group": [
+      {
+       "circle": [
+        0,
+        0,
+        54
+       ],
+       "fill": "face",
+       "width": 1.8
+      },
+      {
+       "circle": [
+        0,
+        0,
+        49
+       ],
+       "width": 0.7
+      },
+      {
+       "path": "M8.5 3.1 L46.0 16.8 M-8.5 3.1 L-46.0 16.8 M-8.5 -3.1 L-46.0 -16.8 M8.5 -3.1 L46.0 -16.8",
+       "width": 1.4
+      },
+      {
+       "id": "w1",
+       "group": [
+        {
+         "path": "M-13 6 C-9 -8 9 -8 13 6 Z",
+         "fill": "accent"
+        },
+        {
+         "circle": [
+          0,
+          0,
+          2
+         ]
+        }
+       ],
+       "at": [
+        0,
+        -24
+       ]
+      },
+      {
+       "id": "w2",
+       "group": [
+        {
+         "path": "M-13 -6 C-9 8 9 8 13 -6 Z",
+         "fill": "accent"
+        },
+        {
+         "circle": [
+          0,
+          0,
+          2
+         ]
+        }
+       ],
+       "at": [
+        0,
+        24
+       ]
+      },
+      {
+       "circle": [
+        0,
+        0,
+        9
+       ],
+       "fill": "side"
+      },
+      {
+       "circle": [
+        0,
+        0,
+        2.5
+       ],
+       "fill": "ink"
+      }
+     ],
+     "at": [
+      206,
+      84
+     ]
+    },
+    {
+     "id": "car",
+     "group": [
+      {
+       "rect": [
+        -38.0,
+        0,
+        76,
+        76,
+        3
+       ],
+       "fill": "face",
+       "width": 1.8
+      },
+      {
+       "rect": [
+        -38.0,
+        0,
+        76,
+        8,
+        2
+       ],
+       "fill": "side",
+       "hatch": {
+        "spacing": 4
+       }
+      },
+      {
+       "rect": [
+        -38.0,
+        68,
+        76,
+        8,
+        2
+       ],
+       "fill": "side",
+       "hatch": {
+        "spacing": 4
+       }
+      },
+      {
+       "path": "M-32.0 8 L-32.0 68 M32.0 8 L32.0 68",
+       "width": 0.7
+      },
+      {
+       "path": "M-32.0 43.9 L32.0 43.9 M-32.0 46.5 L32.0 46.5",
+       "width": 0.7,
+       "stroke": "mid"
+      },
+      {
+       "path": "M-12 8 L-9 13 L9 13 L12 8",
+       "fill": "side"
+      },
+      {
+       "path": "M-5.7 68.0 L-5.1 46.5 L-8.2 46.5 C-10.1 37.6 -9.5 30.0 -4.4 28.7 L4.4 28.7 C9.5 30.0 10.1 37.6 8.2 46.5 L5.1 46.5 L5.7 68.0 L0.9 68.0 L0.0 49.0 L-0.9 68.0 Z",
+       "fill": "side"
+      },
+      {
+       "path": "M-5.1 46.5 L-5.1 35.1 M5.1 46.5 L5.1 35.1",
+       "width": 0.8
+      },
+      {
+       "circle": [
+        0,
+        22.4,
+        5.4
+       ],
+       "fill": "face"
+      },
+      {
+       "path": "M-5.3 21.1 C-5.1 14.8 5.1 14.8 5.3 21.1 C2.5 18.6 -2.5 18.6 -5.3 21.1 Z",
+       "fill": "side"
+      }
+     ],
+     "at": [
+      152,
+      162
+     ]
+    },
+    {
+     "label": "WHEEL",
+     "anchor": [
+      247.57999999999998,
+      49.44
+     ],
+     "at": [
+      292,
+      28
+     ],
+     "align": "leading",
+     "word": "wheel"
+    },
+    {
+     "label": "THIN ROPE",
+     "anchor": [
+      152,
+      140
+     ],
+     "at": [
+      96,
+      128
+     ],
+     "align": "trailing",
+     "word": "rope"
+    },
+    {
+     "label": "LIFT",
+     "anchor": [
+      114,
+      200
+     ],
+     "at": [
+      84,
+      212
+     ],
+     "align": "trailing",
+     "word": "lift#1"
+    },
+    {
+     "label": "WEIGHTS",
+     "anchor": [
+      243,
+      62
+     ],
+     "at": [
+      292,
+      92
+     ],
+     "align": "leading",
+     "word": "solid",
+     "delay": -0.2
+    },
+    {
+     "id": "down",
+     "part": "arrow",
+     "at": [
+      92,
+      226
+     ],
+     "rotate": 90,
+     "params": {
+      "len": 34,
+      "head": 8,
+      "w": 2.2
+     },
+     "word": "drops"
+    }
+   ],
+   "moves": [
+    {
+     "move": "wheel",
+     "prop": "rotate",
+     "to": 130,
+     "word": "turns",
+     "dur": 2.0,
+     "ease": "linear"
+    },
+    {
+     "move": "car",
+     "prop": "y",
+     "to": 168,
+     "word": "turns",
+     "dur": 2.0,
+     "ease": "linear"
+    },
+    {
+     "move": "wheel",
+     "prop": "rotate",
+     "to": 900,
+     "word": "drops",
+     "dur": 2.5,
+     "ease": "fall"
+    },
+    {
+     "move": "car",
+     "prop": "y",
+     "to": 188,
+     "word": "drops",
+     "dur": 3.4,
+     "ease": "linear"
+    },
+    {
+     "move": "w1",
+     "prop": "y",
+     "to": -41,
+     "word": "swing",
+     "dur": 0.6,
+     "ease": "eout"
+    },
+    {
+     "move": "w2",
+     "prop": "y",
+     "to": 41,
+     "word": "swing",
+     "dur": 0.6,
+     "ease": "eout"
+    },
+    {
+     "move": "wheel",
+     "prop": "rotate",
+     "to": 1320,
+     "word": "swing",
+     "dur": 0.95,
+     "ease": "linear"
+    },
+    {
+     "move": "ring",
+     "prop": "rotate",
+     "to": 5,
+     "word": "jam",
+     "dur": 0.12,
+     "ease": "eout"
+    },
+    {
+     "move": "ring",
+     "prop": "rotate",
+     "to": 0,
+     "word": "jam",
+     "dur": 0.4,
+     "ease": "snap",
+     "delay": 0.12
+    },
+    {
+     "move": "down",
+     "prop": "opacity",
+     "to": 0,
+     "word": "solid",
+     "dur": 0.3
+    }
+   ]
+  },
+  {
+   "card": 2,
+   "label": "The lift between two steel rails; the thin rope has stopped, so as the car sinks a lever tips up and yellow jaws close on both rails and stop it.",
+   "elements": [
+    {
+     "id": "beam",
+     "rect": [
+      6,
+      183,
+      331,
+      14,
+      3
+     ],
+     "fill": "face",
+     "width": 1.6
+    },
+    {
+     "rect": [
+      35,
+      0,
+      10,
+      232
+     ],
+     "fill": "side",
+     "width": 1.4
+    },
+    {
+     "path": "M40 0 L40 232",
+     "width": 0.6,
+     "stroke": "mid"
+    },
+    {
+     "rect": [
+      298,
+      0,
+      10,
+      232
+     ],
+     "fill": "side",
+     "width": 1.4
+    },
+    {
+     "path": "M303 0 L303 232",
+     "width": 0.6,
+     "stroke": "mid"
+    },
+    {
+     "path": "M86 24 L86 232",
+     "stroke": "accent",
+     "width": 2.2
+    },
+    {
+     "id": "wh",
+     "group": [
+      {
+       "circle": [
+        0,
+        0,
+        15
+       ],
+       "fill": "face",
+       "width": 1.6
+      },
+      {
+       "path": "M-15 0 L15 0 M0 -15 L0 15",
+       "width": 1
+      },
+      {
+       "circle": [
+        0,
+        0,
+        3
+       ],
+       "fill": "ink"
+      }
+     ],
+     "at": [
+      101,
+      22
+     ]
+    },
+    {
+     "id": "car",
+     "group": [
+      {
+       "path": "M150 50 L150 34 L147 28 M171 50 L171 30 L174 24 M192 50 L192 36 L189 30",
+       "width": 1.6
+      },
+      {
+       "group": [
+        {
+         "rect": [
+          -63.0,
+          0,
+          126,
+          120,
+          3
+         ],
+         "fill": "face",
+         "width": 1.8
+        },
+        {
+         "rect": [
+          -63.0,
+          0,
+          126,
+          8,
+          2
+         ],
+         "fill": "side",
+         "hatch": {
+          "spacing": 4
+         }
+        },
+        {
+         "rect": [
+          -63.0,
+          112,
+          126,
+          8,
+          2
+         ],
+         "fill": "side",
+         "hatch": {
+          "spacing": 4
+         }
+        },
+        {
+         "path": "M-57.0 8 L-57.0 112 M57.0 8 L57.0 112",
+         "width": 0.7
+        },
+        {
+         "path": "M-57.0 74.0 L57.0 74.0 M-57.0 78.0 L57.0 78.0",
+         "width": 0.7,
+         "stroke": "mid"
+        },
+        {
+         "path": "M-12 8 L-9 13 L9 13 L12 8",
+         "fill": "side"
+        },
+        {
+         "path": "M-9.0 112.0 L-8.0 78.0 L-13.0 78.0 C-16.0 64.0 -15.0 52.0 -7.0 50.0 L7.0 50.0 C15.0 52.0 16.0 64.0 13.0 78.0 L8.0 78.0 L9.0 112.0 L1.5 112.0 L0.0 82.0 L-1.5 112.0 Z",
+         "fill": "side"
+        },
+        {
+         "path": "M-8.0 78.0 L-8.0 60.0 M8.0 78.0 L8.0 60.0",
+         "width": 0.8
+        },
+        {
+         "circle": [
+          0,
+          40.0,
+          8.5
+         ],
+         "fill": "face"
+        },
+        {
+         "path": "M-8.4 38.0 C-8.0 28.0 8.0 28.0 8.4 38.0 C4.0 34.0 -4.0 34.0 -8.4 38.0 Z",
+         "fill": "side"
+        }
+       ],
+       "at": [
+        171,
+        50
+       ]
+      },
+      {
+       "id": "jo1",
+       "group": [
+        {
+         "rect": [
+          -8,
+          -17,
+          16,
+          34,
+          2
+         ],
+         "fill": "accent",
+         "width": 1.6
+        },
+        {
+         "path": "M8 -13 L4 -10 M8 -7 L4 -4 M8 -1 L4 2 M8 5 L4 8 M8 11 L4 14",
+         "width": 1
+        }
+       ],
+       "at": [
+        18,
+        190
+       ]
+      },
+      {
+       "id": "ji1",
+       "group": [
+        {
+         "rect": [
+          -8,
+          -17,
+          16,
+          34,
+          2
+         ],
+         "fill": "accent",
+         "width": 1.6
+        },
+        {
+         "path": "M-8 -13 L-4 -10 M-8 -7 L-4 -4 M-8 -1 L-4 2 M-8 5 L-4 8 M-8 11 L-4 14",
+         "width": 1
+        }
+       ],
+       "at": [
+        62,
+        190
+       ]
+      },
+      {
+       "id": "ji2",
+       "group": [
+        {
+         "rect": [
+          -8,
+          -17,
+          16,
+          34,
+          2
+         ],
+         "fill": "accent",
+         "width": 1.6
+        },
+        {
+         "path": "M8 -13 L4 -10 M8 -7 L4 -4 M8 -1 L4 2 M8 5 L4 8 M8 11 L4 14",
+         "width": 1
+        }
+       ],
+       "at": [
+        281,
+        190
+       ]
+      },
+      {
+       "id": "jo2",
+       "group": [
+        {
+         "rect": [
+          -8,
+          -17,
+          16,
+          34,
+          2
+         ],
+         "fill": "accent",
+         "width": 1.6
+        },
+        {
+         "path": "M-8 -13 L-4 -10 M-8 -7 L-4 -4 M-8 -1 L-4 2 M-8 5 L-4 8 M-8 11 L-4 14",
+         "width": 1
+        }
+       ],
+       "at": [
+        325,
+        190
+       ]
+      },
+      {
+       "id": "lev",
+       "group": [
+        {
+         "path": "M0 -4 L-53 -3 L-53 3 L0 4 Z",
+         "fill": "accent",
+         "width": 1.5
+        },
+        {
+         "circle": [
+          0,
+          0,
+          5.5
+         ],
+         "fill": "face"
+        }
+       ],
+       "at": [
+        134,
+        190
+       ]
+      }
+     ]
+    },
+    {
+     "id": "clip",
+     "circle": [
+      86,
+      190,
+      4.5
+     ],
+     "fill": "face",
+     "width": 1.6
+    },
+    {
+     "id": "down",
+     "part": "arrow",
+     "at": [
+      258,
+      84
+     ],
+     "rotate": 90,
+     "params": {
+      "len": 60,
+      "head": 10,
+      "w": 2.4
+     },
+     "word": "going"
+    },
+    {
+     "label": "LEVER",
+     "anchor": [
+      113,
+      203
+     ],
+     "at": [
+      112,
+      250
+     ],
+     "align": "center",
+     "word": "lever#1",
+     "delay": 0.4
+    },
+    {
+     "label": "JAWS",
+     "anchor": [
+      54,
+      220
+     ],
+     "at": [
+      60,
+      250
+     ],
+     "align": "center",
+     "word": "jaws",
+     "delay": 0.4
+    },
+    {
+     "label": "RAIL",
+     "anchor": [
+      303,
+      40
+     ],
+     "at": [
+      288,
+      28
+     ],
+     "align": "trailing",
+     "word": "rails"
+    }
+   ],
+   "moves": [
+    {
+     "move": "wh",
+     "prop": "rotate",
+     "to": 160,
+     "word": "When",
+     "dur": 0.6,
+     "ease": "linear"
+    },
+    {
+     "move": "beam",
+     "prop": "y",
+     "to": 9,
+     "word": "going",
+     "dur": 1.2,
+     "ease": "linear"
+    },
+    {
+     "move": "beam",
+     "prop": "y",
+     "to": 18,
+     "word": "yanks",
+     "dur": 0.8,
+     "ease": "linear"
+    },
+    {
+     "move": "beam",
+     "prop": "y",
+     "to": 24,
+     "word": "squeeze",
+     "dur": 1.0,
+     "ease": "eout"
+    },
+    {
+     "move": "car",
+     "prop": "y",
+     "to": 9,
+     "word": "going",
+     "dur": 1.2,
+     "ease": "linear"
+    },
+    {
+     "move": "lev",
+     "prop": "rotate",
+     "to": 11.5,
+     "word": "going",
+     "dur": 1.2,
+     "ease": "linear"
+    },
+    {
+     "move": "car",
+     "prop": "y",
+     "to": 18,
+     "word": "yanks",
+     "dur": 0.8,
+     "ease": "linear"
+    },
+    {
+     "move": "lev",
+     "prop": "rotate",
+     "to": 23,
+     "word": "yanks",
+     "dur": 0.8,
+     "ease": "linear"
+    },
+    {
+     "move": "jo1",
+     "prop": "x",
+     "to": 26.5,
+     "word": "closes",
+     "dur": 0.8
+    },
+    {
+     "move": "ji1",
+     "prop": "x",
+     "to": 53.5,
+     "word": "closes",
+     "dur": 0.8
+    },
+    {
+     "move": "ji2",
+     "prop": "x",
+     "to": 289.5,
+     "word": "closes",
+     "dur": 0.8
+    },
+    {
+     "move": "jo2",
+     "prop": "x",
+     "to": 316.5,
+     "word": "closes",
+     "dur": 0.8
+    },
+    {
+     "move": "car",
+     "prop": "y",
+     "to": 24,
+     "word": "squeeze",
+     "dur": 1.0,
+     "ease": "eout"
+    },
+    {
+     "move": "lev",
+     "prop": "rotate",
+     "to": 30,
+     "word": "squeeze",
+     "dur": 1.0,
+     "ease": "eout"
+    },
+    {
+     "move": "down",
+     "prop": "opacity",
+     "to": 0,
+     "word": "stops#3",
+     "dur": 0.3
+    }
+   ]
+  },
+  {
+   "card": 3,
+   "label": "The whole shaft: the lift falls, the wheel at the top spins and jams, and the jaws shut on the rails and hold the lift.",
+   "elements": [
+    {
+     "rect": [
+      92,
+      0,
+      8,
+      272
+     ],
+     "stroke": "none",
+     "hatch": {
+      "spacing": 4,
+      "alpha": 0.5
+     }
+    },
+    {
+     "path": "M100 0 L100 272",
+     "width": 1.6
+    },
+    {
+     "rect": [
+      278,
+      0,
+      8,
+      232
+     ],
+     "stroke": "none",
+     "hatch": {
+      "spacing": 4,
+      "alpha": 0.5
+     }
+    },
+    {
+     "path": "M278 0 L278 232",
+     "width": 1.6
+    },
+    {
+     "id": "beam",
+     "rect": [
+      104,
+      112,
+      128,
+      8,
+      2
+     ],
+     "fill": "face",
+     "width": 1.4,
+     "at": [
+      0,
+      14
+     ]
+    },
+    {
+     "path": "M118 0 L118 272 M124 0 L124 272",
+     "width": 1.1
+    },
+    {
+     "path": "M212 0 L212 272 M218 0 L218 272",
+     "width": 1.1
+    },
+    {
+     "path": "M240 32 L240 232",
+     "stroke": "accent",
+     "width": 2.2
+    },
+    {
+     "id": "wheel",
+     "group": [
+      {
+       "circle": [
+        0,
+        0,
+        17
+       ],
+       "fill": "face",
+       "width": 1.7
+      },
+      {
+       "path": "M-17 0 L17 0 M0 -17 L0 17",
+       "width": 1
+      },
+      {
+       "id": "a1",
+       "rect": [
+        -5,
+        -13,
+        10,
+        7,
+        2
+       ],
+       "fill": "accent"
+      },
+      {
+       "id": "a2",
+       "rect": [
+        -5,
+        6,
+        10,
+        7,
+        2
+       ],
+       "fill": "accent"
+      },
+      {
+       "circle": [
+        0,
+        0,
+        3
+       ],
+       "fill": "ink"
+      }
+     ],
+     "at": [
+      257,
+      32
+     ]
+    },
+    {
+     "id": "car",
+     "group": [
+      {
+       "group": [
+        {
+         "rect": [
+          -39.0,
+          0,
+          78,
+          104,
+          3
+         ],
+         "fill": "face",
+         "width": 1.8
+        },
+        {
+         "rect": [
+          -39.0,
+          0,
+          78,
+          8,
+          2
+         ],
+         "fill": "side",
+         "hatch": {
+          "spacing": 4
+         }
+        },
+        {
+         "rect": [
+          -39.0,
+          96,
+          78,
+          8,
+          2
+         ],
+         "fill": "side",
+         "hatch": {
+          "spacing": 4
+         }
+        },
+        {
+         "path": "M-33.0 8 L-33.0 96 M33.0 8 L33.0 96",
+         "width": 0.7
+        },
+        {
+         "path": "M-33.0 63.1 L33.0 63.1 M-33.0 66.5 L33.0 66.5",
+         "width": 0.7,
+         "stroke": "mid"
+        },
+        {
+         "path": "M-12 8 L-9 13 L9 13 L12 8",
+         "fill": "side"
+        },
+        {
+         "path": "M-7.8 96.0 L-6.9 66.5 L-11.3 66.5 C-13.9 54.4 -13.0 44.0 -6.1 42.3 L6.1 42.3 C13.0 44.0 13.9 54.4 11.3 66.5 L6.9 66.5 L7.8 96.0 L1.3 96.0 L0.0 70.0 L-1.3 96.0 Z",
+         "fill": "side"
+        },
+        {
+         "path": "M-6.9 66.5 L-6.9 50.9 M6.9 66.5 L6.9 50.9",
+         "width": 0.8
+        },
+        {
+         "circle": [
+          0,
+          33.6,
+          7.4
+         ],
+         "fill": "face"
+        },
+        {
+         "path": "M-7.3 31.9 C-6.9 23.2 6.9 23.2 7.3 31.9 C3.5 28.4 -3.5 28.4 -7.3 31.9 Z",
+         "fill": "side"
+        }
+       ],
+       "at": [
+        168,
+        0
+       ]
+      },
+      {
+       "id": "arm",
+       "path": "M0 0 L35 0",
+       "stroke": "accent",
+       "width": 2.6,
+       "at": [
+        207,
+        92
+       ]
+      },
+      {
+       "group": [
+        {
+         "id": "j1",
+         "rect": [
+          -3,
+          0,
+          9,
+          24,
+          2
+         ],
+         "fill": "accent",
+         "width": 1.5
+        },
+        {
+         "id": "j2",
+         "rect": [
+          19,
+          0,
+          9,
+          24,
+          2
+         ],
+         "fill": "accent",
+         "width": 1.5
+        },
+        {
+         "id": "j3",
+         "rect": [
+          91,
+          0,
+          9,
+          24,
+          2
+         ],
+         "fill": "accent",
+         "width": 1.5
+        },
+        {
+         "id": "j4",
+         "rect": [
+          113,
+          0,
+          9,
+          24,
+          2
+         ],
+         "fill": "accent",
+         "width": 1.5
+        }
+       ],
+       "at": [
+        108,
+        104
+       ]
+      }
+     ],
+     "at": [
+      0,
+      14
+     ]
+    },
+    {
+     "id": "clip",
+     "circle": [
+      240,
+      92,
+      3.5
+     ],
+     "fill": "face",
+     "at": [
+      0,
+      14
+     ]
+    },
+    {
+     "id": "bolt",
+     "group": [
+      {
+       "path": "M4 -26 L-13 4 L-2 4 L-6 27 L13 -6 L2 -6 Z",
+       "fill": "face",
+       "width": 1.7
+      },
+      {
+       "id": "no",
+       "path": "M-22 22 L22 -22",
+       "width": 3,
+       "word": "none"
+      }
+     ],
+     "at": [
+      46,
+      60
+     ]
+    },
+    {
+     "text": "NO POWER\nNEEDED",
+     "at": [
+      46,
+      108
+     ],
+     "word": "electricity",
+     "size": 9.5
+    },
+    {
+     "label": "WHEEL\nJAMS",
+     "anchor": [
+      271,
+      40
+     ],
+     "at": [
+      296,
+      64
+     ],
+     "align": "leading",
+     "word": "stops"
+    },
+    {
+     "label": "JAWS\nSHUT",
+     "anchor": [
+      112,
+      232
+     ],
+     "at": [
+      84,
+      222
+     ],
+     "align": "trailing",
+     "word": "shuts",
+     "delay": 0.4
+    }
+   ],
+   "moves": [
+    {
+     "move": "car",
+     "prop": "y",
+     "to": 100,
+     "word": "falling",
+     "dur": 2.4,
+     "ease": "fall"
+    },
+    {
+     "move": "beam",
+     "prop": "y",
+     "to": 100,
+     "word": "falling",
+     "dur": 2.4,
+     "ease": "fall"
+    },
+    {
+     "move": "clip",
+     "prop": "y",
+     "to": 100,
+     "word": "falling",
+     "dur": 2.4,
+     "ease": "fall"
+    },
+    {
+     "move": "car",
+     "prop": "y",
+     "to": 116,
+     "word": "rope#1",
+     "dur": 1.3,
+     "ease": "eout"
+    },
+    {
+     "move": "beam",
+     "prop": "y",
+     "to": 116,
+     "word": "rope#1",
+     "dur": 1.3,
+     "ease": "eout"
+    },
+    {
+     "move": "arm",
+     "prop": "rotate",
+     "to": -27,
+     "word": "rope#1",
+     "dur": 1.3,
+     "ease": "eout"
+    },
+    {
+     "move": "wheel",
+     "prop": "rotate",
+     "to": 1100,
+     "word": "falling",
+     "dur": 2.5,
+     "ease": "fall"
+    },
+    {
+     "move": "a1",
+     "prop": "y",
+     "to": -4,
+     "word": "stops",
+     "dur": 0.3
+    },
+    {
+     "move": "a2",
+     "prop": "y",
+     "to": 4,
+     "word": "stops",
+     "dur": 0.3
+    },
+    {
+     "move": "j1",
+     "prop": "x",
+     "to": 4,
+     "word": "shuts",
+     "dur": 0.4
+    },
+    {
+     "move": "j2",
+     "prop": "x",
+     "to": -3,
+     "word": "shuts",
+     "dur": 0.4
+    },
+    {
+     "move": "j3",
+     "prop": "x",
+     "to": 4,
+     "word": "shuts",
+     "dur": 0.4
+    },
+    {
+     "move": "j4",
+     "prop": "x",
+     "to": -3,
+     "word": "shuts",
+     "dur": 0.4
+    }
+   ]
+  }
+ ]
+}
