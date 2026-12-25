@@ -1,0 +1,62 @@
+{
+  "id": "cut-onions",
+  "title": "Why do cut onions make your eyes water?",
+  "kind": "full",
+  "theme": "food",
+  "style": "airbrush",
+  "cards": [
+    {
+      "type": "card",
+      "title": "A whole onion doesn't make you cry",
+      "text": "Hold a whole onion under your nose and nothing happens. Cut it, and soon your eyes sting. The onion only makes its stinging gas once it's cut.",
+      "hook": "Where does the gas come from?",
+      "visual": {
+        "type": "diagram",
+        "notes": [],
+        "labels": []
+      }
+    },
+    {
+      "type": "card",
+      "title": "Cutting mixes things the onion keeps apart",
+      "text": "An onion is built from tiny cells, like rooms with walls. Inside each one, it keeps two kinds of chemical apart. Your knife breaks the walls, the chemicals mix, and they make a gas.",
+      "hook": "How does a gas make you cry?",
+      "visual": {
+        "type": "diagram",
+        "notes": [],
+        "labels": []
+      }
+    },
+    {
+      "type": "card",
+      "title": "The gas turns to acid on your wet eyes",
+      "text": "The gas drifts up to your eyes, which are always wet. It reacts with that water and makes a little acid. Nerves in your eye feel the sting, and tears come to wash it away.",
+      "hook": "So can you stop it?",
+      "visual": {
+        "type": "diagram",
+        "notes": [],
+        "labels": []
+      }
+    },
+    {
+      "type": "card",
+      "title": "A sharp knife means fewer tears",
+      "text": "A blunt knife squashes the onion before it cuts, and sprays out far more tiny drops. So use a sharp one, and cut slowly. Cooking stops the gas for good, because heat breaks the chemical that makes it.",
+      "takeaway": "Your knife makes the gas, and your tears wash it away.",
+      "visual": {
+        "type": "diagram",
+        "notes": [],
+        "labels": []
+      }
+    },
+    {
+      "type": "more",
+      "links": [
+        "spicy-sweat",
+        "painkiller",
+        "feel-wet"
+      ],
+      "note": "The gas probably protects the onion. An animal that bites into one gets the same sting, and may not come back for more."
+    }
+  ]
+}

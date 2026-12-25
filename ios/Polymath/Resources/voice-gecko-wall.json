@@ -1,0 +1,888 @@
+{
+ "voice": "af_heart",
+ "duration": 56.77,
+ "beats": [
+  0.0,
+  11.55,
+  25.27,
+  40.9
+ ],
+ "words": [
+  {
+   "text": "How",
+   "start": 0.28,
+   "end": 0.42
+  },
+  {
+   "text": "can",
+   "start": 0.42,
+   "end": 0.54
+  },
+  {
+   "text": "a",
+   "start": 0.54,
+   "end": 0.6
+  },
+  {
+   "text": "gecko",
+   "start": 0.6,
+   "end": 1.02
+  },
+  {
+   "text": "walk",
+   "start": 1.02,
+   "end": 1.26
+  },
+  {
+   "text": "up",
+   "start": 1.26,
+   "end": 1.39
+  },
+  {
+   "text": "a",
+   "start": 1.39,
+   "end": 1.45
+  },
+  {
+   "text": "glass",
+   "start": 1.45,
+   "end": 1.82
+  },
+  {
+   "text": "wall?",
+   "start": 1.82,
+   "end": 2.46
+  },
+  {
+   "text": "A",
+   "start": 2.46,
+   "end": 2.59
+  },
+  {
+   "text": "gecko",
+   "start": 2.59,
+   "end": 2.98
+  },
+  {
+   "text": "can",
+   "start": 2.98,
+   "end": 3.17
+  },
+  {
+   "text": "run",
+   "start": 3.17,
+   "end": 3.4
+  },
+  {
+   "text": "straight",
+   "start": 3.4,
+   "end": 3.69
+  },
+  {
+   "text": "up",
+   "start": 3.69,
+   "end": 3.81
+  },
+  {
+   "text": "a",
+   "start": 3.81,
+   "end": 3.88
+  },
+  {
+   "text": "window.",
+   "start": 3.88,
+   "end": 4.7
+  },
+  {
+   "text": "But",
+   "start": 4.7,
+   "end": 4.84
+  },
+  {
+   "text": "its",
+   "start": 4.84,
+   "end": 5.01
+  },
+  {
+   "text": "feet",
+   "start": 5.01,
+   "end": 5.3
+  },
+  {
+   "text": "have",
+   "start": 5.3,
+   "end": 5.53
+  },
+  {
+   "text": "no",
+   "start": 5.53,
+   "end": 5.74
+  },
+  {
+   "text": "glue",
+   "start": 5.74,
+   "end": 6.19
+  },
+  {
+   "text": "and",
+   "start": 6.19,
+   "end": 6.33
+  },
+  {
+   "text": "no",
+   "start": 6.33,
+   "end": 6.5
+  },
+  {
+   "text": "suckers.",
+   "start": 6.5,
+   "end": 7.44
+  },
+  {
+   "text": "Touch",
+   "start": 7.44,
+   "end": 7.78
+  },
+  {
+   "text": "one,",
+   "start": 7.78,
+   "end": 8.15
+  },
+  {
+   "text": "and",
+   "start": 8.15,
+   "end": 8.26
+  },
+  {
+   "text": "it",
+   "start": 8.26,
+   "end": 8.35
+  },
+  {
+   "text": "feels",
+   "start": 8.35,
+   "end": 8.65
+  },
+  {
+   "text": "dry.",
+   "start": 8.65,
+   "end": 9.39
+  },
+  {
+   "text": "So",
+   "start": 9.39,
+   "end": 9.57
+  },
+  {
+   "text": "what",
+   "start": 9.57,
+   "end": 9.71
+  },
+  {
+   "text": "is",
+   "start": 9.71,
+   "end": 9.82
+  },
+  {
+   "text": "holding",
+   "start": 9.82,
+   "end": 10.14
+  },
+  {
+   "text": "it",
+   "start": 10.14,
+   "end": 10.21
+  },
+  {
+   "text": "up?",
+   "start": 10.21,
+   "end": 10.85
+  },
+  {
+   "text": "Each",
+   "start": 11.85,
+   "end": 12.15
+  },
+  {
+   "text": "foot",
+   "start": 12.15,
+   "end": 12.43
+  },
+  {
+   "text": "is",
+   "start": 12.43,
+   "end": 12.59
+  },
+  {
+   "text": "covered",
+   "start": 12.59,
+   "end": 13.0
+  },
+  {
+   "text": "in",
+   "start": 13.0,
+   "end": 13.09
+  },
+  {
+   "text": "about",
+   "start": 13.09,
+   "end": 13.43
+  },
+  {
+   "text": "half",
+   "start": 13.43,
+   "end": 13.78
+  },
+  {
+   "text": "a",
+   "start": 13.78,
+   "end": 13.89
+  },
+  {
+   "text": "million",
+   "start": 13.89,
+   "end": 14.31
+  },
+  {
+   "text": "tiny",
+   "start": 14.31,
+   "end": 14.7
+  },
+  {
+   "text": "hairs.",
+   "start": 14.7,
+   "end": 15.62
+  },
+  {
+   "text": "The",
+   "start": 15.62,
+   "end": 15.76
+  },
+  {
+   "text": "tip",
+   "start": 15.76,
+   "end": 15.99
+  },
+  {
+   "text": "of",
+   "start": 15.99,
+   "end": 16.11
+  },
+  {
+   "text": "every",
+   "start": 16.11,
+   "end": 16.43
+  },
+  {
+   "text": "hair",
+   "start": 16.43,
+   "end": 16.75
+  },
+  {
+   "text": "splits",
+   "start": 16.75,
+   "end": 17.12
+  },
+  {
+   "text": "again",
+   "start": 17.12,
+   "end": 17.45
+  },
+  {
+   "text": "into",
+   "start": 17.45,
+   "end": 17.7
+  },
+  {
+   "text": "hundreds",
+   "start": 17.7,
+   "end": 18.14
+  },
+  {
+   "text": "of",
+   "start": 18.14,
+   "end": 18.26
+  },
+  {
+   "text": "finer",
+   "start": 18.26,
+   "end": 18.62
+  },
+  {
+   "text": "ends.",
+   "start": 18.62,
+   "end": 19.45
+  },
+  {
+   "text": "They're",
+   "start": 19.45,
+   "end": 19.64
+  },
+  {
+   "text": "so",
+   "start": 19.64,
+   "end": 19.91
+  },
+  {
+   "text": "fine",
+   "start": 19.91,
+   "end": 20.27
+  },
+  {
+   "text": "that",
+   "start": 20.27,
+   "end": 20.39
+  },
+  {
+   "text": "they",
+   "start": 20.39,
+   "end": 20.54
+  },
+  {
+   "text": "press",
+   "start": 20.54,
+   "end": 20.95
+  },
+  {
+   "text": "right",
+   "start": 20.95,
+   "end": 21.21
+  },
+  {
+   "text": "up",
+   "start": 21.21,
+   "end": 21.4
+  },
+  {
+   "text": "against",
+   "start": 21.4,
+   "end": 21.74
+  },
+  {
+   "text": "the",
+   "start": 21.74,
+   "end": 21.83
+  },
+  {
+   "text": "glass.",
+   "start": 21.83,
+   "end": 22.74
+  },
+  {
+   "text": "Why",
+   "start": 22.74,
+   "end": 22.95
+  },
+  {
+   "text": "does",
+   "start": 22.95,
+   "end": 23.18
+  },
+  {
+   "text": "getting",
+   "start": 23.18,
+   "end": 23.45
+  },
+  {
+   "text": "close",
+   "start": 23.45,
+   "end": 23.75
+  },
+  {
+   "text": "matter?",
+   "start": 23.75,
+   "end": 24.58
+  },
+  {
+   "text": "When",
+   "start": 25.52,
+   "end": 25.69
+  },
+  {
+   "text": "two",
+   "start": 25.69,
+   "end": 25.94
+  },
+  {
+   "text": "things",
+   "start": 25.94,
+   "end": 26.27
+  },
+  {
+   "text": "get",
+   "start": 26.27,
+   "end": 26.42
+  },
+  {
+   "text": "extremely",
+   "start": 26.42,
+   "end": 27.0
+  },
+  {
+   "text": "close,",
+   "start": 27.0,
+   "end": 27.62
+  },
+  {
+   "text": "they",
+   "start": 27.62,
+   "end": 27.79
+  },
+  {
+   "text": "pull",
+   "start": 27.79,
+   "end": 28.01
+  },
+  {
+   "text": "on",
+   "start": 28.01,
+   "end": 28.14
+  },
+  {
+   "text": "each",
+   "start": 28.14,
+   "end": 28.31
+  },
+  {
+   "text": "other",
+   "start": 28.31,
+   "end": 28.6
+  },
+  {
+   "text": "very",
+   "start": 28.6,
+   "end": 28.91
+  },
+  {
+   "text": "slightly.",
+   "start": 28.91,
+   "end": 29.99
+  },
+  {
+   "text": "Your",
+   "start": 29.99,
+   "end": 30.2
+  },
+  {
+   "text": "hand",
+   "start": 30.2,
+   "end": 30.54
+  },
+  {
+   "text": "can't",
+   "start": 30.54,
+   "end": 30.84
+  },
+  {
+   "text": "do",
+   "start": 30.84,
+   "end": 31.04
+  },
+  {
+   "text": "it,",
+   "start": 31.04,
+   "end": 31.35
+  },
+  {
+   "text": "because",
+   "start": 31.35,
+   "end": 31.64
+  },
+  {
+   "text": "skin",
+   "start": 31.64,
+   "end": 32.06
+  },
+  {
+   "text": "only",
+   "start": 32.06,
+   "end": 32.39
+  },
+  {
+   "text": "touches",
+   "start": 32.39,
+   "end": 32.82
+  },
+  {
+   "text": "glass",
+   "start": 32.82,
+   "end": 33.25
+  },
+  {
+   "text": "in",
+   "start": 33.25,
+   "end": 33.34
+  },
+  {
+   "text": "a",
+   "start": 33.34,
+   "end": 33.41
+  },
+  {
+   "text": "few",
+   "start": 33.41,
+   "end": 33.65
+  },
+  {
+   "text": "high",
+   "start": 33.65,
+   "end": 33.91
+  },
+  {
+   "text": "spots.",
+   "start": 33.91,
+   "end": 34.88
+  },
+  {
+   "text": "But",
+   "start": 34.88,
+   "end": 35.04
+  },
+  {
+   "text": "millions",
+   "start": 35.04,
+   "end": 35.49
+  },
+  {
+   "text": "of",
+   "start": 35.49,
+   "end": 35.58
+  },
+  {
+   "text": "hair",
+   "start": 35.58,
+   "end": 35.8
+  },
+  {
+   "text": "tips",
+   "start": 35.8,
+   "end": 36.14
+  },
+  {
+   "text": "add",
+   "start": 36.14,
+   "end": 36.36
+  },
+  {
+   "text": "up,",
+   "start": 36.36,
+   "end": 36.77
+  },
+  {
+   "text": "and",
+   "start": 36.77,
+   "end": 36.89
+  },
+  {
+   "text": "they",
+   "start": 36.89,
+   "end": 37.02
+  },
+  {
+   "text": "hold",
+   "start": 37.02,
+   "end": 37.26
+  },
+  {
+   "text": "the",
+   "start": 37.26,
+   "end": 37.35
+  },
+  {
+   "text": "gecko.",
+   "start": 37.35,
+   "end": 38.29
+  },
+  {
+   "text": "Then",
+   "start": 38.29,
+   "end": 38.56
+  },
+  {
+   "text": "how",
+   "start": 38.56,
+   "end": 38.76
+  },
+  {
+   "text": "does",
+   "start": 38.76,
+   "end": 38.91
+  },
+  {
+   "text": "it",
+   "start": 38.91,
+   "end": 39.0
+  },
+  {
+   "text": "ever",
+   "start": 39.0,
+   "end": 39.25
+  },
+  {
+   "text": "let",
+   "start": 39.25,
+   "end": 39.45
+  },
+  {
+   "text": "go?",
+   "start": 39.45,
+   "end": 40.2
+  },
+  {
+   "text": "It",
+   "start": 41.15,
+   "end": 41.31
+  },
+  {
+   "text": "changes",
+   "start": 41.31,
+   "end": 41.74
+  },
+  {
+   "text": "the",
+   "start": 41.74,
+   "end": 41.88
+  },
+  {
+   "text": "angle.",
+   "start": 41.88,
+   "end": 42.67
+  },
+  {
+   "text": "When",
+   "start": 42.67,
+   "end": 42.81
+  },
+  {
+   "text": "the",
+   "start": 42.81,
+   "end": 42.9
+  },
+  {
+   "text": "hairs",
+   "start": 42.9,
+   "end": 43.27
+  },
+  {
+   "text": "lie",
+   "start": 43.27,
+   "end": 43.52
+  },
+  {
+   "text": "flat",
+   "start": 43.52,
+   "end": 43.95
+  },
+  {
+   "text": "and",
+   "start": 43.95,
+   "end": 44.09
+  },
+  {
+   "text": "drag",
+   "start": 44.09,
+   "end": 44.5
+  },
+  {
+   "text": "along",
+   "start": 44.5,
+   "end": 44.79
+  },
+  {
+   "text": "the",
+   "start": 44.79,
+   "end": 44.88
+  },
+  {
+   "text": "glass,",
+   "start": 44.88,
+   "end": 45.45
+  },
+  {
+   "text": "they",
+   "start": 45.45,
+   "end": 45.6
+  },
+  {
+   "text": "grip.",
+   "start": 45.6,
+   "end": 46.38
+  },
+  {
+   "text": "When",
+   "start": 46.38,
+   "end": 46.51
+  },
+  {
+   "text": "they",
+   "start": 46.51,
+   "end": 46.66
+  },
+  {
+   "text": "tilt",
+   "start": 46.66,
+   "end": 46.96
+  },
+  {
+   "text": "up,",
+   "start": 46.96,
+   "end": 47.32
+  },
+  {
+   "text": "they",
+   "start": 47.32,
+   "end": 47.49
+  },
+  {
+   "text": "pop",
+   "start": 47.49,
+   "end": 47.8
+  },
+  {
+   "text": "off,",
+   "start": 47.8,
+   "end": 48.3
+  },
+  {
+   "text": "like",
+   "start": 48.3,
+   "end": 48.54
+  },
+  {
+   "text": "tape",
+   "start": 48.54,
+   "end": 48.86
+  },
+  {
+   "text": "peeled",
+   "start": 48.86,
+   "end": 49.27
+  },
+  {
+   "text": "from",
+   "start": 49.27,
+   "end": 49.45
+  },
+  {
+   "text": "one",
+   "start": 49.45,
+   "end": 49.61
+  },
+  {
+   "text": "end.",
+   "start": 49.61,
+   "end": 50.36
+  },
+  {
+   "text": "So",
+   "start": 50.36,
+   "end": 50.52
+  },
+  {
+   "text": "the",
+   "start": 50.52,
+   "end": 50.62
+  },
+  {
+   "text": "gecko",
+   "start": 50.62,
+   "end": 51.01
+  },
+  {
+   "text": "curls",
+   "start": 51.01,
+   "end": 51.34
+  },
+  {
+   "text": "its",
+   "start": 51.34,
+   "end": 51.52
+  },
+  {
+   "text": "toes",
+   "start": 51.52,
+   "end": 51.85
+  },
+  {
+   "text": "up",
+   "start": 51.85,
+   "end": 52.08
+  },
+  {
+   "text": "and",
+   "start": 52.08,
+   "end": 52.2
+  },
+  {
+   "text": "takes",
+   "start": 52.2,
+   "end": 52.46
+  },
+  {
+   "text": "a",
+   "start": 52.46,
+   "end": 52.52
+  },
+  {
+   "text": "step.",
+   "start": 52.52,
+   "end": 53.34
+  },
+  {
+   "text": "A",
+   "start": 53.34,
+   "end": 53.46
+  },
+  {
+   "text": "gecko",
+   "start": 53.46,
+   "end": 53.88
+  },
+  {
+   "text": "is",
+   "start": 53.88,
+   "end": 54.02
+  },
+  {
+   "text": "held",
+   "start": 54.02,
+   "end": 54.26
+  },
+  {
+   "text": "up",
+   "start": 54.26,
+   "end": 54.45
+  },
+  {
+   "text": "by",
+   "start": 54.45,
+   "end": 54.67
+  },
+  {
+   "text": "millions",
+   "start": 54.67,
+   "end": 55.22
+  },
+  {
+   "text": "of",
+   "start": 55.22,
+   "end": 55.36
+  },
+  {
+   "text": "tiny",
+   "start": 55.36,
+   "end": 55.77
+  },
+  {
+   "text": "pulls.",
+   "start": 55.77,
+   "end": 56.67
+  }
+ ],
+ "keys": [
+  [],
+  [],
+  [],
+  []
+ ]
+}

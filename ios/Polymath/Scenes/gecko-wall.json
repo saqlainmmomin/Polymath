@@ -1,0 +1,99 @@
+{
+ "scenes": [
+  {"card": 0, "label": "A green gecko climbs up a window. Beside it, glue and suckers are crossed out, and a tag says its feet are dry.",
+   "elements": [
+    {"rect": [28, 16, 206, 244, 4], "fill": "blue@0.2", "width": 2.6},
+    {"path": "M131 16 L131 260 M28 138 L234 138", "width": 2},
+    {"path": "M44 60 L76 28 M44 78 L94 28", "stroke": "white", "width": 3},
+    {"group": [{"group": [{"path": "M-10 -26 L-34 -36 L-40 -56", "width": 11, "stroke": "ink"}, {"path": "M-10 -26 L-34 -36 L-40 -56", "width": 7.5, "stroke": "lime"}, {"path": "M10 -26 L34 -30 L42 -48", "width": 11, "stroke": "ink"}, {"path": "M10 -26 L34 -30 L42 -48", "width": 7.5, "stroke": "lime"}, {"path": "M-9 26 L-34 28 L-42 12", "width": 11, "stroke": "ink"}, {"path": "M-9 26 L-34 28 L-42 12", "width": 7.5, "stroke": "lime"}, {"path": "M9 26 L32 34 L42 20", "width": 11, "stroke": "ink"}, {"path": "M9 26 L32 34 L42 20", "width": 7.5, "stroke": "lime"}, {"group": [{"path": "M0 0 L-12 -9 M0 0 L-5 -15 M0 0 L5 -15 M0 0 L12 -9 M0 0 L14 2", "width": 4.6, "stroke": "ink"}, {"path": "M0 0 L-12 -9 M0 0 L-5 -15 M0 0 L5 -15 M0 0 L12 -9 M0 0 L14 2", "width": 2.2, "stroke": "lime"}, {"circle": [-12, -9, 3.4], "fill": "lime", "width": 1.2}, {"circle": [-5, -15, 3.4], "fill": "lime", "width": 1.2}, {"circle": [5, -15, 3.4], "fill": "lime", "width": 1.2}, {"circle": [12, -9, 3.4], "fill": "lime", "width": 1.2}, {"circle": [14, 2, 3.4], "fill": "lime", "width": 1.2}], "at": [-40, -56], "rotate": -12}, {"group": [{"path": "M0 0 L-12 -9 M0 0 L-5 -15 M0 0 L5 -15 M0 0 L12 -9 M0 0 L14 2", "width": 4.6, "stroke": "ink"}, {"path": "M0 0 L-12 -9 M0 0 L-5 -15 M0 0 L5 -15 M0 0 L12 -9 M0 0 L14 2", "width": 2.2, "stroke": "lime"}, {"circle": [-12, -9, 3.4], "fill": "lime", "width": 1.2}, {"circle": [-5, -15, 3.4], "fill": "lime", "width": 1.2}, {"circle": [5, -15, 3.4], "fill": "lime", "width": 1.2}, {"circle": [12, -9, 3.4], "fill": "lime", "width": 1.2}, {"circle": [14, 2, 3.4], "fill": "lime", "width": 1.2}], "at": [42, -48], "rotate": 12}, {"group": [{"path": "M0 0 L-12 -9 M0 0 L-5 -15 M0 0 L5 -15 M0 0 L12 -9 M0 0 L14 2", "width": 4.6, "stroke": "ink"}, {"path": "M0 0 L-12 -9 M0 0 L-5 -15 M0 0 L5 -15 M0 0 L12 -9 M0 0 L14 2", "width": 2.2, "stroke": "lime"}, {"circle": [-12, -9, 3.4], "fill": "lime", "width": 1.2}, {"circle": [-5, -15, 3.4], "fill": "lime", "width": 1.2}, {"circle": [5, -15, 3.4], "fill": "lime", "width": 1.2}, {"circle": [12, -9, 3.4], "fill": "lime", "width": 1.2}, {"circle": [14, 2, 3.4], "fill": "lime", "width": 1.2}], "at": [-42, 12], "rotate": -20}, {"group": [{"path": "M0 0 L-12 -9 M0 0 L-5 -15 M0 0 L5 -15 M0 0 L12 -9 M0 0 L14 2", "width": 4.6, "stroke": "ink"}, {"path": "M0 0 L-12 -9 M0 0 L-5 -15 M0 0 L5 -15 M0 0 L12 -9 M0 0 L14 2", "width": 2.2, "stroke": "lime"}, {"circle": [-12, -9, 3.4], "fill": "lime", "width": 1.2}, {"circle": [-5, -15, 3.4], "fill": "lime", "width": 1.2}, {"circle": [5, -15, 3.4], "fill": "lime", "width": 1.2}, {"circle": [12, -9, 3.4], "fill": "lime", "width": 1.2}, {"circle": [14, 2, 3.4], "fill": "lime", "width": 1.2}], "at": [42, 20], "rotate": 16}, {"path": "M0 -46 C16 -44 18 -10 13 18 C11 36 8 50 4 66 C0 86 14 96 22 104 C6 104 -10 92 -6 66 C-8 50 -11 36 -13 18 C-18 -10 -16 -44 0 -46 Z", "fill": "lime", "width": 2}, {"path": "M0 -82 C16 -80 19 -60 13 -48 C8 -40 -8 -40 -13 -48 C-19 -60 -16 -80 0 -82 Z", "fill": "lime", "width": 2}, {"circle": [-11, -64, 4], "fill": "yellow", "width": 1.4}, {"circle": [11, -64, 4], "fill": "yellow", "width": 1.4}, {"circle": [-5, -26, 2.6], "fill": "orange", "stroke": "none"}, {"circle": [6, -14, 2.6], "fill": "orange", "stroke": "none"}, {"circle": [-6, 0, 2.6], "fill": "orange", "stroke": "none"}, {"circle": [5, 12, 2.6], "fill": "orange", "stroke": "none"}, {"circle": [-3, 26, 2.6], "fill": "orange", "stroke": "none"}], "at": [0, 0], "wobble": [{"prop": "rotate", "amp": 4, "speed": 5}]}], "at": [131, 190], "id": "g"},
+    {"text": "NO GLUE", "at": [284, 72], "size": 24, "word": "glue"},
+    {"text": "NO SUCKERS", "at": [286, 108], "size": 22, "word": "suckers"},
+    {"word": "dry", "group": [{"text": "DRY FEET", "at": [198, 216], "size": 17, "stroke": "ink", "onpicture": true}, {"path": "M197 205 L178 170", "width": 1.6}, {"circle": [178, 170, 2.2], "fill": "ink"}]}
+   ],
+   "moves": [
+    {"move": "g", "prop": "y", "to": 142, "dur": 3.2, "word": "run", "ease": "linear"}
+   ]},
+  {"card": 1, "label": "A gecko's foot, then a close-up of its tiny hairs, then one hair whose tip splits into hundreds of fine ends pressed against the glass.",
+   "elements": [
+    {"group": [{"group": [{"path": "M0 0 L-12 -9 M0 0 L-5 -15 M0 0 L5 -15 M0 0 L12 -9 M0 0 L14 2", "width": 4.6, "stroke": "ink"}, {"path": "M0 0 L-12 -9 M0 0 L-5 -15 M0 0 L5 -15 M0 0 L12 -9 M0 0 L14 2", "width": 2.2, "stroke": "lime"}, {"circle": [-12, -9, 3.4], "fill": "lime", "width": 1.2}, {"circle": [-5, -15, 3.4], "fill": "lime", "width": 1.2}, {"circle": [5, -15, 3.4], "fill": "lime", "width": 1.2}, {"circle": [12, -9, 3.4], "fill": "lime", "width": 1.2}, {"circle": [14, 2, 3.4], "fill": "lime", "width": 1.2}], "at": [0, 0], "rotate": 0}], "at": [62, 96], "scale": 2.6, "word": "foot"},
+    {"path": "M92 74 L136 62 M92 100 L130 138", "stroke": "ink@0.5", "dash": [4, 4], "width": 1.3, "word": "hairs"},
+    {"group": [{"circle": [166, 104, 50], "fill": "white@0.85", "stroke": "none"}, {"rect": [110, 54, 112, 34, 0], "fill": "lime", "width": 1.8}, {"path": "M124 88 C121 105.6 127 118.8 120 132", "width": 2.2}, {"path": "M135 88 C132 105.6 138 118.8 131 132", "width": 2.2}, {"path": "M146 88 C143 105.6 149 118.8 142 132", "width": 2.2}, {"path": "M157 88 C154 105.6 160 118.8 153 132", "width": 2.2}, {"path": "M168 88 C165 105.6 171 118.8 164 132", "width": 2.2}, {"path": "M179 88 C176 105.6 182 118.8 175 132", "width": 2.2}, {"path": "M190 88 C187 105.6 193 118.8 186 132", "width": 2.2}, {"path": "M201 88 C198 105.6 204 118.8 197 132", "width": 2.2}, {"path": "M212 88 C209 105.6 215 118.8 208 132", "width": 2.2}], "clip": {"circle": [166, 104, 50]}, "word": "hairs"},
+    {"circle": [166, 104, 50], "width": 2.3, "word": "hairs"},
+    {"path": "M190 146 L232 150", "stroke": "ink@0.5", "dash": [4, 4], "width": 1.3, "word": "tip"},
+    {"group": [{"circle": [272, 166, 54], "fill": "white@0.85", "stroke": "none"}, {"path": "M272 108 C268 130 274 136 272 150", "width": 6}, {"path": "M272 148 C252 162 232 170 232 194", "width": 1.7}, {"path": "M272 148 C256 162 240 170 240 194", "width": 1.7}, {"path": "M272 148 C260 162 248 170 248 194", "width": 1.7}, {"path": "M272 148 C264 162 256 170 256 194", "width": 1.7}, {"path": "M272 148 C268 162 264 170 264 194", "width": 1.7}, {"path": "M272 148 C272 162 272 170 272 194", "width": 1.7}, {"path": "M272 148 C276 162 280 170 280 194", "width": 1.7}, {"path": "M272 148 C280 162 288 170 288 194", "width": 1.7}, {"path": "M272 148 C284 162 296 170 296 194", "width": 1.7}, {"path": "M272 148 C288 162 304 170 304 194", "width": 1.7}, {"path": "M272 148 C292 162 312 170 312 194", "width": 1.7}, {"rect": [210, 196, 124, 40, 0], "fill": "blue@0.45", "width": 2, "word": "glass"}], "clip": {"circle": [272, 166, 54]}, "word": "tip"},
+    {"circle": [272, 166, 54], "width": 2.3, "word": "tip"},
+    {"label": "GECKO FOOT", "anchor": [62, 97], "at": [62, 150], "align": "center", "word": "foot"},
+    {"label": "TINY HAIRS", "anchor": [160, 130], "at": [130, 196], "align": "center", "word": "hairs"},
+    {"label": "SPLIT TIPS", "anchor": [250, 178], "at": [196, 238], "align": "center", "word": "splits"},
+    {"text": "HALF A MILLION", "at": [152, 34], "word": "million"},
+    {"text": "GLASS", "onpicture": true, "at": [274, 234], "size": 16, "word": "glass"}
+   ],
+   "moves": [
+    
+   ]},
+  {"card": 2, "label": "Left: a cut through skin on glass. The rough skin only touches the glass in a few high spots. Right: gecko hair tips touch the glass everywhere, and each contact glows.",
+   "elements": [
+    {"group": [{"path": "M20 40 L160 40 L160 92 C152 104 144 82 134 88 C124 112 116 112 106 90 C98 80 90 84 82 92 C70 114 62 112 54 90 C46 80 34 98 20 88 Z", "fill": "vg:skin:salmon", "width": 2}, {"rect": [20, 109, 140, 34, 0], "fill": "blue@0.4", "width": 2}], "at": [0, 30]},
+    {"part": "glow", "at": [64, 138], "params": {"r": 13, "col": 6, "col2": 3}, "word": "spots", "delay": 0.0},
+    {"part": "glow", "at": [117, 138], "params": {"r": 13, "col": 6, "col2": 3}, "word": "spots", "delay": 0.1},
+    {"group": [{"rect": [184, 40, 134, 24, 0], "fill": "lime", "width": 2}, {"path": "M194 64 L192 94", "width": 2.4}, {"path": "M207 64 L205 94", "width": 2.4}, {"path": "M220 64 L218 94", "width": 2.4}, {"path": "M233 64 L231 94", "width": 2.4}, {"path": "M246 64 L244 94", "width": 2.4}, {"path": "M259 64 L257 94", "width": 2.4}, {"path": "M272 64 L270 94", "width": 2.4}, {"path": "M285 64 L283 94", "width": 2.4}, {"path": "M298 64 L296 94", "width": 2.4}, {"path": "M311 64 L309 94", "width": 2.4}, {"path": "M192 92 L188 108", "width": 1.3}, {"path": "M192 92 L192 108", "width": 1.3}, {"path": "M192 92 L196 108", "width": 1.3}, {"path": "M205 92 L201 108", "width": 1.3}, {"path": "M205 92 L205 108", "width": 1.3}, {"path": "M205 92 L209 108", "width": 1.3}, {"path": "M218 92 L214 108", "width": 1.3}, {"path": "M218 92 L218 108", "width": 1.3}, {"path": "M218 92 L222 108", "width": 1.3}, {"path": "M231 92 L227 108", "width": 1.3}, {"path": "M231 92 L231 108", "width": 1.3}, {"path": "M231 92 L235 108", "width": 1.3}, {"path": "M244 92 L240 108", "width": 1.3}, {"path": "M244 92 L244 108", "width": 1.3}, {"path": "M244 92 L248 108", "width": 1.3}, {"path": "M257 92 L253 108", "width": 1.3}, {"path": "M257 92 L257 108", "width": 1.3}, {"path": "M257 92 L261 108", "width": 1.3}, {"path": "M270 92 L266 108", "width": 1.3}, {"path": "M270 92 L270 108", "width": 1.3}, {"path": "M270 92 L274 108", "width": 1.3}, {"path": "M283 92 L279 108", "width": 1.3}, {"path": "M283 92 L283 108", "width": 1.3}, {"path": "M283 92 L287 108", "width": 1.3}, {"path": "M296 92 L292 108", "width": 1.3}, {"path": "M296 92 L296 108", "width": 1.3}, {"path": "M296 92 L300 108", "width": 1.3}, {"path": "M309 92 L305 108", "width": 1.3}, {"path": "M309 92 L309 108", "width": 1.3}, {"path": "M309 92 L313 108", "width": 1.3}, {"rect": [184, 109, 134, 34, 0], "fill": "blue@0.4", "width": 2}], "at": [0, 30], "word": "millions"},
+    {"part": "glow", "at": [192, 138], "params": {"r": 12, "col": 6, "col2": 3}, "word": "add", "delay": 0.0},
+    {"part": "glow", "at": [205, 138], "params": {"r": 12, "col": 6, "col2": 3}, "word": "add", "delay": 0.06},
+    {"part": "glow", "at": [218, 138], "params": {"r": 12, "col": 6, "col2": 3}, "word": "add", "delay": 0.12},
+    {"part": "glow", "at": [231, 138], "params": {"r": 12, "col": 6, "col2": 3}, "word": "add", "delay": 0.18},
+    {"part": "glow", "at": [244, 138], "params": {"r": 12, "col": 6, "col2": 3}, "word": "add", "delay": 0.24},
+    {"part": "glow", "at": [257, 138], "params": {"r": 12, "col": 6, "col2": 3}, "word": "add", "delay": 0.3},
+    {"part": "glow", "at": [270, 138], "params": {"r": 12, "col": 6, "col2": 3}, "word": "add", "delay": 0.36},
+    {"part": "glow", "at": [283, 138], "params": {"r": 12, "col": 6, "col2": 3}, "word": "add", "delay": 0.42},
+    {"part": "glow", "at": [296, 138], "params": {"r": 12, "col": 6, "col2": 3}, "word": "add", "delay": 0.48},
+    {"part": "glow", "at": [309, 138], "params": {"r": 12, "col": 6, "col2": 3}, "word": "add", "delay": 0.54},
+    {"text": "TINY PULL", "at": [171, 40], "word": "slightly"},
+    {"text": "YOUR SKIN", "at": [90, 196], "word": "skin"},
+    {"text": "TOUCHES IN A FEW SPOTS", "at": [92, 216], "size": 16, "word": "spots"},
+    {"text": "GECKO HAIRS", "at": [250, 196], "word": "millions"},
+    {"text": "TOUCH EVERYWHERE", "at": [250, 216], "size": 16, "word": "add"},
+    {"text": "ENOUGH TO HOLD A GECKO", "at": [160, 250], "word": "hold"}
+   ],
+   "moves": [
+    
+   ]},
+  {"card": 3, "label": "Gecko hairs lie at a slant against the glass and grip. The toe tilts up from one end and the hairs pop off one by one, like tape being peeled.",
+   "elements": [
+    {"rect": [56, 143, 232, 26, 0], "fill": "blue@0.45", "width": 2.2},
+    {"text": "GLASS", "at": [262, 184], "size": 16},
+    {"group": [{"path": "M-96 -30 L96 -30 C110 -30 112 -2 96 -2 L-96 -2 Z", "fill": "lime", "width": 2.2}, {"group": [{"path": "M0 0 L20 17", "width": 2.4}, {"path": "M19 16 L22 24 M19 16 L28 21 M19 16 L30 16", "width": 1.3}], "at": [-86, -2], "id": "h0"}, {"group": [{"path": "M0 0 L20 17", "width": 2.4}, {"path": "M19 16 L22 24 M19 16 L28 21 M19 16 L30 16", "width": 1.3}], "at": [-69, -2], "id": "h1"}, {"group": [{"path": "M0 0 L20 17", "width": 2.4}, {"path": "M19 16 L22 24 M19 16 L28 21 M19 16 L30 16", "width": 1.3}], "at": [-52, -2], "id": "h2"}, {"group": [{"path": "M0 0 L20 17", "width": 2.4}, {"path": "M19 16 L22 24 M19 16 L28 21 M19 16 L30 16", "width": 1.3}], "at": [-35, -2], "id": "h3"}, {"group": [{"path": "M0 0 L20 17", "width": 2.4}, {"path": "M19 16 L22 24 M19 16 L28 21 M19 16 L30 16", "width": 1.3}], "at": [-18, -2], "id": "h4"}, {"group": [{"path": "M0 0 L20 17", "width": 2.4}, {"path": "M19 16 L22 24 M19 16 L28 21 M19 16 L30 16", "width": 1.3}], "at": [-1, -2], "id": "h5"}, {"group": [{"path": "M0 0 L20 17", "width": 2.4}, {"path": "M19 16 L22 24 M19 16 L28 21 M19 16 L30 16", "width": 1.3}], "at": [16, -2], "id": "h6"}, {"group": [{"path": "M0 0 L20 17", "width": 2.4}, {"path": "M19 16 L22 24 M19 16 L28 21 M19 16 L30 16", "width": 1.3}], "at": [33, -2], "id": "h7"}, {"group": [{"path": "M0 0 L20 17", "width": 2.4}, {"path": "M19 16 L22 24 M19 16 L28 21 M19 16 L30 16", "width": 1.3}], "at": [50, -2], "id": "h8"}, {"group": [{"path": "M0 0 L20 17", "width": 2.4}, {"path": "M19 16 L22 24 M19 16 L28 21 M19 16 L30 16", "width": 1.3}], "at": [67, -2], "id": "h9"}], "at": [160, 120], "id": "toe"},
+    {"part": "glow", "at": [96, 143], "params": {"r": 11, "col": 6, "col2": 3}, "id": "k0", "word": "grip", "delay": 0.0},
+    {"part": "glow", "at": [113, 143], "params": {"r": 11, "col": 6, "col2": 3}, "id": "k1", "word": "grip", "delay": 0.04},
+    {"part": "glow", "at": [130, 143], "params": {"r": 11, "col": 6, "col2": 3}, "id": "k2", "word": "grip", "delay": 0.08},
+    {"part": "glow", "at": [147, 143], "params": {"r": 11, "col": 6, "col2": 3}, "id": "k3", "word": "grip", "delay": 0.12},
+    {"part": "glow", "at": [164, 143], "params": {"r": 11, "col": 6, "col2": 3}, "id": "k4", "word": "grip", "delay": 0.16},
+    {"part": "glow", "at": [181, 143], "params": {"r": 11, "col": 6, "col2": 3}, "id": "k5", "word": "grip", "delay": 0.2},
+    {"part": "glow", "at": [198, 143], "params": {"r": 11, "col": 6, "col2": 3}, "id": "k6", "word": "grip", "delay": 0.24},
+    {"part": "glow", "at": [215, 143], "params": {"r": 11, "col": 6, "col2": 3}, "id": "k7", "word": "grip", "delay": 0.28},
+    {"part": "glow", "at": [232, 143], "params": {"r": 11, "col": 6, "col2": 3}, "id": "k8", "word": "grip", "delay": 0.32},
+    {"part": "glow", "at": [249, 143], "params": {"r": 11, "col": 6, "col2": 3}, "id": "k9", "word": "grip", "delay": 0.36},
+    {"part": "arrow", "at": [76, 72], "params": {"len": 56, "col": 3, "w": 2.8}, "rotate": 0, "word": "drag", "id": "dg"},
+    {"label": "HAIRS GRIP", "anchor": [150, 140], "at": [120, 206], "align": "center", "id": "lg", "word": "grip"},
+    {"path": "M226 262 L120 262 C104 262 100 246 112 238 C122 232 134 240 128 248", "stroke": "ink", "width": 4, "word": "tape"},
+    {"label": "LIKE PEELING TAPE", "anchor": [116, 240], "at": [180, 222], "align": "leading", "word": "tape"},
+    {"text": "TILT UP: POPS OFF", "at": [232, 124], "word": "tilt", "delay": 1.0}
+   ],
+   "moves": [
+    {"move": "dg", "prop": "opacity", "to": 0, "dur": 0.2, "word": "tilt"},
+    {"move": "lg", "prop": "opacity", "to": 0, "dur": 0.3, "word": "pop"},
+    {"move": "toe", "prop": "rotate", "to": -20, "dur": 1.2, "word": "tilt"},
+    {"move": "toe", "prop": "x", "to": 146, "dur": 1.2, "word": "tilt"},
+    {"move": "toe", "prop": "y", "to": 82, "dur": 1.2, "word": "tilt"},
+    {"move": "k0", "prop": "opacity", "to": 0, "dur": 0.2, "word": "tilt", "delay": 0.9},
+    {"move": "k1", "prop": "opacity", "to": 0, "dur": 0.2, "word": "tilt", "delay": 0.8},
+    {"move": "k2", "prop": "opacity", "to": 0, "dur": 0.2, "word": "tilt", "delay": 0.7},
+    {"move": "k3", "prop": "opacity", "to": 0, "dur": 0.2, "word": "tilt", "delay": 0.6},
+    {"move": "k4", "prop": "opacity", "to": 0, "dur": 0.2, "word": "tilt", "delay": 0.5},
+    {"move": "k5", "prop": "opacity", "to": 0, "dur": 0.2, "word": "tilt", "delay": 0.4},
+    {"move": "k6", "prop": "opacity", "to": 0, "dur": 0.2, "word": "tilt", "delay": 0.3},
+    {"move": "k7", "prop": "opacity", "to": 0, "dur": 0.2, "word": "tilt", "delay": 0.2},
+    {"move": "k8", "prop": "opacity", "to": 0, "dur": 0.2, "word": "tilt", "delay": 0.1},
+    {"move": "k9", "prop": "opacity", "to": 0, "dur": 0.2, "word": "tilt"}
+   ]}
+ ]
+}

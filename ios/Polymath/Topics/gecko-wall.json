@@ -1,0 +1,62 @@
+{
+  "id": "gecko-wall",
+  "title": "How can a gecko walk up a glass wall?",
+  "kind": "full",
+  "theme": "animals",
+  "style": "airbrush",
+  "cards": [
+    {
+      "type": "card",
+      "title": "A gecko's feet aren't sticky",
+      "text": "A gecko can run straight up a window. But its feet have no glue and no suckers. Touch one, and it feels dry.",
+      "hook": "So what is holding it up?",
+      "visual": {
+        "type": "diagram",
+        "notes": [],
+        "labels": []
+      }
+    },
+    {
+      "type": "card",
+      "title": "Each foot has about half a million hairs",
+      "text": "Each foot is covered in about half a million tiny hairs. The tip of every hair splits again into hundreds of finer ends. They're so fine that they press right up against the glass.",
+      "hook": "Why does getting close matter?",
+      "visual": {
+        "type": "diagram",
+        "notes": [],
+        "labels": []
+      }
+    },
+    {
+      "type": "card",
+      "title": "Things that get close enough pull on each other",
+      "text": "When two things get extremely close, they pull on each other very slightly. Your hand can't do it, because skin only touches glass in a few high spots. But millions of hair tips add up, and they hold the gecko.",
+      "hook": "Then how does it ever let go?",
+      "visual": {
+        "type": "diagram",
+        "notes": [],
+        "labels": []
+      }
+    },
+    {
+      "type": "card",
+      "title": "It peels its toes off like tape",
+      "text": "It changes the angle. When the hairs lie flat and drag along the glass, they grip. When they tilt up, they pop off, like tape peeled from one end. So the gecko curls its toes up and takes a step.",
+      "takeaway": "A gecko is held up by millions of tiny pulls.",
+      "visual": {
+        "type": "diagram",
+        "notes": [],
+        "labels": []
+      }
+    },
+    {
+      "type": "more",
+      "links": [
+        "superglue",
+        "bird-wire",
+        "golf-dimples"
+      ],
+      "note": "The tiny pulls are called van der Waals forces. Engineers have copied gecko hairs to make tape that grips without glue."
+    }
+  ]
+}

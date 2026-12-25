@@ -1,0 +1,62 @@
+{
+  "id": "tower-crane",
+  "title": "How does a tower crane get up so high?",
+  "kind": "full",
+  "theme": "cities",
+  "style": "blueprint",
+  "cards": [
+    {
+      "type": "card",
+      "title": "The crane is taller than anything that could lift it",
+      "text": "The crane on a building site can stand higher than the building itself. Often nothing else on the site could reach up there to build it.",
+      "hook": "So how did it get there?",
+      "visual": {
+        "type": "diagram",
+        "notes": [],
+        "labels": []
+      }
+    },
+    {
+      "type": "card",
+      "title": "It starts small",
+      "text": "It starts small. A crane on a truck puts up a short tower, and lifts the long arm on top. From then on, the tower crane makes itself taller.",
+      "hook": "How can a crane lift itself?",
+      "visual": {
+        "type": "diagram",
+        "notes": [],
+        "labels": []
+      }
+    },
+    {
+      "type": "card",
+      "title": "It pushes up its own top and fills the gap",
+      "text": "Around the tower is a steel frame with a strong jack, like the one that lifts a car. The jack pushes the whole top of the crane up about six metres. The crane then slots a new piece of tower into the gap.",
+      "hook": "How far can it go on like that?",
+      "visual": {
+        "type": "diagram",
+        "notes": [],
+        "labels": []
+      }
+    },
+    {
+      "type": "card",
+      "title": "Then it does it again",
+      "text": "Again and again, piece by piece, as the building rises. A very tall crane is tied to the building to keep it steady. When the job is done, it can do the same steps backwards and shrink.",
+      "takeaway": "A tower crane builds itself, one piece at a time.",
+      "visual": {
+        "type": "diagram",
+        "notes": [],
+        "labels": []
+      }
+    },
+    {
+      "type": "more",
+      "links": [
+        "bridge-gaps",
+        "steel-ship",
+        "train-turn"
+      ],
+      "note": "Sometimes a crane on a roof can't climb down. So it lifts up a smaller crane, which takes the big one apart. A smaller one can then take that one apart."
+    }
+  ]
+}

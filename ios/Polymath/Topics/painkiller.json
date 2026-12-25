@@ -1,0 +1,62 @@
+{
+  "id": "painkiller",
+  "title": "How does a painkiller know where it hurts?",
+  "kind": "full",
+  "theme": "body",
+  "style": "airbrush",
+  "cards": [
+    {
+      "type": "card",
+      "title": "The pill has no idea where it hurts",
+      "text": "You swallow a pill for a sore ankle, and the ankle feels better. But the pill has no idea where your ankle is. Your blood carries it around your whole body.",
+      "hook": "So why does it help the part that hurts?",
+      "visual": {
+        "type": "diagram",
+        "notes": [],
+        "labels": []
+      }
+    },
+    {
+      "type": "card",
+      "title": "A hurt part makes an alarm chemical",
+      "text": "When you twist an ankle, the damaged part makes an alarm chemical. It makes the nerves there extra sensitive, so even a light touch hurts. The nerves tell your brain, and you feel pain.",
+      "hook": "What does the pill do about that?",
+      "visual": {
+        "type": "diagram",
+        "notes": [],
+        "labels": []
+      }
+    },
+    {
+      "type": "card",
+      "title": "The pill stops the alarm being made",
+      "text": "Tiny machines in your cells make the alarm chemical. Painkillers like ibuprofen jam those machines. With less alarm around, the nerves calm down, and you feel less pain.",
+      "hook": "But what about the rest of your body?",
+      "visual": {
+        "type": "diagram",
+        "notes": [],
+        "labels": []
+      }
+    },
+    {
+      "type": "card",
+      "title": "You only notice it where the alarm is ringing",
+      "text": "The pill jams those machines all over your body. You only notice it where there was an alarm to turn down. If your head hurts too, the same pill can help both.",
+      "takeaway": "The pill goes everywhere, and turns down the alarm wherever it rings.",
+      "visual": {
+        "type": "diagram",
+        "notes": [],
+        "labels": []
+      }
+    },
+    {
+      "type": "more",
+      "links": [
+        "spicy-sweat",
+        "tickle-yourself",
+        "cut-onions"
+      ],
+      "note": "The alarm chemicals are called prostaglandins. They also help protect your stomach, which is why ibuprofen can upset it. Other painkillers work in other ways, so always follow the packet."
+    }
+  ]
+}

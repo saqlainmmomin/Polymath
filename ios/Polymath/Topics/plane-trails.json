@@ -1,0 +1,62 @@
+{
+  "id": "plane-trails",
+  "title": "Why do planes leave white lines in the sky?",
+  "kind": "full",
+  "theme": "nature",
+  "style": "wireframe",
+  "cards": [
+    {
+      "type": "card",
+      "title": "The white line isn't smoke",
+      "text": "The white line behind a plane looks like smoke. But look closely, and there's often a gap right behind the engine, where you can't see anything at all.",
+      "hook": "So what is the line made of?",
+      "visual": {
+        "type": "diagram",
+        "notes": [],
+        "labels": []
+      }
+    },
+    {
+      "type": "card",
+      "title": "Burning fuel makes water",
+      "text": "It starts as water. Burning jet fuel makes a lot of it, as a hot gas you can't see. One kilo of fuel makes a bit over a kilo of water, by joining with oxygen from the air.",
+      "hook": "How does a gas you can't see turn white?",
+      "visual": {
+        "type": "diagram",
+        "notes": [],
+        "labels": []
+      }
+    },
+    {
+      "type": "card",
+      "title": "The cold turns it into ice",
+      "text": "Up there it can be minus 50 degrees. The hot, damp gas cools almost at once, and the water freezes into tiny bits of ice. Your breath makes a small cloud on a cold day in much the same way.",
+      "hook": "Then why do some planes leave no line?",
+      "visual": {
+        "type": "diagram",
+        "notes": [],
+        "labels": []
+      }
+    },
+    {
+      "type": "card",
+      "title": "The air decides how long the line lasts",
+      "text": "It depends on the air. In dry air, the ice soon turns back into gas, and the line fades fast. In damp air, the line can last for hours and spread out wide.",
+      "takeaway": "The white line is a thin cloud, made by the plane.",
+      "visual": {
+        "type": "diagram",
+        "notes": [],
+        "labels": []
+      }
+    },
+    {
+      "type": "more",
+      "links": [
+        "cloud-float",
+        "sky-blue",
+        "golf-dimples"
+      ],
+      "note": "Long lines that won't fade mean the air up high is damp. That can be a sign that the weather is about to change."
+    }
+  ]
+}

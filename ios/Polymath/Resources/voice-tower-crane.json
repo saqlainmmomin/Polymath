@@ -1,0 +1,888 @@
+{
+ "voice": "af_heart",
+ "duration": 53.88,
+ "beats": [
+  0.0,
+  12.18,
+  23.57,
+  38.75
+ ],
+ "words": [
+  {
+   "text": "How",
+   "start": 0.28,
+   "end": 0.44
+  },
+  {
+   "text": "does",
+   "start": 0.44,
+   "end": 0.59
+  },
+  {
+   "text": "a",
+   "start": 0.59,
+   "end": 0.69
+  },
+  {
+   "text": "tower",
+   "start": 0.69,
+   "end": 1.11
+  },
+  {
+   "text": "crane",
+   "start": 1.11,
+   "end": 1.48
+  },
+  {
+   "text": "get",
+   "start": 1.48,
+   "end": 1.61
+  },
+  {
+   "text": "up",
+   "start": 1.61,
+   "end": 1.77
+  },
+  {
+   "text": "so",
+   "start": 1.77,
+   "end": 1.95
+  },
+  {
+   "text": "high?",
+   "start": 1.95,
+   "end": 2.62
+  },
+  {
+   "text": "The",
+   "start": 2.62,
+   "end": 2.76
+  },
+  {
+   "text": "crane",
+   "start": 2.76,
+   "end": 3.16
+  },
+  {
+   "text": "on",
+   "start": 3.16,
+   "end": 3.29
+  },
+  {
+   "text": "a",
+   "start": 3.29,
+   "end": 3.35
+  },
+  {
+   "text": "building",
+   "start": 3.35,
+   "end": 3.74
+  },
+  {
+   "text": "site",
+   "start": 3.74,
+   "end": 4.05
+  },
+  {
+   "text": "can",
+   "start": 4.05,
+   "end": 4.22
+  },
+  {
+   "text": "stand",
+   "start": 4.22,
+   "end": 4.62
+  },
+  {
+   "text": "higher",
+   "start": 4.62,
+   "end": 5.1
+  },
+  {
+   "text": "than",
+   "start": 5.1,
+   "end": 5.24
+  },
+  {
+   "text": "the",
+   "start": 5.24,
+   "end": 5.33
+  },
+  {
+   "text": "building",
+   "start": 5.33,
+   "end": 5.7
+  },
+  {
+   "text": "itself.",
+   "start": 5.7,
+   "end": 6.79
+  },
+  {
+   "text": "Often",
+   "start": 6.79,
+   "end": 7.17
+  },
+  {
+   "text": "nothing",
+   "start": 7.17,
+   "end": 7.53
+  },
+  {
+   "text": "else",
+   "start": 7.53,
+   "end": 7.76
+  },
+  {
+   "text": "on",
+   "start": 7.76,
+   "end": 7.86
+  },
+  {
+   "text": "the",
+   "start": 7.86,
+   "end": 7.96
+  },
+  {
+   "text": "site",
+   "start": 7.96,
+   "end": 8.3
+  },
+  {
+   "text": "could",
+   "start": 8.3,
+   "end": 8.47
+  },
+  {
+   "text": "reach",
+   "start": 8.47,
+   "end": 8.71
+  },
+  {
+   "text": "up",
+   "start": 8.71,
+   "end": 8.88
+  },
+  {
+   "text": "there",
+   "start": 8.88,
+   "end": 9.1
+  },
+  {
+   "text": "to",
+   "start": 9.1,
+   "end": 9.2
+  },
+  {
+   "text": "build",
+   "start": 9.2,
+   "end": 9.45
+  },
+  {
+   "text": "it.",
+   "start": 9.45,
+   "end": 9.99
+  },
+  {
+   "text": "So",
+   "start": 9.99,
+   "end": 10.19
+  },
+  {
+   "text": "how",
+   "start": 10.19,
+   "end": 10.39
+  },
+  {
+   "text": "did",
+   "start": 10.39,
+   "end": 10.51
+  },
+  {
+   "text": "it",
+   "start": 10.51,
+   "end": 10.6
+  },
+  {
+   "text": "get",
+   "start": 10.6,
+   "end": 10.78
+  },
+  {
+   "text": "there?",
+   "start": 10.78,
+   "end": 11.47
+  },
+  {
+   "text": "It",
+   "start": 12.43,
+   "end": 12.55
+  },
+  {
+   "text": "starts",
+   "start": 12.55,
+   "end": 12.9
+  },
+  {
+   "text": "small.",
+   "start": 12.9,
+   "end": 13.71
+  },
+  {
+   "text": "A",
+   "start": 13.71,
+   "end": 13.84
+  },
+  {
+   "text": "crane",
+   "start": 13.84,
+   "end": 14.14
+  },
+  {
+   "text": "on",
+   "start": 14.14,
+   "end": 14.24
+  },
+  {
+   "text": "a",
+   "start": 14.24,
+   "end": 14.3
+  },
+  {
+   "text": "truck",
+   "start": 14.3,
+   "end": 14.6
+  },
+  {
+   "text": "puts",
+   "start": 14.6,
+   "end": 14.76
+  },
+  {
+   "text": "up",
+   "start": 14.76,
+   "end": 14.89
+  },
+  {
+   "text": "a",
+   "start": 14.89,
+   "end": 14.99
+  },
+  {
+   "text": "short",
+   "start": 14.99,
+   "end": 15.28
+  },
+  {
+   "text": "tower,",
+   "start": 15.28,
+   "end": 15.85
+  },
+  {
+   "text": "and",
+   "start": 15.85,
+   "end": 15.98
+  },
+  {
+   "text": "lifts",
+   "start": 15.98,
+   "end": 16.3
+  },
+  {
+   "text": "the",
+   "start": 16.3,
+   "end": 16.44
+  },
+  {
+   "text": "long",
+   "start": 16.44,
+   "end": 16.77
+  },
+  {
+   "text": "arm",
+   "start": 16.77,
+   "end": 17.01
+  },
+  {
+   "text": "on",
+   "start": 17.01,
+   "end": 17.2
+  },
+  {
+   "text": "top.",
+   "start": 17.2,
+   "end": 18.0
+  },
+  {
+   "text": "From",
+   "start": 18.0,
+   "end": 18.16
+  },
+  {
+   "text": "then",
+   "start": 18.16,
+   "end": 18.33
+  },
+  {
+   "text": "on,",
+   "start": 18.33,
+   "end": 18.7
+  },
+  {
+   "text": "the",
+   "start": 18.7,
+   "end": 18.81
+  },
+  {
+   "text": "tower",
+   "start": 18.81,
+   "end": 19.23
+  },
+  {
+   "text": "crane",
+   "start": 19.23,
+   "end": 19.58
+  },
+  {
+   "text": "makes",
+   "start": 19.58,
+   "end": 19.81
+  },
+  {
+   "text": "itself",
+   "start": 19.81,
+   "end": 20.2
+  },
+  {
+   "text": "taller.",
+   "start": 20.2,
+   "end": 21.04
+  },
+  {
+   "text": "How",
+   "start": 21.04,
+   "end": 21.25
+  },
+  {
+   "text": "can",
+   "start": 21.25,
+   "end": 21.36
+  },
+  {
+   "text": "a",
+   "start": 21.36,
+   "end": 21.46
+  },
+  {
+   "text": "crane",
+   "start": 21.46,
+   "end": 21.8
+  },
+  {
+   "text": "lift",
+   "start": 21.8,
+   "end": 22.01
+  },
+  {
+   "text": "itself?",
+   "start": 22.01,
+   "end": 22.88
+  },
+  {
+   "text": "Around",
+   "start": 23.88,
+   "end": 24.19
+  },
+  {
+   "text": "the",
+   "start": 24.19,
+   "end": 24.29
+  },
+  {
+   "text": "tower",
+   "start": 24.29,
+   "end": 24.77
+  },
+  {
+   "text": "is",
+   "start": 24.77,
+   "end": 24.9
+  },
+  {
+   "text": "a",
+   "start": 24.9,
+   "end": 25.02
+  },
+  {
+   "text": "steel",
+   "start": 25.02,
+   "end": 25.46
+  },
+  {
+   "text": "frame",
+   "start": 25.46,
+   "end": 25.85
+  },
+  {
+   "text": "with",
+   "start": 25.85,
+   "end": 25.99
+  },
+  {
+   "text": "a",
+   "start": 25.99,
+   "end": 26.06
+  },
+  {
+   "text": "strong",
+   "start": 26.06,
+   "end": 26.54
+  },
+  {
+   "text": "jack,",
+   "start": 26.54,
+   "end": 27.22
+  },
+  {
+   "text": "like",
+   "start": 27.22,
+   "end": 27.43
+  },
+  {
+   "text": "the",
+   "start": 27.43,
+   "end": 27.52
+  },
+  {
+   "text": "one",
+   "start": 27.52,
+   "end": 27.77
+  },
+  {
+   "text": "that",
+   "start": 27.77,
+   "end": 27.98
+  },
+  {
+   "text": "lifts",
+   "start": 27.98,
+   "end": 28.26
+  },
+  {
+   "text": "a",
+   "start": 28.26,
+   "end": 28.34
+  },
+  {
+   "text": "car.",
+   "start": 28.34,
+   "end": 29.26
+  },
+  {
+   "text": "The",
+   "start": 29.26,
+   "end": 29.41
+  },
+  {
+   "text": "jack",
+   "start": 29.41,
+   "end": 29.76
+  },
+  {
+   "text": "pushes",
+   "start": 29.76,
+   "end": 30.17
+  },
+  {
+   "text": "the",
+   "start": 30.17,
+   "end": 30.29
+  },
+  {
+   "text": "whole",
+   "start": 30.29,
+   "end": 30.55
+  },
+  {
+   "text": "top",
+   "start": 30.55,
+   "end": 30.79
+  },
+  {
+   "text": "of",
+   "start": 30.79,
+   "end": 30.86
+  },
+  {
+   "text": "the",
+   "start": 30.86,
+   "end": 30.95
+  },
+  {
+   "text": "crane",
+   "start": 30.95,
+   "end": 31.24
+  },
+  {
+   "text": "up",
+   "start": 31.24,
+   "end": 31.42
+  },
+  {
+   "text": "about",
+   "start": 31.42,
+   "end": 31.74
+  },
+  {
+   "text": "six",
+   "start": 31.74,
+   "end": 32.0
+  },
+  {
+   "text": "metres.",
+   "start": 32.0,
+   "end": 32.88
+  },
+  {
+   "text": "The",
+   "start": 32.88,
+   "end": 32.98
+  },
+  {
+   "text": "crane",
+   "start": 32.98,
+   "end": 33.29
+  },
+  {
+   "text": "then",
+   "start": 33.29,
+   "end": 33.52
+  },
+  {
+   "text": "slots",
+   "start": 33.52,
+   "end": 33.95
+  },
+  {
+   "text": "a",
+   "start": 33.95,
+   "end": 34.06
+  },
+  {
+   "text": "new",
+   "start": 34.06,
+   "end": 34.25
+  },
+  {
+   "text": "piece",
+   "start": 34.25,
+   "end": 34.51
+  },
+  {
+   "text": "of",
+   "start": 34.51,
+   "end": 34.64
+  },
+  {
+   "text": "tower",
+   "start": 34.64,
+   "end": 35.08
+  },
+  {
+   "text": "into",
+   "start": 35.08,
+   "end": 35.26
+  },
+  {
+   "text": "the",
+   "start": 35.26,
+   "end": 35.35
+  },
+  {
+   "text": "gap.",
+   "start": 35.35,
+   "end": 36.16
+  },
+  {
+   "text": "How",
+   "start": 36.16,
+   "end": 36.39
+  },
+  {
+   "text": "far",
+   "start": 36.39,
+   "end": 36.65
+  },
+  {
+   "text": "can",
+   "start": 36.65,
+   "end": 36.76
+  },
+  {
+   "text": "it",
+   "start": 36.76,
+   "end": 36.85
+  },
+  {
+   "text": "go",
+   "start": 36.85,
+   "end": 37.01
+  },
+  {
+   "text": "on",
+   "start": 37.01,
+   "end": 37.19
+  },
+  {
+   "text": "like",
+   "start": 37.19,
+   "end": 37.4
+  },
+  {
+   "text": "that?",
+   "start": 37.4,
+   "end": 38.05
+  },
+  {
+   "text": "Again",
+   "start": 39.02,
+   "end": 39.42
+  },
+  {
+   "text": "and",
+   "start": 39.42,
+   "end": 39.54
+  },
+  {
+   "text": "again,",
+   "start": 39.54,
+   "end": 40.14
+  },
+  {
+   "text": "piece",
+   "start": 40.14,
+   "end": 40.45
+  },
+  {
+   "text": "by",
+   "start": 40.45,
+   "end": 40.66
+  },
+  {
+   "text": "piece,",
+   "start": 40.66,
+   "end": 41.21
+  },
+  {
+   "text": "as",
+   "start": 41.21,
+   "end": 41.4
+  },
+  {
+   "text": "the",
+   "start": 41.4,
+   "end": 41.5
+  },
+  {
+   "text": "building",
+   "start": 41.5,
+   "end": 41.88
+  },
+  {
+   "text": "rises.",
+   "start": 41.88,
+   "end": 42.84
+  },
+  {
+   "text": "A",
+   "start": 42.84,
+   "end": 42.95
+  },
+  {
+   "text": "very",
+   "start": 42.95,
+   "end": 43.29
+  },
+  {
+   "text": "tall",
+   "start": 43.29,
+   "end": 43.61
+  },
+  {
+   "text": "crane",
+   "start": 43.61,
+   "end": 44.02
+  },
+  {
+   "text": "is",
+   "start": 44.02,
+   "end": 44.19
+  },
+  {
+   "text": "tied",
+   "start": 44.19,
+   "end": 44.45
+  },
+  {
+   "text": "to",
+   "start": 44.45,
+   "end": 44.54
+  },
+  {
+   "text": "the",
+   "start": 44.54,
+   "end": 44.62
+  },
+  {
+   "text": "building",
+   "start": 44.62,
+   "end": 45.02
+  },
+  {
+   "text": "to",
+   "start": 45.02,
+   "end": 45.12
+  },
+  {
+   "text": "keep",
+   "start": 45.12,
+   "end": 45.34
+  },
+  {
+   "text": "it",
+   "start": 45.34,
+   "end": 45.45
+  },
+  {
+   "text": "steady.",
+   "start": 45.45,
+   "end": 46.33
+  },
+  {
+   "text": "When",
+   "start": 46.33,
+   "end": 46.46
+  },
+  {
+   "text": "the",
+   "start": 46.46,
+   "end": 46.56
+  },
+  {
+   "text": "job",
+   "start": 46.56,
+   "end": 46.9
+  },
+  {
+   "text": "is",
+   "start": 46.9,
+   "end": 47.05
+  },
+  {
+   "text": "done,",
+   "start": 47.05,
+   "end": 47.55
+  },
+  {
+   "text": "it",
+   "start": 47.55,
+   "end": 47.65
+  },
+  {
+   "text": "can",
+   "start": 47.65,
+   "end": 47.8
+  },
+  {
+   "text": "do",
+   "start": 47.8,
+   "end": 47.98
+  },
+  {
+   "text": "the",
+   "start": 47.98,
+   "end": 48.11
+  },
+  {
+   "text": "same",
+   "start": 48.11,
+   "end": 48.48
+  },
+  {
+   "text": "steps",
+   "start": 48.48,
+   "end": 48.81
+  },
+  {
+   "text": "backwards",
+   "start": 48.81,
+   "end": 49.38
+  },
+  {
+   "text": "and",
+   "start": 49.38,
+   "end": 49.51
+  },
+  {
+   "text": "shrink.",
+   "start": 49.51,
+   "end": 50.44
+  },
+  {
+   "text": "A",
+   "start": 50.44,
+   "end": 50.56
+  },
+  {
+   "text": "tower",
+   "start": 50.56,
+   "end": 50.98
+  },
+  {
+   "text": "crane",
+   "start": 50.98,
+   "end": 51.33
+  },
+  {
+   "text": "builds",
+   "start": 51.33,
+   "end": 51.61
+  },
+  {
+   "text": "itself,",
+   "start": 51.61,
+   "end": 52.29
+  },
+  {
+   "text": "one",
+   "start": 52.29,
+   "end": 52.55
+  },
+  {
+   "text": "piece",
+   "start": 52.55,
+   "end": 52.83
+  },
+  {
+   "text": "at",
+   "start": 52.83,
+   "end": 52.91
+  },
+  {
+   "text": "a",
+   "start": 52.91,
+   "end": 52.98
+  },
+  {
+   "text": "time.",
+   "start": 52.98,
+   "end": 53.77
+  }
+ ],
+ "keys": [
+  [],
+  [],
+  [],
+  []
+ ]
+}

@@ -1,0 +1,113 @@
+{
+ "scenes": [
+  {"card": 0, "label": "A train follows a curved track from left to right. Above it, a steering wheel is crossed out. Below, two train wheels joined by one solid axle turn together.",
+   "elements": [
+    {"path": "M19.9 190.1 L30.0 180.3 L40.8 171.3 L52.1 162.9 L63.9 155.4 L76.2 148.6 L88.9 142.7 L102.1 137.6 L115.5 133.5 L129.1 130.2 L143.0 127.9 L157.0 126.5 L171.0 126.0 L185.0 126.5 L199.0 127.9 L212.9 130.2 L226.5 133.5 L239.9 137.6 L253.1 142.7 L265.8 148.6 L278.1 155.4 L289.9 162.9 L301.2 171.3 L312.0 180.3 L322.1 190.1", "stroke": "side", "width": 40},
+    {"path": "M40.7 196.3 L14.8 168.5", "stroke": "ink@0.4", "width": 2.2},
+    {"path": "M56.1 183.5 L33.2 153.1", "stroke": "ink@0.4", "width": 2.2},
+    {"path": "M72.6 172.3 L53.1 139.7", "stroke": "ink@0.4", "width": 2.2},
+    {"path": "M90.3 162.9 L74.2 128.5", "stroke": "ink@0.4", "width": 2.2},
+    {"path": "M108.8 155.4 L96.4 119.5", "stroke": "ink@0.4", "width": 2.2},
+    {"path": "M128.0 149.9 L119.5 112.9", "stroke": "ink@0.4", "width": 2.2},
+    {"path": "M147.7 146.4 L143.1 108.7", "stroke": "ink@0.4", "width": 2.2},
+    {"path": "M167.7 145.0 L167.0 107.0", "stroke": "ink@0.4", "width": 2.2},
+    {"path": "M187.6 145.7 L191.0 107.9", "stroke": "ink@0.4", "width": 2.2},
+    {"path": "M207.4 148.5 L214.7 111.2", "stroke": "ink@0.4", "width": 2.2},
+    {"path": "M226.8 153.3 L238.0 117.0", "stroke": "ink@0.4", "width": 2.2},
+    {"path": "M245.6 160.2 L260.5 125.2", "stroke": "ink@0.4", "width": 2.2},
+    {"path": "M263.6 168.9 L282.0 135.7", "stroke": "ink@0.4", "width": 2.2},
+    {"path": "M280.6 179.5 L302.3 148.4", "stroke": "ink@0.4", "width": 2.2},
+    {"path": "M296.3 191.9 L321.2 163.2", "stroke": "ink@0.4", "width": 2.2},
+    {"path": "M11.3 181.8 L22.0 171.5 L33.3 161.9 L45.3 153.0 L57.8 145.0 L70.8 137.9 L84.3 131.6 L98.1 126.3 L112.3 121.9 L126.7 118.5 L141.4 116.0 L156.2 114.5 L171.0 114.0 L185.8 114.5 L200.6 116.0 L215.3 118.5 L229.7 121.9 L243.9 126.3 L257.7 131.6 L271.2 137.9 L284.2 145.0 L296.7 153.0 L308.7 161.9 L320.0 171.5 L330.7 181.8", "width": 1.8},
+    {"path": "M28.6 198.5 L38.1 189.2 L48.2 180.7 L58.9 172.8 L70.0 165.7 L81.6 159.3 L93.6 153.7 L106.0 149.0 L118.6 145.0 L131.5 142.0 L144.6 139.8 L157.8 138.4 L171.0 138.0 L184.2 138.4 L197.4 139.8 L210.5 142.0 L223.4 145.0 L236.0 149.0 L248.4 153.7 L260.4 159.3 L272.0 165.7 L283.1 172.8 L293.8 180.7 L303.9 189.2 L313.4 198.5", "width": 1.8},
+    {"group": [{"group": [{"group": [{"path": "M-24 -13 L20 -13 C30 -13 34 -6 34 0 C34 6 30 13 20 13 L-24 13 Z", "fill": "accent", "width": 1.4}, {"path": "M-20 -5 L18 -5 M-20 5 L18 5", "stroke": "ink@0.4", "width": 0.8}], "at": [0, -210], "rotate": 0}], "at": [0, 0], "rotate": 0}, {"group": [{"group": [{"path": "M-27 -13 L27 -13 L27 13 L-27 13 Z", "fill": "face", "width": 1.4}, {"path": "M-20 -5 L18 -5 M-20 5 L18 5", "stroke": "ink@0.4", "width": 0.8}], "at": [0, -210], "rotate": 0}], "at": [0, 0], "rotate": -17}, {"group": [{"group": [{"path": "M-27 -13 L27 -13 L27 13 L-27 13 Z", "fill": "face", "width": 1.4}, {"path": "M-20 -5 L18 -5 M-20 5 L18 5", "stroke": "ink@0.4", "width": 0.8}], "at": [0, -210], "rotate": 0}], "at": [0, 0], "rotate": -34}], "at": [171, 336], "id": "tr", "rotate": -10},
+    {"group": [{"circle": [0, 0, 22], "width": 2}, {"circle": [0, 0, 5], "fill": "face"}, {"path": "M-22 0 L-5 0 M5 0 L22 0 M0 5 L0 22"}], "at": [171, 50], "id": "sw", "word": "steering"},
+    {"path": "M148 73 L194 27", "hidden": true, "width": 3, "stroke": "accent", "id": "x"},
+    {"path": "M148 73 L194 27", "hidden": true, "width": 0.9, "id": "x2"},
+    {"label": "NO STEERING WHEEL", "anchor": [193, 50], "at": [216, 50], "align": "leading", "word": "cant"},
+    {"group": [{"rect": [-64, -5, 128, 10, 2], "fill": "side", "width": 1.2}, {"rect": [-74, -34, 14, 68, 3], "fill": "face", "width": 1.5}, {"rect": [60, -34, 14, 68, 3], "fill": "face", "width": 1.5}], "at": [171, 214], "id": "ws", "word": "pair"},
+    {"label": "ONE SOLID AXLE", "anchor": [140, 219], "at": [70, 262], "align": "center", "word": "axle"},
+    {"label": "BOTH TURN TOGETHER", "anchor": [238, 240], "at": [238, 262], "align": "center", "word": "both"}
+   ],
+   "moves": [
+    {"move": "tr", "prop": "rotate", "to": 42, "dur": 9, "word": "speed", "ease": "linear"},
+    {"move": "x", "prop": "opacity", "to": 1, "dur": 0.3, "word": "cant"},
+    {"move": "x2", "prop": "opacity", "to": 1, "dur": 0.3, "word": "cant"}
+   ]},
+  {"card": 1, "label": "A curved track seen from above. The outside rail is longer than the inside rail. A pair of wheels rolls round it, and the outside wheel skids.",
+   "elements": [
+    {"path": "M24.1 127.7 L34.8 120.3 L46.0 113.5 L57.5 107.2 L69.3 101.6 L81.4 96.6 L93.7 92.2 L106.3 88.5 L119.0 85.5 L131.9 83.1 L144.9 81.4 L157.9 80.3 L171.0 80.0 L184.1 80.3 L197.1 81.4 L210.1 83.1 L223.0 85.5 L235.7 88.5 L248.3 92.2 L260.6 96.6 L272.7 101.6 L284.5 107.2 L296.0 113.5 L307.2 120.3 L317.9 127.7", "width": 2},
+    {"path": "M69.9 190.8 L77.3 185.7 L85.0 181.0 L92.9 176.7 L101.0 172.9 L109.4 169.4 L117.8 166.4 L126.5 163.9 L135.2 161.8 L144.1 160.1 L153.0 158.9 L162.0 158.2 L171.0 158.0 L180.0 158.2 L189.0 158.9 L197.9 160.1 L206.8 161.8 L215.5 163.9 L224.2 166.4 L232.6 169.4 L241.0 172.9 L249.1 176.7 L257.0 181.0 L264.7 185.7 L272.1 190.8", "width": 2},
+    {"path": "M82.8 194.1 L29.4 111.9", "stroke": "ink@0.25", "width": 2},
+    {"path": "M97.5 185.7 L53.0 98.3", "stroke": "ink@0.25", "width": 2},
+    {"path": "M112.9 178.8 L77.8 87.3", "stroke": "ink@0.25", "width": 2},
+    {"path": "M129.1 173.5 L103.7 78.9", "stroke": "ink@0.25", "width": 2},
+    {"path": "M145.7 170.0 L130.3 73.2", "stroke": "ink@0.25", "width": 2},
+    {"path": "M162.5 168.2 L157.4 70.4", "stroke": "ink@0.25", "width": 2},
+    {"path": "M179.5 168.2 L184.6 70.4", "stroke": "ink@0.25", "width": 2},
+    {"path": "M196.3 170.0 L211.7 73.2", "stroke": "ink@0.25", "width": 2},
+    {"path": "M212.9 173.5 L238.3 78.9", "stroke": "ink@0.25", "width": 2},
+    {"path": "M229.1 178.8 L264.2 87.3", "stroke": "ink@0.25", "width": 2},
+    {"path": "M244.5 185.7 L289.0 98.3", "stroke": "ink@0.25", "width": 2},
+    {"path": "M259.2 194.1 L312.6 111.9", "stroke": "ink@0.25", "width": 2},
+    {"path": "M24.1 127.7 L34.8 120.3 L46.0 113.5 L57.5 107.2 L69.3 101.6 L81.4 96.6 L93.7 92.2 L106.3 88.5 L119.0 85.5 L131.9 83.1 L144.9 81.4 L157.9 80.3 L171.0 80.0 L184.1 80.3 L197.1 81.4 L210.1 83.1 L223.0 85.5 L235.7 88.5 L248.3 92.2 L260.6 96.6 L272.7 101.6 L284.5 107.2 L296.0 113.5 L307.2 120.3 L317.9 127.7", "hidden": true, "width": 5, "stroke": "accent", "id": "lo", "word": "outside", "draw": 1.2},
+    {"path": "M24.1 127.7 L34.8 120.3 L46.0 113.5 L57.5 107.2 L69.3 101.6 L81.4 96.6 L93.7 92.2 L106.3 88.5 L119.0 85.5 L131.9 83.1 L144.9 81.4 L157.9 80.3 L171.0 80.0 L184.1 80.3 L197.1 81.4 L210.1 83.1 L223.0 85.5 L235.7 88.5 L248.3 92.2 L260.6 96.6 L272.7 101.6 L284.5 107.2 L296.0 113.5 L307.2 120.3 L317.9 127.7", "width": 1.2, "word": "outside"},
+    {"group": [{"rect": [-3, -250, 6, 78, 1], "fill": "side"}, {"rect": [-15, -257, 30, 14, 3], "fill": "face", "width": 1.5}, {"rect": [-15, -179, 30, 14, 3], "fill": "face", "width": 1.5}], "at": [171, 330], "id": "w", "rotate": -32, "word": "wheel"},
+    {"text": "OUTSIDE RAIL: LONGER", "at": [171, 56], "word": "longer"},
+    {"path": "M171 64 L171 80", "width": 0.8, "word": "longer"},
+    {"circle": [171, 80, 1.6], "fill": "ink", "word": "longer"},
+    {"label": "INSIDE RAIL: SHORTER", "anchor": [171, 158], "at": [171, 204], "align": "center", "word": "inside"},
+    {"group": [{"path": "M-34 -250 l0 0 M-40 -262 L-22 -258 M-44 -250 L-22 -250 M-40 -238 L-22 -243", "width": 1.6}], "hidden": true, "at": [171, 330], "id": "sk", "rotate": 24},
+    {"text": "SKID", "at": [290, 70], "word": "skid"},
+    {"path": "M290 78 L256 96", "width": 0.8, "word": "skid"},
+    {"circle": [256, 96, 1.6], "fill": "ink", "word": "skid"}
+   ],
+   "moves": [
+    {"move": "lo", "prop": "opacity", "to": 1, "dur": 0.3, "word": "outside"},
+    {"move": "w", "prop": "rotate", "to": 24, "dur": 5, "word": "cover", "ease": "linear"},
+    {"move": "sk", "prop": "opacity", "to": 1, "dur": 0.3, "word": "skid"}
+   ]},
+  {"card": 2, "label": "A pair of train wheels seen from the front, joined by an axle. Each wheel is a cone, wide on the inner side and narrow on the outer side. Two bars show that the wide part rolls further in one turn than the narrow part.",
+   "elements": [
+    {"group": [{"rect": [-44, -8, 88, 16, 2], "fill": "side", "width": 1.3}, {"path": "M38 -66 L46 -66 L46 -54 L92 -42 L92 42 L46 54 L46 66 L38 66 Z", "fill": "face", "width": 1.7, "hatch": {"spacing": 5, "alpha": 0.18}}, {"path": "M-38 -66 L-46 -66 L-46 -54 L-92 -42 L-92 42 L-46 54 L-46 66 L-38 66 Z", "fill": "face", "width": 1.7, "hatch": {"spacing": 5, "alpha": 0.18}}], "at": [171, 96], "id": "ws"},
+    {"path": "M91 144 L109 144 L109 151 L103 154 L103 168 L112 173 L88 173 L97 168 L97 154 L91 151 Z", "fill": "side", "width": 1.3},
+    {"path": "M233 144 L251 144 L251 151 L245 154 L245 168 L254 173 L230 173 L239 168 L239 154 L233 151 Z", "fill": "side", "width": 1.3},
+    {"path": "M125 42 L125 150", "hidden": true, "id": "wi", "stroke": "accent", "width": 4, "word": "wider"},
+    {"path": "M82 54 L82 138", "hidden": true, "id": "na", "stroke": "ink@0.5", "width": 2, "dash": [3, 3], "word": "narrow"},
+    {"label": "WIDE PART", "anchor": [125, 46], "at": [136, 16], "align": "leading", "word": "wider"},
+    {"text": "NARROW PART", "at": [60, 16], "word": "narrow"},
+    {"path": "M60 24 L82 56", "width": 0.8, "word": "narrow"},
+    {"circle": [82, 56, 1.6], "fill": "ink", "word": "narrow"},
+    {"path": "M60 214 L280 214", "id": "b1", "stroke": "accent", "width": 7, "word": "further", "draw": 1.1},
+    {"path": "M60 238 L238 238", "id": "b2", "stroke": "ink@0.55", "width": 7, "word": "narrow", "draw": 1},
+    {"text": "WIDE", "at": [34, 214], "word": "further"},
+    {"text": "NARROW", "at": [32, 238], "word": "narrow"},
+    {"text": "ONE TURN", "at": [171, 262], "word": "turn"}
+   ],
+   "moves": [
+    {"move": "wi", "prop": "opacity", "to": 1, "dur": 0.3, "word": "wider"},
+    {"move": "na", "prop": "opacity", "to": 1, "dur": 0.3, "word": "narrow", "delay": 0.2}
+   ]},
+  {"card": 3, "label": "The pair of cone wheels drifts to the right as the track bends. The outside wheel now rolls on its wide part and the inside wheel on its narrow part. A small view from above shows the pair following the bend.",
+   "elements": [
+    {"path": "M78.2 52.4 L85.1 48.0 L92.2 43.9 L99.5 40.2 L107.0 36.8 L114.7 33.8 L122.5 31.3 L130.4 29.0 L138.4 27.2 L146.5 25.8 L154.6 24.8 L162.8 24.2 L171.0 24.0 L179.2 24.2 L187.4 24.8 L195.5 25.8 L203.6 27.2 L211.6 29.0 L219.5 31.3 L227.3 33.8 L235.0 36.8 L242.5 40.2 L249.8 43.9 L256.9 48.0 L263.8 52.4", "width": 1.4},
+    {"path": "M91.6 72.3 L97.5 68.5 L103.6 65.0 L109.9 61.8 L116.3 59.0 L122.8 56.4 L129.5 54.2 L136.2 52.3 L143.1 50.8 L150.0 49.6 L157.0 48.7 L164.0 48.2 L171.0 48.0 L178.0 48.2 L185.0 48.7 L192.0 49.6 L198.9 50.8 L205.8 52.3 L212.5 54.2 L219.2 56.4 L225.7 59.0 L232.1 61.8 L238.4 65.0 L244.5 68.5 L250.4 72.3", "width": 1.4},
+    {"group": [{"rect": [-2, -166, 4, 24, 1], "fill": "side"}, {"rect": [-8, -171, 16, 8, 2], "fill": "accent", "width": 1.2}, {"rect": [-8, -146, 16, 8, 2], "fill": "face", "width": 1.2}], "at": [171, 190], "id": "mini", "rotate": -30},
+    {"group": [{"rect": [-44, -8, 88, 16, 2], "fill": "side", "width": 1.3}, {"path": "M38 -66 L46 -66 L46 -54 L92 -42 L92 42 L46 54 L46 66 L38 66 Z", "fill": "face", "width": 1.7, "hatch": {"spacing": 5, "alpha": 0.18}}, {"path": "M-38 -66 L-46 -66 L-46 -54 L-92 -42 L-92 42 L-46 54 L-46 66 L-38 66 Z", "fill": "face", "width": 1.7, "hatch": {"spacing": 5, "alpha": 0.18}}], "at": [171, 142], "id": "ws"},
+    {"path": "M79 192 L97 192 L97 199 L91 202 L91 216 L100 221 L76 221 L85 216 L85 202 L79 199 Z", "fill": "side", "width": 1.3},
+    {"path": "M245 192 L263 192 L263 199 L257 202 L257 216 L266 221 L242 221 L251 216 L251 202 L245 199 Z", "fill": "side", "width": 1.3},
+    {"part": "arrow", "at": [130, 86], "params": {"len": 60, "w": 2.4, "col": 0}, "rotate": 0, "id": "dr", "word": "drift"},
+    {"group": [{"circle": [0, 0, 5], "fill": "accent"}], "hidden": true, "at": [240, 194], "id": "d1"},
+    {"group": [{"circle": [0, 0, 5], "fill": "accent"}], "hidden": true, "at": [98, 190], "id": "d2"},
+    {"label": "OUTSIDE WHEEL\nWIDE PART", "anchor": [240, 196], "at": [232, 258], "align": "center", "word": "wide"},
+    {"label": "INSIDE WHEEL\nNARROW PART", "anchor": [98, 192], "at": [98, 258], "align": "center", "word": "narrow"}
+   ],
+   "moves": [
+    {"move": "ws", "prop": "x", "to": 185, "dur": 1.6, "word": "drift"},
+    {"move": "ws", "prop": "rotate", "to": -1.5, "dur": 1.6, "word": "drift"},
+    {"move": "d1", "prop": "opacity", "to": 1, "dur": 0.3, "word": "wide"},
+    {"move": "d2", "prop": "opacity", "to": 1, "dur": 0.3, "word": "narrow"},
+    {"move": "mini", "prop": "rotate", "to": 28, "dur": 4, "word": "covers", "ease": "linear"}
+   ]}
+ ]
+}

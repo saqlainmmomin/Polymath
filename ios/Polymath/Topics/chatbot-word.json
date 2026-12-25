@@ -1,0 +1,62 @@
+{
+  "id": "chatbot-word",
+  "title": "How does a chatbot choose its next word?",
+  "kind": "full",
+  "theme": "internet",
+  "style": "wireframe",
+  "cards": [
+    {
+      "type": "card",
+      "title": "A chatbot writes one small piece at a time",
+      "text": "Ask a chatbot a question, and it seems to have the whole answer ready. But it writes one small piece at a time, usually a word or part of a word.",
+      "hook": "How does it pick each piece?",
+      "visual": {
+        "type": "diagram",
+        "notes": [],
+        "labels": []
+      }
+    },
+    {
+      "type": "card",
+      "title": "It gives every word a chance",
+      "text": "Say it has written, the cat sat on the. It looks at the words so far, and gives every word it knows a chance of coming next. Mat gets a big chance. Banana gets almost none.",
+      "hook": "Where do those chances come from?",
+      "visual": {
+        "type": "diagram",
+        "notes": [],
+        "labels": []
+      }
+    },
+    {
+      "type": "card",
+      "title": "It learned by guessing, over and over",
+      "text": "From practice. It was shown a huge amount of writing, and had to guess each next word. Every wrong guess changed its settings a tiny bit. After billions of guesses, it got very good.",
+      "hook": "So does it always pick the top word?",
+      "visual": {
+        "type": "diagram",
+        "notes": [],
+        "labels": []
+      }
+    },
+    {
+      "type": "card",
+      "title": "Then it picks with a bit of luck",
+      "text": "Not always. It's like spinning a wheel where likely words get bigger slices. It adds the word it lands on, and starts again. That's why the same question can get different answers.",
+      "takeaway": "A chatbot keeps asking itself what probably comes next.",
+      "visual": {
+        "type": "diagram",
+        "notes": [],
+        "labels": []
+      }
+    },
+    {
+      "type": "more",
+      "links": [
+        "shazam",
+        "memory-recall",
+        "birthday"
+      ],
+      "note": "A likely word isn't always a true one. That's how a chatbot can sound completely sure and still be wrong."
+    }
+  ]
+}

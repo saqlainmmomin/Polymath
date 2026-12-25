@@ -7,12 +7,14 @@ import SwiftUI
 // (`BlueprintStage`), so pictures follow the narration's clock too.
 
 enum DR {
-    static let paper = Color(hex: 0xFBFBF8)
-    static let ink = Color(hex: 0x1C1C1E)
-    static let face = Color.white
-    static let side = Color(hex: 0xF1F1EE)
-    static let accent = Color(hex: 0xF7D25C)
-    static let accentSide = Color(hex: 0xE7BE45)
+    /// True while a scene in the Blueprint style draws (set by `SceneRenderer.draw`): the same parts in chalk on navy, with one mustard accent.
+    static var blue = false
+    static var paper: Color { blue ? BP.paper : Color(hex: 0xFBFBF8) }
+    static var ink: Color { blue ? Color(hex: 0xEAF0FF) : Color(hex: 0x1C1C1E) }
+    static var face: Color { blue ? BP.paper : Color.white }
+    static var side: Color { blue ? Color(hex: 0x1B2D5E) : Color(hex: 0xF1F1EE) }
+    static var accent: Color { blue ? Color(hex: 0xF2C14E) : Color(hex: 0xF7D25C) }
+    static var accentSide: Color { blue ? Color(hex: 0xC9962B) : Color(hex: 0xE7BE45) }
     static let line = 1.25, hair = 0.7
 
     /// Soft ease used for drops and snaps: a little overshoot, then settle.
@@ -890,7 +892,7 @@ extension DR {
         let w = max(0.7, 0.95 * s) / s                                  // keep the outline about the same thickness at any size
         let st = StrokeStyle(lineWidth: w, lineCap: .round, lineJoin: .round)
         func p(_ x: Double, _ y: Double) -> CGPoint { CGPoint(x: x, y: y) }
-        func put(_ path: Path, fill: Color = .white) {
+        func put(_ path: Path, fill: Color = DR.face) {
             g.fill(path, with: .color(fill))
             g.stroke(path, with: .color(DR.ink), style: st)
         }
@@ -947,10 +949,10 @@ extension DR {
         guard hat else { return }
         var cone = Path()
         cone.move(to: p(-4.6, -52.6)); cone.addQuadCurve(to: p(4.6, -52.6), control: p(0, -54)); cone.addLine(to: p(0.6, -66)); cone.addQuadCurve(to: p(-0.6, -66), control: p(0, -67)); cone.closeSubpath()
-        put(cone, fill: gold ? DR.accent : .white)
+        put(cone, fill: gold ? DR.accent : DR.face)
         var band = Path()
         band.move(to: p(-2.6, -59)); band.addLine(to: p(2.2, -57.4)); band.move(to: p(-3.6, -55.6)); band.addLine(to: p(3.6, -54.9))
         g.stroke(band, with: .color(DR.ink), style: StrokeStyle(lineWidth: w * 0.75, lineCap: .round))
-        put(Path(ellipseIn: CGRect(x: -1.5, y: -67.7, width: 3, height: 3)), fill: gold ? DR.accent : .white)
+        put(Path(ellipseIn: CGRect(x: -1.5, y: -67.7, width: 3, height: 3)), fill: gold ? DR.accent : DR.face)
     }
 }

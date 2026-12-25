@@ -1,0 +1,109 @@
+{
+ "scenes": [
+  {"card": 0, "label": "A tower crane stands higher than the tall building beside it. A small crane on a truck at the bottom can't reach anywhere near its top.",
+   "elements": [
+    {"part": "ground", "at": [150, 262], "params": {"w": 270}},
+    {"group": [{"rect": [0, -20, 22, 20, 0], "fill": "face", "width": 1.2}, {"rect": [22, -20, 22, 20, 0], "fill": "face", "width": 1.2}, {"rect": [44, -20, 22, 20, 0], "fill": "face", "width": 1.2}, {"rect": [66, -20, 22, 20, 0], "fill": "face", "width": 1.2}, {"rect": [0, -40, 22, 20, 0], "fill": "face", "width": 1.2}, {"rect": [22, -40, 22, 20, 0], "fill": "face", "width": 1.2}, {"rect": [44, -40, 22, 20, 0], "fill": "face", "width": 1.2}, {"rect": [66, -40, 22, 20, 0], "fill": "face", "width": 1.2}, {"rect": [0, -60, 22, 20, 0], "fill": "face", "width": 1.2}, {"rect": [22, -60, 22, 20, 0], "fill": "face", "width": 1.2}, {"rect": [44, -60, 22, 20, 0], "fill": "face", "width": 1.2}, {"rect": [66, -60, 22, 20, 0], "fill": "face", "width": 1.2}, {"rect": [0, -80, 22, 20, 0], "fill": "face", "width": 1.2}, {"rect": [22, -80, 22, 20, 0], "fill": "face", "width": 1.2}, {"rect": [44, -80, 22, 20, 0], "fill": "face", "width": 1.2}, {"rect": [66, -80, 22, 20, 0], "fill": "face", "width": 1.2}, {"rect": [0, -100, 22, 20, 0], "fill": "face", "width": 1.2}, {"rect": [22, -100, 22, 20, 0], "fill": "face", "width": 1.2}, {"rect": [44, -100, 22, 20, 0], "fill": "face", "width": 1.2}, {"rect": [66, -100, 22, 20, 0], "fill": "face", "width": 1.2}, {"rect": [0, -120, 22, 20, 0], "fill": "face", "width": 1.2}, {"rect": [22, -120, 22, 20, 0], "fill": "face", "width": 1.2}, {"rect": [44, -120, 22, 20, 0], "fill": "face", "width": 1.2}, {"rect": [66, -120, 22, 20, 0], "fill": "face", "width": 1.2}, {"rect": [0, -140, 22, 20, 0], "fill": "face", "width": 1.2}, {"rect": [22, -140, 22, 20, 0], "fill": "face", "width": 1.2}, {"rect": [44, -140, 22, 20, 0], "fill": "face", "width": 1.2}, {"rect": [66, -140, 22, 20, 0], "fill": "face", "width": 1.2}, {"rect": [6, -15, 10, 9, 0], "fill": "side", "width": 0.7}, {"rect": [28, -15, 10, 9, 0], "fill": "side", "width": 0.7}, {"rect": [50, -15, 10, 9, 0], "fill": "side", "width": 0.7}, {"rect": [72, -15, 10, 9, 0], "fill": "side", "width": 0.7}, {"rect": [6, -35, 10, 9, 0], "fill": "side", "width": 0.7}, {"rect": [28, -35, 10, 9, 0], "fill": "side", "width": 0.7}, {"rect": [50, -35, 10, 9, 0], "fill": "side", "width": 0.7}, {"rect": [72, -35, 10, 9, 0], "fill": "side", "width": 0.7}, {"rect": [6, -55, 10, 9, 0], "fill": "side", "width": 0.7}, {"rect": [28, -55, 10, 9, 0], "fill": "side", "width": 0.7}, {"rect": [50, -55, 10, 9, 0], "fill": "side", "width": 0.7}, {"rect": [72, -55, 10, 9, 0], "fill": "side", "width": 0.7}, {"rect": [6, -75, 10, 9, 0], "fill": "side", "width": 0.7}, {"rect": [28, -75, 10, 9, 0], "fill": "side", "width": 0.7}, {"rect": [50, -75, 10, 9, 0], "fill": "side", "width": 0.7}, {"rect": [72, -75, 10, 9, 0], "fill": "side", "width": 0.7}, {"rect": [6, -95, 10, 9, 0], "fill": "side", "width": 0.7}, {"rect": [28, -95, 10, 9, 0], "fill": "side", "width": 0.7}, {"rect": [50, -95, 10, 9, 0], "fill": "side", "width": 0.7}, {"rect": [72, -95, 10, 9, 0], "fill": "side", "width": 0.7}, {"rect": [6, -115, 10, 9, 0], "fill": "side", "width": 0.7}, {"rect": [28, -115, 10, 9, 0], "fill": "side", "width": 0.7}, {"rect": [50, -115, 10, 9, 0], "fill": "side", "width": 0.7}, {"rect": [72, -115, 10, 9, 0], "fill": "side", "width": 0.7}, {"rect": [6, -135, 10, 9, 0], "fill": "side", "width": 0.7}, {"rect": [28, -135, 10, 9, 0], "fill": "side", "width": 0.7}, {"rect": [50, -135, 10, 9, 0], "fill": "side", "width": 0.7}, {"rect": [72, -135, 10, 9, 0], "fill": "side", "width": 0.7}], "at": [186, 262], "id": "bd"},
+    {"group": [{"rect": [-8.0, -192, 16, 192, 0], "fill": "face", "width": 1.5}, {"path": "M-8.0 0 L8.0 -16 M8.0 0 L-8.0 -16 M-8.0 -16 L8.0 -32 M8.0 -16 L-8.0 -32 M-8.0 -32 L8.0 -48 M8.0 -32 L-8.0 -48 M-8.0 -48 L8.0 -64 M8.0 -48 L-8.0 -64 M-8.0 -64 L8.0 -80 M8.0 -64 L-8.0 -80 M-8.0 -80 L8.0 -96 M8.0 -80 L-8.0 -96 M-8.0 -96 L8.0 -112 M8.0 -96 L-8.0 -112 M-8.0 -112 L8.0 -128 M8.0 -112 L-8.0 -128 M-8.0 -128 L8.0 -144 M8.0 -128 L-8.0 -144 M-8.0 -144 L8.0 -160 M8.0 -144 L-8.0 -160 M-8.0 -160 L8.0 -176 M8.0 -160 L-8.0 -176 M-8.0 -176 L8.0 -192 M8.0 -176 L-8.0 -192 ", "width": 0.8, "stroke": "ink@0.7"}], "at": [130, 262]},
+    {"group": [{"rect": [-9, -10, 18, 10, 0], "fill": "side", "width": 1.4}, {"rect": [8, -14, 14, 16, 2], "fill": "accent", "width": 1.3}, {"path": "M-8 -10 L0 -34 L8 -10", "width": 1.5}, {"path": "M-46 -14 L130 -14 L130 -20 L-46 -20 Z", "fill": "face", "width": 1.4}, {"path": "M-40 -14 L-33 -20 L-26 -14 M-26 -14 L-19 -20 L-12 -14 M-12 -14 L-5 -20 L2 -14 M2 -14 L9 -20 L16 -14 M16 -14 L23 -20 L30 -14 M30 -14 L37 -20 L44 -14 M44 -14 L51 -20 L58 -14 M58 -14 L65 -20 L72 -14 M72 -14 L79 -20 L86 -14 M86 -14 L93 -20 L100 -14 M100 -14 L107 -20 L114 -14 M114 -14 L121 -20 L128 -14", "width": 0.7, "stroke": "ink@0.7"}, {"path": "M0 -34 L104 -20 M0 -34 L-40 -20", "width": 1.1}, {"rect": [-48, -14, 20, 14, 0], "fill": "side", "width": 1.4}], "at": [130, 70], "id": "tp", "wobble": [{"prop": "y", "amp": 0.6, "speed": 1.5}]},
+    {"group": [{"rect": [-30, -14, 46, 10, 1], "fill": "face", "width": 1.4}, {"path": "M16 -4 L16 -24 L28 -24 L36 -14 L36 -4 Z", "fill": "accent", "width": 1.4}, {"circle": [-20, -2, 6], "fill": "face", "width": 1.5}, {"circle": [24, -2, 6], "fill": "face", "width": 1.5}, {"path": "M-16 -14 L18 -84", "width": 3}], "at": [40, 260], "word": "nothing", "id": "tk"},
+    {"path": "M78 112 L87 112", "width": 0.8, "word": "reach"},
+    {"circle": [87.4, 112, 1.6], "fill": "ink", "word": "reach"},
+    {"path": "M58 172 L104 78", "stroke": "accent", "dash": [4, 4], "width": 1.6, "word": "reach"},
+    {"text": "TOWER CRANE", "at": [72, 24], "word": "crane#2"},
+    {"path": "M72 32 L84 52", "width": 0.8, "word": "crane#2"},
+    {"circle": [84, 52, 1.6], "fill": "ink", "word": "crane#2"},
+    {"at": [40, 112], "word": "reach", "text": "CAN'T REACH"}
+   ],
+   "moves": [
+    
+   ]},
+  {"card": 1, "label": "A truck crane stands a short tower on the ground, then lifts the long arm and sets it on top.",
+   "elements": [
+    {"part": "ground", "at": [150, 262], "params": {"w": 270}},
+    {"group": [{"rect": [-30, -14, 46, 10, 1], "fill": "face", "width": 1.4}, {"path": "M16 -4 L16 -24 L28 -24 L36 -14 L36 -4 Z", "fill": "accent", "width": 1.4}, {"circle": [-20, -2, 6], "fill": "face", "width": 1.5}, {"circle": [24, -2, 6], "fill": "face", "width": 1.5}, {"path": "M-16 -14 L98 -215", "width": 3.4}], "at": [52, 260], "id": "tk"},
+    {"group": [{"rect": [-8.0, -64, 16, 64, 0], "fill": "face", "width": 1.5}, {"path": "M-8.0 0 L8.0 -16 M8.0 0 L-8.0 -16 M-8.0 -16 L8.0 -32 M8.0 -16 L-8.0 -32 M-8.0 -32 L8.0 -48 M8.0 -32 L-8.0 -48 M-8.0 -48 L8.0 -64 M8.0 -48 L-8.0 -64 ", "width": 0.8, "stroke": "ink@0.7"}], "at": [150, 262], "id": "ms", "word": "short"},
+    {"group": [{"group": [{"path": "M0 -34 L0 -240", "width": 1}], "hidden": true, "at": [150, 138], "id": "rope"}], "clip": {"rect": [140, 45, 20, 230]}},
+    {"group": [{"rect": [-9, -10, 18, 10, 0], "fill": "side", "width": 1.4}, {"rect": [8, -14, 14, 16, 2], "fill": "accent", "width": 1.3}, {"path": "M-8 -10 L0 -34 L8 -10", "width": 1.5}, {"path": "M-46 -14 L130 -14 L130 -20 L-46 -20 Z", "fill": "face", "width": 1.4}, {"path": "M-40 -14 L-33 -20 L-26 -14 M-26 -14 L-19 -20 L-12 -14 M-12 -14 L-5 -20 L2 -14 M2 -14 L9 -20 L16 -14 M16 -14 L23 -20 L30 -14 M30 -14 L37 -20 L44 -14 M44 -14 L51 -20 L58 -14 M58 -14 L65 -20 L72 -14 M72 -14 L79 -20 L86 -14 M86 -14 L93 -20 L100 -14 M100 -14 L107 -20 L114 -14 M114 -14 L121 -20 L128 -14", "width": 0.7, "stroke": "ink@0.7"}, {"path": "M0 -34 L104 -20 M0 -34 L-40 -20", "width": 1.1}, {"rect": [-48, -14, 20, 14, 0], "fill": "side", "width": 1.4}], "hidden": true, "at": [150, 138], "id": "tp"},
+    {"label": "SHORT TOWER", "anchor": [158, 230], "at": [196, 222], "align": "leading", "word": "tower#1"},
+    {"text": "LONG ARM", "at": [262, 134], "word": "arm"},
+    {"path": "M262 142 L250 180", "width": 0.8, "word": "arm"},
+    {"circle": [250, 180, 1.6], "fill": "ink", "word": "arm"},
+    {"text": "TRUCK CRANE", "at": [46, 100], "word": "truck"},
+    {"path": "M46 108 L81 166", "width": 0.8, "word": "truck"},
+    {"circle": [81, 166, 1.6], "fill": "ink", "word": "truck"},
+    {"part": "arrow", "at": [150, 154], "params": {"len": 40, "w": 3, "col": 1, "head": 11}, "rotate": -90, "id": "g", "word": "taller"}
+   ],
+   "moves": [
+    {"move": "tp", "prop": "opacity", "to": 1, "dur": 0.3, "word": "lifts"},
+    {"move": "rope", "prop": "opacity", "to": 1, "dur": 0.3, "word": "lifts"},
+    {"move": "tp", "prop": "y", "to": 198, "dur": 1.8, "word": "lifts", "delay": 0.3},
+    {"move": "rope", "prop": "y", "to": 198, "dur": 1.8, "word": "lifts", "delay": 0.3},
+    {"move": "rope", "prop": "opacity", "to": 0, "dur": 0.3, "word": "from"}
+   ]},
+  {"card": 2, "label": "A close-up of the crane's tower. A frame with a jack pushes the top of the crane up by six metres. That leaves a gap, and a new piece of tower slides into it.",
+   "elements": [
+    {"group": [{"rect": [-12.0, -96, 24, 96, 0], "fill": "face", "width": 1.5}, {"path": "M-12.0 0 L12.0 -24 M12.0 0 L-12.0 -24 M-12.0 -24 L12.0 -48 M12.0 -24 L-12.0 -48 M-12.0 -48 L12.0 -72 M12.0 -48 L-12.0 -72 M-12.0 -72 L12.0 -96 M12.0 -72 L-12.0 -96 ", "width": 0.8, "stroke": "ink@0.7"}], "at": [150, 262], "scale": 1.1},
+    {"group": [{"path": "M-26 0 L-26 -86 L26 -86 L26 0", "width": 2.4}, {"path": "M-26 -44 L-15 -44 M26 -44 L15 -44", "width": 1.8}, {"rect": [-40, -44, 9, 42, 1], "fill": "accent", "width": 1.4}, {"text": "JACK", "at": [-98, -10], "word": "jack"}, {"path": "M-98 -18 L-36 -24", "width": 0.8, "word": "jack"}, {"circle": [-36, -24, 1.6], "fill": "ink", "word": "jack"}, {"text": "STEEL FRAME", "at": [-92, 28], "word": "frame"}, {"path": "M-92 20 L-26 -6", "width": 0.8, "word": "frame"}, {"circle": [-26, -6, 1.6], "fill": "ink", "word": "frame"}], "at": [150, 206], "id": "fr", "word": "frame"},
+    {"group": [{"group": [{"rect": [-9, -10, 18, 10, 0], "fill": "side", "width": 1.4}, {"rect": [8, -14, 14, 16, 2], "fill": "accent", "width": 1.3}, {"path": "M-8 -10 L0 -34 L8 -10", "width": 1.5}, {"path": "M-46 -14 L130 -14 L130 -20 L-46 -20 Z", "fill": "face", "width": 1.4}, {"path": "M-40 -14 L-33 -20 L-26 -14 M-26 -14 L-19 -20 L-12 -14 M-12 -14 L-5 -20 L2 -14 M2 -14 L9 -20 L16 -14 M16 -14 L23 -20 L30 -14 M30 -14 L37 -20 L44 -14 M44 -14 L51 -20 L58 -14 M58 -14 L65 -20 L72 -14 M72 -14 L79 -20 L86 -14 M86 -14 L93 -20 L100 -14 M100 -14 L107 -20 L114 -14 M114 -14 L121 -20 L128 -14", "width": 0.7, "stroke": "ink@0.7"}, {"path": "M0 -34 L104 -20 M0 -34 L-40 -20", "width": 1.1}, {"rect": [-48, -14, 20, 14, 0], "fill": "side", "width": 1.4}], "at": [0, 0], "scale": 1.15}], "at": [150, 156], "id": "tp"},
+    {"group": [{"rect": [-13, -52, 26, 52, 0], "fill": "accent", "width": 1.6}, {"path": "M-13 0 L13 -26 M13 0 L-13 -26 M-13 -26 L13 -52 M13 -26 L-13 -52", "width": 1}], "hidden": true, "at": [262, 156], "id": "pc"},
+    {"path": "M262 80 L262 104", "hidden": true, "width": 1.1, "id": "rp"},
+    {"part": "dim", "at": [206, 156], "params": {"len": 52}, "rotate": -90, "word": "six"},
+    {"text": "6 METRES", "at": [216, 170], "word": "six"},
+    {"group": [{"text": "NEW PIECE", "at": [292, 66]}, {"path": "M292 74 L270 112", "width": 0.8}, {"circle": [270, 112, 1.6], "fill": "ink"}], "hidden": true, "at": [0, 0], "id": "np"}
+   ],
+   "moves": [
+    {"move": "tp", "prop": "y", "to": 102, "dur": 1.4, "word": "pushes"},
+    {"move": "fr", "prop": "y", "to": 154, "dur": 1.4, "word": "pushes"},
+    {"move": "pc", "prop": "opacity", "to": 1, "dur": 0.3, "word": "slots"},
+    {"move": "rp", "prop": "opacity", "to": 1, "dur": 0.3, "word": "slots"},
+    {"move": "np", "prop": "opacity", "to": 1, "dur": 0.3, "word": "slots"},
+    {"move": "pc", "prop": "x", "to": 150, "dur": 1.2, "word": "piece"},
+    {"move": "rp", "prop": "opacity", "to": 0, "dur": 0.2, "word": "piece"},
+    {"move": "np", "prop": "opacity", "to": 0, "dur": 0.2, "word": "piece"}
+   ]},
+  {"card": 3, "label": "The crane adds piece after piece as the building rises beside it, tied to the building with a strut. At the end it takes pieces out and shrinks back down.",
+   "elements": [
+    {"part": "ground", "at": [150, 262], "params": {"w": 270}},
+    {"group": [{"rect": [0, -20, 22, 20, 0], "fill": "face", "width": 1.2}, {"rect": [22, -20, 22, 20, 0], "fill": "face", "width": 1.2}, {"rect": [44, -20, 22, 20, 0], "fill": "face", "width": 1.2}, {"rect": [66, -20, 22, 20, 0], "fill": "face", "width": 1.2}, {"rect": [6, -15, 10, 9, 0], "fill": "side", "width": 0.7}, {"rect": [28, -15, 10, 9, 0], "fill": "side", "width": 0.7}, {"rect": [50, -15, 10, 9, 0], "fill": "side", "width": 0.7}, {"rect": [72, -15, 10, 9, 0], "fill": "side", "width": 0.7}], "at": [186, 262], "id": "f0"},
+    {"group": [{"rect": [0, -20, 22, 20, 0], "fill": "face", "width": 1.2}, {"rect": [22, -20, 22, 20, 0], "fill": "face", "width": 1.2}, {"rect": [44, -20, 22, 20, 0], "fill": "face", "width": 1.2}, {"rect": [66, -20, 22, 20, 0], "fill": "face", "width": 1.2}, {"rect": [6, -15, 10, 9, 0], "fill": "side", "width": 0.7}, {"rect": [28, -15, 10, 9, 0], "fill": "side", "width": 0.7}, {"rect": [50, -15, 10, 9, 0], "fill": "side", "width": 0.7}, {"rect": [72, -15, 10, 9, 0], "fill": "side", "width": 0.7}], "at": [186, 242], "id": "f1"},
+    {"group": [{"rect": [0, -20, 22, 20, 0], "fill": "face", "width": 1.2}, {"rect": [22, -20, 22, 20, 0], "fill": "face", "width": 1.2}, {"rect": [44, -20, 22, 20, 0], "fill": "face", "width": 1.2}, {"rect": [66, -20, 22, 20, 0], "fill": "face", "width": 1.2}, {"rect": [6, -15, 10, 9, 0], "fill": "side", "width": 0.7}, {"rect": [28, -15, 10, 9, 0], "fill": "side", "width": 0.7}, {"rect": [50, -15, 10, 9, 0], "fill": "side", "width": 0.7}, {"rect": [72, -15, 10, 9, 0], "fill": "side", "width": 0.7}], "hidden": true, "at": [186, 222], "id": "f2"},
+    {"group": [{"rect": [0, -20, 22, 20, 0], "fill": "face", "width": 1.2}, {"rect": [22, -20, 22, 20, 0], "fill": "face", "width": 1.2}, {"rect": [44, -20, 22, 20, 0], "fill": "face", "width": 1.2}, {"rect": [66, -20, 22, 20, 0], "fill": "face", "width": 1.2}, {"rect": [6, -15, 10, 9, 0], "fill": "side", "width": 0.7}, {"rect": [28, -15, 10, 9, 0], "fill": "side", "width": 0.7}, {"rect": [50, -15, 10, 9, 0], "fill": "side", "width": 0.7}, {"rect": [72, -15, 10, 9, 0], "fill": "side", "width": 0.7}], "hidden": true, "at": [186, 202], "id": "f3"},
+    {"group": [{"rect": [0, -20, 22, 20, 0], "fill": "face", "width": 1.2}, {"rect": [22, -20, 22, 20, 0], "fill": "face", "width": 1.2}, {"rect": [44, -20, 22, 20, 0], "fill": "face", "width": 1.2}, {"rect": [66, -20, 22, 20, 0], "fill": "face", "width": 1.2}, {"rect": [6, -15, 10, 9, 0], "fill": "side", "width": 0.7}, {"rect": [28, -15, 10, 9, 0], "fill": "side", "width": 0.7}, {"rect": [50, -15, 10, 9, 0], "fill": "side", "width": 0.7}, {"rect": [72, -15, 10, 9, 0], "fill": "side", "width": 0.7}], "hidden": true, "at": [186, 182], "id": "f4"},
+    {"group": [{"rect": [0, -20, 22, 20, 0], "fill": "face", "width": 1.2}, {"rect": [22, -20, 22, 20, 0], "fill": "face", "width": 1.2}, {"rect": [44, -20, 22, 20, 0], "fill": "face", "width": 1.2}, {"rect": [66, -20, 22, 20, 0], "fill": "face", "width": 1.2}, {"rect": [6, -15, 10, 9, 0], "fill": "side", "width": 0.7}, {"rect": [28, -15, 10, 9, 0], "fill": "side", "width": 0.7}, {"rect": [50, -15, 10, 9, 0], "fill": "side", "width": 0.7}, {"rect": [72, -15, 10, 9, 0], "fill": "side", "width": 0.7}], "hidden": true, "at": [186, 162], "id": "f5"},
+    {"group": [{"rect": [0, -20, 22, 20, 0], "fill": "face", "width": 1.2}, {"rect": [22, -20, 22, 20, 0], "fill": "face", "width": 1.2}, {"rect": [44, -20, 22, 20, 0], "fill": "face", "width": 1.2}, {"rect": [66, -20, 22, 20, 0], "fill": "face", "width": 1.2}, {"rect": [6, -15, 10, 9, 0], "fill": "side", "width": 0.7}, {"rect": [28, -15, 10, 9, 0], "fill": "side", "width": 0.7}, {"rect": [50, -15, 10, 9, 0], "fill": "side", "width": 0.7}, {"rect": [72, -15, 10, 9, 0], "fill": "side", "width": 0.7}], "hidden": true, "at": [186, 142], "id": "f6"},
+    {"group": [{"rect": [0, -20, 22, 20, 0], "fill": "face", "width": 1.2}, {"rect": [22, -20, 22, 20, 0], "fill": "face", "width": 1.2}, {"rect": [44, -20, 22, 20, 0], "fill": "face", "width": 1.2}, {"rect": [66, -20, 22, 20, 0], "fill": "face", "width": 1.2}, {"rect": [6, -15, 10, 9, 0], "fill": "side", "width": 0.7}, {"rect": [28, -15, 10, 9, 0], "fill": "side", "width": 0.7}, {"rect": [50, -15, 10, 9, 0], "fill": "side", "width": 0.7}, {"rect": [72, -15, 10, 9, 0], "fill": "side", "width": 0.7}], "hidden": true, "at": [186, 122], "id": "f7"},
+    {"group": [{"rect": [-8.0, -64, 16, 64, 0], "fill": "face", "width": 1.5}, {"path": "M-8.0 0 L8.0 -16 M8.0 0 L-8.0 -16 M-8.0 -16 L8.0 -32 M8.0 -16 L-8.0 -32 M-8.0 -32 L8.0 -48 M8.0 -32 L-8.0 -48 M-8.0 -48 L8.0 -64 M8.0 -48 L-8.0 -64 ", "width": 0.8, "stroke": "ink@0.7"}], "at": [130, 262]},
+    {"group": [{"rect": [-8.0, -32, 16, 32, 0], "fill": "face", "width": 1.5}, {"path": "M-8.0 0 L8.0 -16 M8.0 0 L-8.0 -16 M-8.0 -16 L8.0 -32 M8.0 -16 L-8.0 -32 ", "width": 0.8, "stroke": "ink@0.7"}], "hidden": true, "at": [130, 198], "id": "m0"},
+    {"group": [{"rect": [-8.0, -32, 16, 32, 0], "fill": "face", "width": 1.5}, {"path": "M-8.0 0 L8.0 -16 M8.0 0 L-8.0 -16 M-8.0 -16 L8.0 -32 M8.0 -16 L-8.0 -32 ", "width": 0.8, "stroke": "ink@0.7"}], "hidden": true, "at": [130, 166], "id": "m1"},
+    {"group": [{"rect": [-8.0, -32, 16, 32, 0], "fill": "face", "width": 1.5}, {"path": "M-8.0 0 L8.0 -16 M8.0 0 L-8.0 -16 M-8.0 -16 L8.0 -32 M8.0 -16 L-8.0 -32 ", "width": 0.8, "stroke": "ink@0.7"}], "hidden": true, "at": [130, 134], "id": "m2"},
+    {"group": [{"rect": [-8.0, -32, 16, 32, 0], "fill": "face", "width": 1.5}, {"path": "M-8.0 0 L8.0 -16 M8.0 0 L-8.0 -16 M-8.0 -16 L8.0 -32 M8.0 -16 L-8.0 -32 ", "width": 0.8, "stroke": "ink@0.7"}], "hidden": true, "at": [130, 102], "id": "m3"},
+    {"path": "M138 176 L186 176 M138 168 L186 176", "stroke": "accent", "width": 3, "word": "tied"},
+    {"group": [{"rect": [-9, -10, 18, 10, 0], "fill": "side", "width": 1.4}, {"rect": [8, -14, 14, 16, 2], "fill": "accent", "width": 1.3}, {"path": "M-8 -10 L0 -34 L8 -10", "width": 1.5}, {"path": "M-46 -14 L130 -14 L130 -20 L-46 -20 Z", "fill": "face", "width": 1.4}, {"path": "M-40 -14 L-33 -20 L-26 -14 M-26 -14 L-19 -20 L-12 -14 M-12 -14 L-5 -20 L2 -14 M2 -14 L9 -20 L16 -14 M16 -14 L23 -20 L30 -14 M30 -14 L37 -20 L44 -14 M44 -14 L51 -20 L58 -14 M58 -14 L65 -20 L72 -14 M72 -14 L79 -20 L86 -14 M86 -14 L93 -20 L100 -14 M100 -14 L107 -20 L114 -14 M114 -14 L121 -20 L128 -14", "width": 0.7, "stroke": "ink@0.7"}, {"path": "M0 -34 L104 -20 M0 -34 L-40 -20", "width": 1.1}, {"rect": [-48, -14, 20, 14, 0], "fill": "side", "width": 1.4}], "at": [130, 198], "id": "tp"},
+    {"text": "TIED TO THE BUILDING", "at": [60, 150], "word": "tied"},
+    {"path": "M60 158 L162 176", "width": 0.8, "word": "tied"},
+    {"circle": [162, 176, 1.6], "fill": "ink", "word": "tied"},
+    {"text": "SHRINKS BACK DOWN", "at": [58, 222], "word": "shrink"},
+    {"path": "M58 230 L122 240", "width": 0.8, "word": "shrink"},
+    {"circle": [122, 240, 1.6], "fill": "ink", "word": "shrink"}
+   ],
+   "moves": [
+    {"move": "m0", "prop": "opacity", "to": 1, "dur": 0.2, "word": "again", "delay": 0.2},
+    {"move": "tp", "prop": "y", "to": 166, "dur": 0.6, "word": "again"},
+    {"move": "m1", "prop": "opacity", "to": 1, "dur": 0.2, "word": "again", "delay": 0.95},
+    {"move": "tp", "prop": "y", "to": 134, "dur": 0.6, "word": "again", "delay": 0.75},
+    {"move": "m2", "prop": "opacity", "to": 1, "dur": 0.2, "word": "again", "delay": 1.7},
+    {"move": "tp", "prop": "y", "to": 102, "dur": 0.6, "word": "again", "delay": 1.5},
+    {"move": "m3", "prop": "opacity", "to": 1, "dur": 0.2, "word": "again", "delay": 2.45},
+    {"move": "tp", "prop": "y", "to": 70, "dur": 0.6, "word": "again", "delay": 2.25},
+    {"move": "f2", "prop": "opacity", "to": 1, "dur": 0.2, "word": "again", "delay": 0.3},
+    {"move": "f3", "prop": "opacity", "to": 1, "dur": 0.2, "word": "again", "delay": 0.9},
+    {"move": "f4", "prop": "opacity", "to": 1, "dur": 0.2, "word": "again", "delay": 1.5},
+    {"move": "f5", "prop": "opacity", "to": 1, "dur": 0.2, "word": "again", "delay": 2.1},
+    {"move": "f6", "prop": "opacity", "to": 1, "dur": 0.2, "word": "again", "delay": 2.7},
+    {"move": "f7", "prop": "opacity", "to": 1, "dur": 0.2, "word": "again", "delay": 3.3},
+    {"move": "m3", "prop": "opacity", "to": 0, "dur": 0.2, "word": "backwards"},
+    {"move": "tp", "prop": "y", "to": 102, "dur": 0.6, "word": "backwards"}
+   ]}
+ ]
+}

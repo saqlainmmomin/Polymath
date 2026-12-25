@@ -1,0 +1,105 @@
+{
+ "scenes": [
+  {"card": 0, "label": "A fluffy white cloud a kilometre wide with 500 tonnes written on it. Below it stands a row of elephants, for the 100 elephants that weigh the same.",
+   "elements": [
+    {"group": [{"part": "spray", "at": [0, 4], "params": {"rx": 95, "ry": 46, "col": 2, "alpha": 0.5}}, {"path": "M-92 34 C-124 30 -122 -8 -88 -10 C-92 -46 -44 -58 -26 -36 C-8 -72 50 -64 52 -28 C90 -38 118 -6 94 16 C100 32 82 38 70 34 Z", "fill": "white", "width": 2}], "at": [171, 114], "scale": 1.08, "id": "c", "wobble": [{"prop": "y", "amp": 2, "speed": 1.2}]},
+    {"part": "dim", "at": [62, 36], "params": {"len": 218}, "word": "kilometre"},
+    {"text": "1 KM WIDE", "at": [171, 18], "word": "wide"},
+    {"text": "500 TONNES", "onpicture": true, "at": [171, 112], "size": 34, "word": "500"},
+    {"group": [{"path": "M-34 -10 C-38 -36 -14 -46 10 -40 C24 -38 30 -28 30 -14 L30 14 L18 14 L18 0 L-14 0 L-14 14 L-27 14 L-28 -4 C-31 -4 -33 -6 -34 -10 Z", "fill": "violet@0.55", "width": 1.6}, {"path": "M22 -38 C38 -48 52 -36 48 -20 C48 -8 54 -2 60 -4 C58 6 44 6 40 -8 C32 -10 24 -20 22 -38 Z", "fill": "violet@0.55", "width": 1.6}, {"path": "M22 -36 C12 -30 14 -14 26 -14 C32 -20 30 -32 22 -36 Z", "fill": "pink", "width": 1.3}, {"circle": [42, -28, 1.4], "fill": "ink"}, {"path": "M-34 -14 L-40 0", "width": 1.4}], "at": [54, 228], "scale": 0.86, "word": "elephants", "delay": 0.0},
+    {"group": [{"path": "M-34 -10 C-38 -36 -14 -46 10 -40 C24 -38 30 -28 30 -14 L30 14 L18 14 L18 0 L-14 0 L-14 14 L-27 14 L-28 -4 C-31 -4 -33 -6 -34 -10 Z", "fill": "violet@0.55", "width": 1.6}, {"path": "M22 -38 C38 -48 52 -36 48 -20 C48 -8 54 -2 60 -4 C58 6 44 6 40 -8 C32 -10 24 -20 22 -38 Z", "fill": "violet@0.55", "width": 1.6}, {"path": "M22 -36 C12 -30 14 -14 26 -14 C32 -20 30 -32 22 -36 Z", "fill": "pink", "width": 1.3}, {"circle": [42, -28, 1.4], "fill": "ink"}, {"path": "M-34 -14 L-40 0", "width": 1.4}], "at": [132, 228], "scale": 0.86, "word": "elephants", "delay": 0.15},
+    {"group": [{"path": "M-34 -10 C-38 -36 -14 -46 10 -40 C24 -38 30 -28 30 -14 L30 14 L18 14 L18 0 L-14 0 L-14 14 L-27 14 L-28 -4 C-31 -4 -33 -6 -34 -10 Z", "fill": "violet@0.55", "width": 1.6}, {"path": "M22 -38 C38 -48 52 -36 48 -20 C48 -8 54 -2 60 -4 C58 6 44 6 40 -8 C32 -10 24 -20 22 -38 Z", "fill": "violet@0.55", "width": 1.6}, {"path": "M22 -36 C12 -30 14 -14 26 -14 C32 -20 30 -32 22 -36 Z", "fill": "pink", "width": 1.3}, {"circle": [42, -28, 1.4], "fill": "ink"}, {"path": "M-34 -14 L-40 0", "width": 1.4}], "at": [210, 228], "scale": 0.86, "word": "elephants", "delay": 0.3},
+    {"text": "100 ELEPHANTS", "at": [150, 262], "word": "elephants", "delay": 0.4}
+   ],
+   "moves": [
+    {"move": "c", "prop": "scale", "to": 1.13, "dur": 0.4, "word": "weighs"},
+    {"move": "c", "prop": "scale", "to": 1.08, "dur": 0.4, "word": "weighs", "delay": 0.4}
+   ]},
+  {"card": 1, "label": "A close-up inside a cloud. Many tiny drops of water drift slowly down, each much thinner than the hair drawn beside them.",
+   "elements": [
+    {"group": [{"part": "spray", "at": [0, 4], "params": {"rx": 95, "ry": 46, "col": 2, "alpha": 0.5}}, {"path": "M-92 34 C-124 30 -122 -8 -88 -10 C-92 -46 -44 -58 -26 -36 C-8 -72 50 -64 52 -28 C90 -38 118 -6 94 16 C100 32 82 38 70 34 Z", "fill": "white", "width": 2}], "at": [66, 62], "scale": 0.55},
+    {"path": "M96 82 L122 106", "stroke": "ink@0.6", "dash": [4, 4], "width": 1.4},
+    {"group": [{"group": [{"circle": [0, 0, 88], "fill": "white@0.8", "width": 2.4}, {"part": "spray", "at": [0, 0], "params": {"rx": 80, "ry": 80, "col": 2, "alpha": 0.22}}], "at": [0, 0]}, {"group": [{"part": "drop", "at": [-52, -42], "params": {"s": 4.5}, "word": "drops#1", "delay": 0.0}, {"part": "drop", "at": [-14, -58], "params": {"s": 5.3}, "word": "drops#1", "delay": 0.05}, {"part": "drop", "at": [30, -46], "params": {"s": 6.1}, "word": "drops#1", "delay": 0.1}, {"part": "drop", "at": [60, -14], "params": {"s": 4.5}, "word": "drops#1", "delay": 0.15000000000000002}, {"part": "drop", "at": [-66, 0], "params": {"s": 5.3}, "word": "drops#1", "delay": 0.2}, {"part": "drop", "at": [-28, -14], "params": {"s": 6.1}, "word": "drops#1", "delay": 0.25}, {"part": "drop", "at": [12, -8], "params": {"s": 4.5}, "word": "drops#1", "delay": 0.30000000000000004}, {"part": "drop", "at": [44, 28], "params": {"s": 5.3}, "word": "drops#1", "delay": 0.35000000000000003}, {"part": "drop", "at": [-44, 38], "params": {"s": 6.1}, "word": "drops#1", "delay": 0.4}, {"part": "drop", "at": [-4, 36], "params": {"s": 4.5}, "word": "drops#1", "delay": 0.45}, {"part": "drop", "at": [24, 60], "params": {"s": 5.3}, "word": "drops#1", "delay": 0.5}, {"part": "drop", "at": [-20, 66], "params": {"s": 6.1}, "word": "drops#1", "delay": 0.55}], "at": [0, 0], "id": "dr"}, {"path": "M66 -58 C50 -20 72 20 54 66", "stroke": "brown", "width": 13, "word": "hair", "id": "hr"}], "at": [196, 154], "id": "ln"},
+    {"label": "A HAIR", "anchor": [252, 170], "at": [298, 196], "align": "center", "word": "hair"},
+    {"label": "TINY DROPS", "anchor": [132, 158], "at": [52, 170], "align": "center", "word": "drops#1"},
+    {"part": "arrow", "at": [162, 230], "params": {"len": 24, "col": 2, "w": 2.6}, "rotate": -90, "word": "air"},
+    {"part": "arrow", "at": [200, 238], "params": {"len": 24, "col": 2, "w": 2.6}, "rotate": -90, "word": "air"},
+    {"part": "arrow", "at": [234, 230], "params": {"len": 24, "col": 2, "w": 2.6}, "rotate": -90, "word": "air"},
+    {"text": "AIR HOLDS THEM BACK", "at": [150, 262], "word": "air"},
+    {"text": "1 CM A SECOND", "at": [60, 228], "word": "centimetre"}
+   ],
+   "moves": [
+    {"move": "dr", "prop": "y", "to": -6, "dur": 0.1, "at": 0},
+    {"move": "dr", "prop": "y", "to": 9, "dur": 7, "word": "fall", "ease": "linear"}
+   ]},
+  {"card": 2, "label": "The sun warms the ground. Warm air rises in orange arrows towards a cloud full of tiny drops, and holds the drops up.",
+   "elements": [
+    {"part": "ground", "at": [171, 248], "params": {"w": 310}},
+    {"part": "sun", "at": [48, 58], "params": {"r": 22, "rays": 1}, "word": "sun"},
+    {"path": "M72 84 L96 214", "stroke": "yellow", "width": 4, "word": "warms#1"},
+    {"part": "glow", "at": [150, 242], "params": {"r": 32, "col": 3, "col2": 4, "alpha": 0.7}, "word": "ground#1"},
+    {"group": [{"part": "spray", "at": [0, 4], "params": {"rx": 95, "ry": 46, "col": 2, "alpha": 0.5}}, {"path": "M-92 34 C-124 30 -122 -8 -88 -10 C-92 -46 -44 -58 -26 -36 C-8 -72 50 -64 52 -28 C90 -38 118 -6 94 16 C100 32 82 38 70 34 Z", "fill": "white", "width": 2}], "at": [214, 84], "scale": 0.92, "id": "c", "wobble": [{"prop": "y", "amp": 2.5, "speed": 1.4}]},
+    {"group": [{"part": "drop", "at": [160, 88], "params": {"s": 5}}, {"part": "drop", "at": [182, 102], "params": {"s": 5}}, {"part": "drop", "at": [204, 88], "params": {"s": 5}}, {"part": "drop", "at": [226, 102], "params": {"s": 5}}, {"part": "drop", "at": [248, 88], "params": {"s": 5}}, {"part": "drop", "at": [270, 102], "params": {"s": 5}}], "at": [0, 0], "id": "dr", "wobble": [{"prop": "y", "amp": 3, "speed": 2}]},
+    {"group": [{"part": "arrow", "at": [150, 226], "params": {"len": 54, "col": 3, "w": 3.4, "head": 12}, "rotate": -90, "word": "rises#1", "delay": 0.0}, {"part": "arrow", "at": [194, 226], "params": {"len": 54, "col": 3, "w": 3.4, "head": 12}, "rotate": -90, "word": "rises#1", "delay": 0.15}, {"part": "arrow", "at": [238, 226], "params": {"len": 54, "col": 3, "w": 3.4, "head": 12}, "rotate": -90, "word": "rises#1", "delay": 0.3}], "at": [0, 0], "id": "up", "wobble": [{"prop": "y", "amp": 5, "speed": 3}]},
+    {"label": "WARM AIR", "anchor": [238, 206], "at": [262, 204], "align": "leading", "word": "rises#1"},
+    {"label": "DROPS", "anchor": [272, 102], "at": [298, 146], "align": "center", "word": "drops"}
+   ],
+   "moves": [
+    {"move": "dr", "prop": "y", "to": 8, "dur": 0.8, "word": "sink"},
+    {"move": "dr", "prop": "y", "to": -6, "dur": 1.0, "word": "carries"}
+   ]},
+  {"card": 3, "label": "Inside a cloud, small drops bump together into one big drop. The big drop is too heavy, so it falls out of the cloud as rain.",
+   "elements": [
+    {"group": [{"part": "spray", "at": [0, 4], "params": {"rx": 95, "ry": 46, "col": 2, "alpha": 0.5}}, {"path": "M-92 34 C-124 30 -122 -8 -88 -10 C-92 -46 -44 -58 -26 -36 C-8 -72 50 -64 52 -28 C90 -38 118 -6 94 16 C100 32 82 38 70 34 Z", "fill": "white", "width": 2}], "at": [171, 96], "scale": 1.35},
+    {"part": "drop", "at": [125, 90], "params": {"s": 6}, "id": "b0"},
+    {"part": "drop", "at": [141, 110], "params": {"s": 6}, "id": "b1"},
+    {"part": "drop", "at": [149, 80], "params": {"s": 6}, "id": "b2"},
+    {"part": "drop", "at": [195, 82], "params": {"s": 6}, "id": "b3"},
+    {"part": "drop", "at": [207, 104], "params": {"s": 6}, "id": "b4"},
+    {"part": "drop", "at": [217, 86], "params": {"s": 6}, "id": "b5"},
+    {"part": "drop", "hidden": true, "at": [171, 100], "params": {"s": 10}, "id": "big"},
+    {"part": "drop", "hidden": true, "at": [118, 170], "params": {"s": 7}, "id": "r0"},
+    {"part": "drop", "hidden": true, "at": [142, 170], "params": {"s": 9}, "id": "r1"},
+    {"part": "drop", "hidden": true, "at": [166, 170], "params": {"s": 7}, "id": "r2"},
+    {"part": "drop", "hidden": true, "at": [190, 170], "params": {"s": 9}, "id": "r3"},
+    {"part": "drop", "hidden": true, "at": [214, 170], "params": {"s": 7}, "id": "r4"},
+    {"text": "A MILLION DROPS", "at": [120, 186], "word": "million", "id": "lm"},
+    {"label": "ONE RAINDROP", "anchor": [178, 104], "at": [276, 192], "align": "center", "word": "raindrop", "id": "lo"}
+   ],
+   "moves": [
+    {"move": "b0", "prop": "x", "to": 165.48, "dur": 0.8, "word": "join"},
+    {"move": "b1", "prop": "x", "to": 167.4, "dur": 0.8, "word": "join", "delay": 0.06},
+    {"move": "b2", "prop": "x", "to": 168.36, "dur": 0.8, "word": "join", "delay": 0.12},
+    {"move": "b3", "prop": "x", "to": 173.88, "dur": 0.8, "word": "join", "delay": 0.18},
+    {"move": "b4", "prop": "x", "to": 175.32, "dur": 0.8, "word": "join", "delay": 0.24},
+    {"move": "b5", "prop": "x", "to": 176.52, "dur": 0.8, "word": "join", "delay": 0.3},
+    {"move": "b0", "prop": "y", "to": 100, "dur": 0.8, "word": "join"},
+    {"move": "b1", "prop": "y", "to": 100, "dur": 0.8, "word": "join", "delay": 0.06},
+    {"move": "b2", "prop": "y", "to": 100, "dur": 0.8, "word": "join", "delay": 0.12},
+    {"move": "b3", "prop": "y", "to": 100, "dur": 0.8, "word": "join", "delay": 0.18},
+    {"move": "b4", "prop": "y", "to": 100, "dur": 0.8, "word": "join", "delay": 0.24},
+    {"move": "b5", "prop": "y", "to": 100, "dur": 0.8, "word": "join", "delay": 0.3},
+    {"move": "b0", "prop": "opacity", "to": 0, "dur": 0.3, "word": "million"},
+    {"move": "b1", "prop": "opacity", "to": 0, "dur": 0.3, "word": "million"},
+    {"move": "b2", "prop": "opacity", "to": 0, "dur": 0.3, "word": "million"},
+    {"move": "b3", "prop": "opacity", "to": 0, "dur": 0.3, "word": "million"},
+    {"move": "b4", "prop": "opacity", "to": 0, "dur": 0.3, "word": "million"},
+    {"move": "b5", "prop": "opacity", "to": 0, "dur": 0.3, "word": "million"},
+    {"move": "big", "prop": "opacity", "to": 1, "dur": 0.3, "word": "join", "delay": 0.9},
+    {"move": "big", "prop": "s", "to": 18, "dur": 0.8, "word": "million"},
+    {"move": "big", "prop": "y", "to": 212, "dur": 1.0, "word": "falls", "ease": "fall"},
+    {"move": "lm", "prop": "opacity", "to": 0, "dur": 0.2, "word": "heavy"},
+    {"move": "lo", "prop": "opacity", "to": 0, "dur": 0.2, "word": "falls"},
+    {"move": "r0", "prop": "opacity", "to": 1, "dur": 0.1, "word": "falls"},
+    {"move": "r0", "prop": "y", "to": 238, "dur": 0.9, "word": "falls", "ease": "fall"},
+    {"move": "r1", "prop": "opacity", "to": 1, "dur": 0.1, "word": "falls", "delay": 0.12},
+    {"move": "r1", "prop": "y", "to": 250, "dur": 0.9, "word": "falls", "delay": 0.12, "ease": "fall"},
+    {"move": "r2", "prop": "opacity", "to": 1, "dur": 0.1, "word": "falls", "delay": 0.24},
+    {"move": "r2", "prop": "y", "to": 238, "dur": 0.9, "word": "falls", "delay": 0.24, "ease": "fall"},
+    {"move": "r3", "prop": "opacity", "to": 1, "dur": 0.1, "word": "falls", "delay": 0.36},
+    {"move": "r3", "prop": "y", "to": 250, "dur": 0.9, "word": "falls", "delay": 0.36, "ease": "fall"},
+    {"move": "r4", "prop": "opacity", "to": 1, "dur": 0.1, "word": "falls", "delay": 0.48},
+    {"move": "r4", "prop": "y", "to": 238, "dur": 0.9, "word": "falls", "delay": 0.48, "ease": "fall"}
+   ]}
+ ]
+}

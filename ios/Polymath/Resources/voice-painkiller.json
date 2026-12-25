@@ -1,0 +1,863 @@
+{
+ "voice": "af_heart",
+ "duration": 56.58,
+ "beats": [
+  0.0,
+  14.62,
+  28.6,
+  42.6
+ ],
+ "words": [
+  {
+   "text": "How",
+   "start": 0.28,
+   "end": 0.41
+  },
+  {
+   "text": "does",
+   "start": 0.41,
+   "end": 0.56
+  },
+  {
+   "text": "a",
+   "start": 0.56,
+   "end": 0.64
+  },
+  {
+   "text": "painkiller",
+   "start": 0.64,
+   "end": 1.27
+  },
+  {
+   "text": "know",
+   "start": 1.27,
+   "end": 1.48
+  },
+  {
+   "text": "where",
+   "start": 1.48,
+   "end": 1.64
+  },
+  {
+   "text": "it",
+   "start": 1.64,
+   "end": 1.73
+  },
+  {
+   "text": "hurts?",
+   "start": 1.73,
+   "end": 2.56
+  },
+  {
+   "text": "You",
+   "start": 2.56,
+   "end": 2.74
+  },
+  {
+   "text": "swallow",
+   "start": 2.74,
+   "end": 3.14
+  },
+  {
+   "text": "a",
+   "start": 3.14,
+   "end": 3.2
+  },
+  {
+   "text": "pill",
+   "start": 3.2,
+   "end": 3.48
+  },
+  {
+   "text": "for",
+   "start": 3.48,
+   "end": 3.6
+  },
+  {
+   "text": "a",
+   "start": 3.6,
+   "end": 3.71
+  },
+  {
+   "text": "sore",
+   "start": 3.71,
+   "end": 4.0
+  },
+  {
+   "text": "ankle,",
+   "start": 4.0,
+   "end": 4.55
+  },
+  {
+   "text": "and",
+   "start": 4.55,
+   "end": 4.66
+  },
+  {
+   "text": "the",
+   "start": 4.66,
+   "end": 4.79
+  },
+  {
+   "text": "ankle",
+   "start": 4.79,
+   "end": 5.14
+  },
+  {
+   "text": "feels",
+   "start": 5.14,
+   "end": 5.45
+  },
+  {
+   "text": "better.",
+   "start": 5.45,
+   "end": 6.22
+  },
+  {
+   "text": "But",
+   "start": 6.22,
+   "end": 6.36
+  },
+  {
+   "text": "the",
+   "start": 6.36,
+   "end": 6.46
+  },
+  {
+   "text": "pill",
+   "start": 6.46,
+   "end": 6.78
+  },
+  {
+   "text": "has",
+   "start": 6.78,
+   "end": 6.99
+  },
+  {
+   "text": "no",
+   "start": 6.99,
+   "end": 7.28
+  },
+  {
+   "text": "idea",
+   "start": 7.28,
+   "end": 7.78
+  },
+  {
+   "text": "where",
+   "start": 7.78,
+   "end": 7.92
+  },
+  {
+   "text": "your",
+   "start": 7.92,
+   "end": 8.1
+  },
+  {
+   "text": "ankle",
+   "start": 8.1,
+   "end": 8.44
+  },
+  {
+   "text": "is.",
+   "start": 8.44,
+   "end": 9.19
+  },
+  {
+   "text": "Your",
+   "start": 9.19,
+   "end": 9.39
+  },
+  {
+   "text": "blood",
+   "start": 9.39,
+   "end": 9.74
+  },
+  {
+   "text": "carries",
+   "start": 9.74,
+   "end": 10.15
+  },
+  {
+   "text": "it",
+   "start": 10.15,
+   "end": 10.28
+  },
+  {
+   "text": "around",
+   "start": 10.28,
+   "end": 10.61
+  },
+  {
+   "text": "your",
+   "start": 10.61,
+   "end": 10.72
+  },
+  {
+   "text": "whole",
+   "start": 10.72,
+   "end": 10.95
+  },
+  {
+   "text": "body.",
+   "start": 10.95,
+   "end": 11.71
+  },
+  {
+   "text": "So",
+   "start": 11.71,
+   "end": 11.94
+  },
+  {
+   "text": "why",
+   "start": 11.94,
+   "end": 12.14
+  },
+  {
+   "text": "does",
+   "start": 12.14,
+   "end": 12.26
+  },
+  {
+   "text": "it",
+   "start": 12.26,
+   "end": 12.35
+  },
+  {
+   "text": "help",
+   "start": 12.35,
+   "end": 12.59
+  },
+  {
+   "text": "the",
+   "start": 12.59,
+   "end": 12.68
+  },
+  {
+   "text": "part",
+   "start": 12.68,
+   "end": 12.95
+  },
+  {
+   "text": "that",
+   "start": 12.95,
+   "end": 13.1
+  },
+  {
+   "text": "hurts?",
+   "start": 13.1,
+   "end": 13.93
+  },
+  {
+   "text": "When",
+   "start": 14.88,
+   "end": 15.0
+  },
+  {
+   "text": "you",
+   "start": 15.0,
+   "end": 15.14
+  },
+  {
+   "text": "twist",
+   "start": 15.14,
+   "end": 15.46
+  },
+  {
+   "text": "an",
+   "start": 15.46,
+   "end": 15.55
+  },
+  {
+   "text": "ankle,",
+   "start": 15.55,
+   "end": 16.18
+  },
+  {
+   "text": "the",
+   "start": 16.18,
+   "end": 16.31
+  },
+  {
+   "text": "damaged",
+   "start": 16.31,
+   "end": 16.8
+  },
+  {
+   "text": "part",
+   "start": 16.8,
+   "end": 17.12
+  },
+  {
+   "text": "makes",
+   "start": 17.12,
+   "end": 17.39
+  },
+  {
+   "text": "an",
+   "start": 17.39,
+   "end": 17.48
+  },
+  {
+   "text": "alarm",
+   "start": 17.48,
+   "end": 17.93
+  },
+  {
+   "text": "chemical.",
+   "start": 17.93,
+   "end": 18.95
+  },
+  {
+   "text": "It",
+   "start": 18.95,
+   "end": 19.09
+  },
+  {
+   "text": "makes",
+   "start": 19.09,
+   "end": 19.35
+  },
+  {
+   "text": "the",
+   "start": 19.35,
+   "end": 19.45
+  },
+  {
+   "text": "nerves",
+   "start": 19.45,
+   "end": 19.82
+  },
+  {
+   "text": "there",
+   "start": 19.82,
+   "end": 20.02
+  },
+  {
+   "text": "extra",
+   "start": 20.02,
+   "end": 20.44
+  },
+  {
+   "text": "sensitive,",
+   "start": 20.44,
+   "end": 21.23
+  },
+  {
+   "text": "so",
+   "start": 21.23,
+   "end": 21.44
+  },
+  {
+   "text": "even",
+   "start": 21.44,
+   "end": 21.73
+  },
+  {
+   "text": "a",
+   "start": 21.73,
+   "end": 21.85
+  },
+  {
+   "text": "light",
+   "start": 21.85,
+   "end": 22.19
+  },
+  {
+   "text": "touch",
+   "start": 22.19,
+   "end": 22.5
+  },
+  {
+   "text": "hurts.",
+   "start": 22.5,
+   "end": 23.41
+  },
+  {
+   "text": "The",
+   "start": 23.41,
+   "end": 23.55
+  },
+  {
+   "text": "nerves",
+   "start": 23.55,
+   "end": 23.93
+  },
+  {
+   "text": "tell",
+   "start": 23.93,
+   "end": 24.11
+  },
+  {
+   "text": "your",
+   "start": 24.11,
+   "end": 24.23
+  },
+  {
+   "text": "brain,",
+   "start": 24.23,
+   "end": 24.75
+  },
+  {
+   "text": "and",
+   "start": 24.75,
+   "end": 24.88
+  },
+  {
+   "text": "you",
+   "start": 24.88,
+   "end": 25.01
+  },
+  {
+   "text": "feel",
+   "start": 25.01,
+   "end": 25.29
+  },
+  {
+   "text": "pain.",
+   "start": 25.29,
+   "end": 26.07
+  },
+  {
+   "text": "What",
+   "start": 26.07,
+   "end": 26.21
+  },
+  {
+   "text": "does",
+   "start": 26.21,
+   "end": 26.36
+  },
+  {
+   "text": "the",
+   "start": 26.36,
+   "end": 26.46
+  },
+  {
+   "text": "pill",
+   "start": 26.46,
+   "end": 26.75
+  },
+  {
+   "text": "do",
+   "start": 26.75,
+   "end": 26.91
+  },
+  {
+   "text": "about",
+   "start": 26.91,
+   "end": 27.2
+  },
+  {
+   "text": "that?",
+   "start": 27.2,
+   "end": 27.9
+  },
+  {
+   "text": "Tiny",
+   "start": 28.88,
+   "end": 29.23
+  },
+  {
+   "text": "machines",
+   "start": 29.23,
+   "end": 29.69
+  },
+  {
+   "text": "in",
+   "start": 29.69,
+   "end": 29.76
+  },
+  {
+   "text": "your",
+   "start": 29.76,
+   "end": 29.91
+  },
+  {
+   "text": "cells",
+   "start": 29.91,
+   "end": 30.33
+  },
+  {
+   "text": "make",
+   "start": 30.33,
+   "end": 30.55
+  },
+  {
+   "text": "the",
+   "start": 30.55,
+   "end": 30.7
+  },
+  {
+   "text": "alarm",
+   "start": 30.7,
+   "end": 31.1
+  },
+  {
+   "text": "chemical.",
+   "start": 31.1,
+   "end": 32.11
+  },
+  {
+   "text": "Painkillers",
+   "start": 32.11,
+   "end": 32.8
+  },
+  {
+   "text": "like",
+   "start": 32.8,
+   "end": 33.04
+  },
+  {
+   "text": "ibuprofen",
+   "start": 33.04,
+   "end": 33.91
+  },
+  {
+   "text": "jam",
+   "start": 33.91,
+   "end": 34.25
+  },
+  {
+   "text": "those",
+   "start": 34.25,
+   "end": 34.48
+  },
+  {
+   "text": "machines.",
+   "start": 34.48,
+   "end": 35.55
+  },
+  {
+   "text": "With",
+   "start": 35.55,
+   "end": 35.75
+  },
+  {
+   "text": "less",
+   "start": 35.75,
+   "end": 35.98
+  },
+  {
+   "text": "alarm",
+   "start": 35.98,
+   "end": 36.35
+  },
+  {
+   "text": "around,",
+   "start": 36.35,
+   "end": 37.08
+  },
+  {
+   "text": "the",
+   "start": 37.08,
+   "end": 37.21
+  },
+  {
+   "text": "nerves",
+   "start": 37.21,
+   "end": 37.6
+  },
+  {
+   "text": "calm",
+   "start": 37.6,
+   "end": 37.88
+  },
+  {
+   "text": "down,",
+   "start": 37.88,
+   "end": 38.4
+  },
+  {
+   "text": "and",
+   "start": 38.4,
+   "end": 38.53
+  },
+  {
+   "text": "you",
+   "start": 38.53,
+   "end": 38.66
+  },
+  {
+   "text": "feel",
+   "start": 38.66,
+   "end": 38.92
+  },
+  {
+   "text": "less",
+   "start": 38.92,
+   "end": 39.16
+  },
+  {
+   "text": "pain.",
+   "start": 39.16,
+   "end": 40.03
+  },
+  {
+   "text": "But",
+   "start": 40.03,
+   "end": 40.17
+  },
+  {
+   "text": "what",
+   "start": 40.17,
+   "end": 40.31
+  },
+  {
+   "text": "about",
+   "start": 40.31,
+   "end": 40.54
+  },
+  {
+   "text": "the",
+   "start": 40.54,
+   "end": 40.62
+  },
+  {
+   "text": "rest",
+   "start": 40.62,
+   "end": 40.89
+  },
+  {
+   "text": "of",
+   "start": 40.89,
+   "end": 40.96
+  },
+  {
+   "text": "your",
+   "start": 40.96,
+   "end": 41.08
+  },
+  {
+   "text": "body?",
+   "start": 41.08,
+   "end": 41.9
+  },
+  {
+   "text": "The",
+   "start": 42.85,
+   "end": 42.96
+  },
+  {
+   "text": "pill",
+   "start": 42.96,
+   "end": 43.29
+  },
+  {
+   "text": "jams",
+   "start": 43.29,
+   "end": 43.73
+  },
+  {
+   "text": "those",
+   "start": 43.73,
+   "end": 43.98
+  },
+  {
+   "text": "machines",
+   "start": 43.98,
+   "end": 44.59
+  },
+  {
+   "text": "all",
+   "start": 44.59,
+   "end": 44.85
+  },
+  {
+   "text": "over",
+   "start": 44.85,
+   "end": 45.06
+  },
+  {
+   "text": "your",
+   "start": 45.06,
+   "end": 45.18
+  },
+  {
+   "text": "body.",
+   "start": 45.18,
+   "end": 46.01
+  },
+  {
+   "text": "You",
+   "start": 46.01,
+   "end": 46.18
+  },
+  {
+   "text": "only",
+   "start": 46.18,
+   "end": 46.48
+  },
+  {
+   "text": "notice",
+   "start": 46.48,
+   "end": 46.88
+  },
+  {
+   "text": "it",
+   "start": 46.88,
+   "end": 47.02
+  },
+  {
+   "text": "where",
+   "start": 47.02,
+   "end": 47.18
+  },
+  {
+   "text": "there",
+   "start": 47.18,
+   "end": 47.29
+  },
+  {
+   "text": "was",
+   "start": 47.29,
+   "end": 47.41
+  },
+  {
+   "text": "an",
+   "start": 47.41,
+   "end": 47.5
+  },
+  {
+   "text": "alarm",
+   "start": 47.5,
+   "end": 47.93
+  },
+  {
+   "text": "to",
+   "start": 47.93,
+   "end": 48.05
+  },
+  {
+   "text": "turn",
+   "start": 48.05,
+   "end": 48.3
+  },
+  {
+   "text": "down.",
+   "start": 48.3,
+   "end": 49.05
+  },
+  {
+   "text": "If",
+   "start": 49.05,
+   "end": 49.21
+  },
+  {
+   "text": "your",
+   "start": 49.21,
+   "end": 49.33
+  },
+  {
+   "text": "head",
+   "start": 49.33,
+   "end": 49.55
+  },
+  {
+   "text": "hurts",
+   "start": 49.55,
+   "end": 49.86
+  },
+  {
+   "text": "too,",
+   "start": 49.86,
+   "end": 50.43
+  },
+  {
+   "text": "the",
+   "start": 50.43,
+   "end": 50.56
+  },
+  {
+   "text": "same",
+   "start": 50.56,
+   "end": 50.9
+  },
+  {
+   "text": "pill",
+   "start": 50.9,
+   "end": 51.17
+  },
+  {
+   "text": "can",
+   "start": 51.17,
+   "end": 51.3
+  },
+  {
+   "text": "help",
+   "start": 51.3,
+   "end": 51.55
+  },
+  {
+   "text": "both.",
+   "start": 51.55,
+   "end": 52.45
+  },
+  {
+   "text": "The",
+   "start": 52.45,
+   "end": 52.55
+  },
+  {
+   "text": "pill",
+   "start": 52.55,
+   "end": 52.83
+  },
+  {
+   "text": "goes",
+   "start": 52.83,
+   "end": 53.1
+  },
+  {
+   "text": "everywhere,",
+   "start": 53.1,
+   "end": 53.9
+  },
+  {
+   "text": "and",
+   "start": 53.9,
+   "end": 54.03
+  },
+  {
+   "text": "turns",
+   "start": 54.03,
+   "end": 54.42
+  },
+  {
+   "text": "down",
+   "start": 54.42,
+   "end": 54.64
+  },
+  {
+   "text": "the",
+   "start": 54.64,
+   "end": 54.75
+  },
+  {
+   "text": "alarm",
+   "start": 54.75,
+   "end": 55.2
+  },
+  {
+   "text": "wherever",
+   "start": 55.2,
+   "end": 55.51
+  },
+  {
+   "text": "it",
+   "start": 55.51,
+   "end": 55.6
+  },
+  {
+   "text": "rings.",
+   "start": 55.6,
+   "end": 56.48
+  }
+ ],
+ "keys": [
+  [],
+  [],
+  [],
+  []
+ ]
+}

@@ -1,0 +1,848 @@
+{
+ "voice": "af_heart",
+ "duration": 54.38,
+ "beats": [
+  0.0,
+  13.57,
+  26.73,
+  40.95
+ ],
+ "words": [
+  {
+   "text": "Why",
+   "start": 0.28,
+   "end": 0.47
+  },
+  {
+   "text": "do",
+   "start": 0.47,
+   "end": 0.64
+  },
+  {
+   "text": "bridges",
+   "start": 0.64,
+   "end": 1.07
+  },
+  {
+   "text": "have",
+   "start": 1.07,
+   "end": 1.3
+  },
+  {
+   "text": "gaps",
+   "start": 1.3,
+   "end": 1.65
+  },
+  {
+   "text": "in",
+   "start": 1.65,
+   "end": 1.76
+  },
+  {
+   "text": "them?",
+   "start": 1.76,
+   "end": 2.33
+  },
+  {
+   "text": "You",
+   "start": 2.33,
+   "end": 2.44
+  },
+  {
+   "text": "know",
+   "start": 2.44,
+   "end": 2.6
+  },
+  {
+   "text": "the",
+   "start": 2.6,
+   "end": 2.7
+  },
+  {
+   "text": "bump",
+   "start": 2.7,
+   "end": 2.95
+  },
+  {
+   "text": "you",
+   "start": 2.95,
+   "end": 3.09
+  },
+  {
+   "text": "feel",
+   "start": 3.09,
+   "end": 3.38
+  },
+  {
+   "text": "as",
+   "start": 3.38,
+   "end": 3.49
+  },
+  {
+   "text": "a",
+   "start": 3.49,
+   "end": 3.59
+  },
+  {
+   "text": "car",
+   "start": 3.59,
+   "end": 3.96
+  },
+  {
+   "text": "drives",
+   "start": 3.96,
+   "end": 4.36
+  },
+  {
+   "text": "on",
+   "start": 4.36,
+   "end": 4.55
+  },
+  {
+   "text": "to",
+   "start": 4.55,
+   "end": 4.64
+  },
+  {
+   "text": "a",
+   "start": 4.64,
+   "end": 4.7
+  },
+  {
+   "text": "bridge?",
+   "start": 4.7,
+   "end": 5.51
+  },
+  {
+   "text": "That's",
+   "start": 5.51,
+   "end": 5.76
+  },
+  {
+   "text": "a",
+   "start": 5.76,
+   "end": 5.83
+  },
+  {
+   "text": "gap",
+   "start": 5.83,
+   "end": 6.09
+  },
+  {
+   "text": "in",
+   "start": 6.09,
+   "end": 6.16
+  },
+  {
+   "text": "the",
+   "start": 6.16,
+   "end": 6.25
+  },
+  {
+   "text": "road,",
+   "start": 6.25,
+   "end": 6.86
+  },
+  {
+   "text": "often",
+   "start": 6.86,
+   "end": 7.25
+  },
+  {
+   "text": "with",
+   "start": 7.25,
+   "end": 7.42
+  },
+  {
+   "text": "metal",
+   "start": 7.42,
+   "end": 7.76
+  },
+  {
+   "text": "teeth",
+   "start": 7.76,
+   "end": 8.07
+  },
+  {
+   "text": "across",
+   "start": 8.07,
+   "end": 8.49
+  },
+  {
+   "text": "it.",
+   "start": 8.49,
+   "end": 9.1
+  },
+  {
+   "text": "It's",
+   "start": 9.1,
+   "end": 9.35
+  },
+  {
+   "text": "there",
+   "start": 9.35,
+   "end": 9.6
+  },
+  {
+   "text": "on",
+   "start": 9.6,
+   "end": 9.8
+  },
+  {
+   "text": "purpose.",
+   "start": 9.8,
+   "end": 10.84
+  },
+  {
+   "text": "Why",
+   "start": 10.84,
+   "end": 11.04
+  },
+  {
+   "text": "would",
+   "start": 11.04,
+   "end": 11.15
+  },
+  {
+   "text": "you",
+   "start": 11.15,
+   "end": 11.29
+  },
+  {
+   "text": "build",
+   "start": 11.29,
+   "end": 11.54
+  },
+  {
+   "text": "a",
+   "start": 11.54,
+   "end": 11.61
+  },
+  {
+   "text": "bridge",
+   "start": 11.61,
+   "end": 11.96
+  },
+  {
+   "text": "with",
+   "start": 11.96,
+   "end": 12.09
+  },
+  {
+   "text": "a",
+   "start": 12.09,
+   "end": 12.15
+  },
+  {
+   "text": "gap?",
+   "start": 12.15,
+   "end": 12.88
+  },
+  {
+   "text": "Because",
+   "start": 13.82,
+   "end": 14.12
+  },
+  {
+   "text": "the",
+   "start": 14.12,
+   "end": 14.24
+  },
+  {
+   "text": "bridge",
+   "start": 14.24,
+   "end": 14.61
+  },
+  {
+   "text": "changes",
+   "start": 14.61,
+   "end": 15.02
+  },
+  {
+   "text": "size.",
+   "start": 15.02,
+   "end": 15.84
+  },
+  {
+   "text": "Everything",
+   "start": 15.84,
+   "end": 16.39
+  },
+  {
+   "text": "is",
+   "start": 16.39,
+   "end": 16.55
+  },
+  {
+   "text": "made",
+   "start": 16.55,
+   "end": 16.76
+  },
+  {
+   "text": "of",
+   "start": 16.76,
+   "end": 16.89
+  },
+  {
+   "text": "atoms,",
+   "start": 16.89,
+   "end": 17.5
+  },
+  {
+   "text": "and",
+   "start": 17.5,
+   "end": 17.61
+  },
+  {
+   "text": "they",
+   "start": 17.61,
+   "end": 17.76
+  },
+  {
+   "text": "never",
+   "start": 17.76,
+   "end": 18.1
+  },
+  {
+   "text": "stop",
+   "start": 18.1,
+   "end": 18.44
+  },
+  {
+   "text": "jiggling.",
+   "start": 18.44,
+   "end": 19.45
+  },
+  {
+   "text": "Heat",
+   "start": 19.45,
+   "end": 19.75
+  },
+  {
+   "text": "makes",
+   "start": 19.75,
+   "end": 19.99
+  },
+  {
+   "text": "them",
+   "start": 19.99,
+   "end": 20.19
+  },
+  {
+   "text": "jiggle",
+   "start": 20.19,
+   "end": 20.5
+  },
+  {
+   "text": "harder",
+   "start": 20.5,
+   "end": 20.92
+  },
+  {
+   "text": "and",
+   "start": 20.92,
+   "end": 21.05
+  },
+  {
+   "text": "push",
+   "start": 21.05,
+   "end": 21.29
+  },
+  {
+   "text": "each",
+   "start": 21.29,
+   "end": 21.41
+  },
+  {
+   "text": "other",
+   "start": 21.41,
+   "end": 21.69
+  },
+  {
+   "text": "further",
+   "start": 21.69,
+   "end": 22.02
+  },
+  {
+   "text": "apart.",
+   "start": 22.02,
+   "end": 22.79
+  },
+  {
+   "text": "So",
+   "start": 22.79,
+   "end": 22.98
+  },
+  {
+   "text": "the",
+   "start": 22.98,
+   "end": 23.07
+  },
+  {
+   "text": "whole",
+   "start": 23.07,
+   "end": 23.34
+  },
+  {
+   "text": "bridge",
+   "start": 23.34,
+   "end": 23.7
+  },
+  {
+   "text": "gets",
+   "start": 23.7,
+   "end": 23.95
+  },
+  {
+   "text": "longer.",
+   "start": 23.95,
+   "end": 24.71
+  },
+  {
+   "text": "How",
+   "start": 24.71,
+   "end": 24.92
+  },
+  {
+   "text": "much",
+   "start": 24.92,
+   "end": 25.15
+  },
+  {
+   "text": "longer?",
+   "start": 25.15,
+   "end": 26.02
+  },
+  {
+   "text": "Take",
+   "start": 26.98,
+   "end": 27.23
+  },
+  {
+   "text": "the",
+   "start": 27.23,
+   "end": 27.33
+  },
+  {
+   "text": "Golden",
+   "start": 27.33,
+   "end": 27.73
+  },
+  {
+   "text": "Gate",
+   "start": 27.73,
+   "end": 27.98
+  },
+  {
+   "text": "Bridge,",
+   "start": 27.98,
+   "end": 28.65
+  },
+  {
+   "text": "where",
+   "start": 28.65,
+   "end": 28.79
+  },
+  {
+   "text": "the",
+   "start": 28.79,
+   "end": 28.91
+  },
+  {
+   "text": "main",
+   "start": 28.91,
+   "end": 29.23
+  },
+  {
+   "text": "part",
+   "start": 29.23,
+   "end": 29.53
+  },
+  {
+   "text": "is",
+   "start": 29.53,
+   "end": 29.65
+  },
+  {
+   "text": "over",
+   "start": 29.65,
+   "end": 29.91
+  },
+  {
+   "text": "a",
+   "start": 29.91,
+   "end": 29.98
+  },
+  {
+   "text": "kilometre",
+   "start": 29.98,
+   "end": 30.58
+  },
+  {
+   "text": "long.",
+   "start": 30.58,
+   "end": 31.54
+  },
+  {
+   "text": "Between",
+   "start": 31.54,
+   "end": 31.89
+  },
+  {
+   "text": "a",
+   "start": 31.89,
+   "end": 31.99
+  },
+  {
+   "text": "freezing",
+   "start": 31.99,
+   "end": 32.45
+  },
+  {
+   "text": "day",
+   "start": 32.45,
+   "end": 32.8
+  },
+  {
+   "text": "and",
+   "start": 32.8,
+   "end": 32.91
+  },
+  {
+   "text": "a",
+   "start": 32.91,
+   "end": 32.99
+  },
+  {
+   "text": "very",
+   "start": 32.99,
+   "end": 33.3
+  },
+  {
+   "text": "hot",
+   "start": 33.3,
+   "end": 33.55
+  },
+  {
+   "text": "one,",
+   "start": 33.55,
+   "end": 34.05
+  },
+  {
+   "text": "that",
+   "start": 34.05,
+   "end": 34.27
+  },
+  {
+   "text": "much",
+   "start": 34.27,
+   "end": 34.54
+  },
+  {
+   "text": "steel",
+   "start": 34.54,
+   "end": 34.92
+  },
+  {
+   "text": "can",
+   "start": 34.92,
+   "end": 35.12
+  },
+  {
+   "text": "grow",
+   "start": 35.12,
+   "end": 35.45
+  },
+  {
+   "text": "about",
+   "start": 35.45,
+   "end": 35.76
+  },
+  {
+   "text": "80",
+   "start": 35.76,
+   "end": 36.1
+  },
+  {
+   "text": "centimetres.",
+   "start": 36.1,
+   "end": 37.34
+  },
+  {
+   "text": "That's",
+   "start": 37.34,
+   "end": 37.65
+  },
+  {
+   "text": "the",
+   "start": 37.65,
+   "end": 37.79
+  },
+  {
+   "text": "width",
+   "start": 37.79,
+   "end": 38.04
+  },
+  {
+   "text": "of",
+   "start": 38.04,
+   "end": 38.11
+  },
+  {
+   "text": "a",
+   "start": 38.11,
+   "end": 38.17
+  },
+  {
+   "text": "door.",
+   "start": 38.17,
+   "end": 38.85
+  },
+  {
+   "text": "What",
+   "start": 38.85,
+   "end": 38.99
+  },
+  {
+   "text": "if",
+   "start": 38.99,
+   "end": 39.09
+  },
+  {
+   "text": "there",
+   "start": 39.09,
+   "end": 39.19
+  },
+  {
+   "text": "were",
+   "start": 39.19,
+   "end": 39.3
+  },
+  {
+   "text": "no",
+   "start": 39.3,
+   "end": 39.48
+  },
+  {
+   "text": "gap?",
+   "start": 39.48,
+   "end": 40.25
+  },
+  {
+   "text": "The",
+   "start": 41.2,
+   "end": 41.31
+  },
+  {
+   "text": "bridge",
+   "start": 41.31,
+   "end": 41.7
+  },
+  {
+   "text": "would",
+   "start": 41.7,
+   "end": 41.81
+  },
+  {
+   "text": "have",
+   "start": 41.81,
+   "end": 42.01
+  },
+  {
+   "text": "nowhere",
+   "start": 42.01,
+   "end": 42.48
+  },
+  {
+   "text": "to",
+   "start": 42.48,
+   "end": 42.58
+  },
+  {
+   "text": "grow.",
+   "start": 42.58,
+   "end": 43.35
+  },
+  {
+   "text": "It",
+   "start": 43.35,
+   "end": 43.49
+  },
+  {
+   "text": "would",
+   "start": 43.49,
+   "end": 43.62
+  },
+  {
+   "text": "push",
+   "start": 43.62,
+   "end": 43.89
+  },
+  {
+   "text": "against",
+   "start": 43.89,
+   "end": 44.19
+  },
+  {
+   "text": "its",
+   "start": 44.19,
+   "end": 44.35
+  },
+  {
+   "text": "ends",
+   "start": 44.35,
+   "end": 44.71
+  },
+  {
+   "text": "until",
+   "start": 44.71,
+   "end": 45.03
+  },
+  {
+   "text": "something",
+   "start": 45.03,
+   "end": 45.39
+  },
+  {
+   "text": "bent",
+   "start": 45.39,
+   "end": 45.84
+  },
+  {
+   "text": "or",
+   "start": 45.84,
+   "end": 46.01
+  },
+  {
+   "text": "cracked.",
+   "start": 46.01,
+   "end": 46.94
+  },
+  {
+   "text": "So",
+   "start": 46.94,
+   "end": 47.12
+  },
+  {
+   "text": "engineers",
+   "start": 47.12,
+   "end": 47.73
+  },
+  {
+   "text": "leave",
+   "start": 47.73,
+   "end": 47.91
+  },
+  {
+   "text": "a",
+   "start": 47.91,
+   "end": 47.98
+  },
+  {
+   "text": "gap,",
+   "start": 47.98,
+   "end": 48.55
+  },
+  {
+   "text": "and",
+   "start": 48.55,
+   "end": 48.68
+  },
+  {
+   "text": "rest",
+   "start": 48.68,
+   "end": 48.91
+  },
+  {
+   "text": "the",
+   "start": 48.91,
+   "end": 49.0
+  },
+  {
+   "text": "bridge",
+   "start": 49.0,
+   "end": 49.3
+  },
+  {
+   "text": "on",
+   "start": 49.3,
+   "end": 49.5
+  },
+  {
+   "text": "parts",
+   "start": 49.5,
+   "end": 49.88
+  },
+  {
+   "text": "that",
+   "start": 49.88,
+   "end": 50.1
+  },
+  {
+   "text": "slide",
+   "start": 50.1,
+   "end": 50.66
+  },
+  {
+   "text": "or",
+   "start": 50.66,
+   "end": 50.84
+  },
+  {
+   "text": "roll.",
+   "start": 50.84,
+   "end": 51.81
+  },
+  {
+   "text": "The",
+   "start": 51.81,
+   "end": 51.95
+  },
+  {
+   "text": "gap",
+   "start": 51.95,
+   "end": 52.28
+  },
+  {
+   "text": "is",
+   "start": 52.28,
+   "end": 52.45
+  },
+  {
+   "text": "room",
+   "start": 52.45,
+   "end": 52.88
+  },
+  {
+   "text": "for",
+   "start": 52.88,
+   "end": 52.99
+  },
+  {
+   "text": "the",
+   "start": 52.99,
+   "end": 53.08
+  },
+  {
+   "text": "bridge",
+   "start": 53.08,
+   "end": 53.4
+  },
+  {
+   "text": "to",
+   "start": 53.4,
+   "end": 53.5
+  },
+  {
+   "text": "grow.",
+   "start": 53.5,
+   "end": 54.28
+  }
+ ],
+ "keys": [
+  [],
+  [],
+  [],
+  []
+ ]
+}
