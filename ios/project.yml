@@ -27,6 +27,7 @@ targets:
       properties:
         CFBundleDisplayName: Polymath
         UILaunchScreen: {}
+        NSPhotoLibraryAddUsageDescription: Polymath saves the topic videos you make to your photos.   # the share sheet's Save Video; without it the app crashes there
         UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait]
         UIApplicationSceneManifest:
           UIApplicationSupportsMultipleScenes: false

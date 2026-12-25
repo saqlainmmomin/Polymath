@@ -65,6 +65,15 @@ struct Narration: Decodable {
         }
         return out
     }
+
+    /// The line being spoken: words already said in full colour, the rest faint.
+    func captionText(at t: Double, lines: [Range<Int>]) -> Text {
+        let w = word(at: t)
+        let line = lines.first { $0.contains(w) } ?? lines.first ?? 0..<0
+        return line.reduce(Text("")) { acc, i in
+            acc + Text((i == line.lowerBound ? "" : " ") + words[i].text).foregroundColor(words[i].start <= t ? S.text : S.text.opacity(0.32))
+        }
+    }
 }
 
 /// AVAudioPlayer with the state the screen draws from.
@@ -132,6 +141,7 @@ struct VoiceTopicView: View {
     @State private var player: NarrationPlayer?   // made once, on first appearance: building it in init redid it on every redraw of the feed
     @State private var beat = 0
     @State private var chrome = true   // the player bar and its buttons; tapping the picture hides and shows them, as on X
+    @State private var share = TopicShare()
     private let lines: [Range<Int>]
 
     init(topic: Topic, narration: Narration, audio: URL, isCurrent: Bool) {
@@ -168,6 +178,7 @@ struct VoiceTopicView: View {
                         holdSurface { withAnimation(.easeInOut(duration: 0.2)) { chrome.toggle() } }
                     }
                     .overlay(alignment: .top) { if player?.fast ?? false { fastBadge } }
+                    .overlay(alignment: .top) { if share.progress != nil || share.failed { ShareBadge(share: share) } }
                     .padding(.horizontal, 8).padding(.vertical, 8)
                     VStack(spacing: 14) {
                         caption(t).overlay { holdSurface() }
@@ -188,9 +199,9 @@ struct VoiceTopicView: View {
                 player.seek(s); chrome = false
             } else if isCurrent {
                 try? await Task.sleep(for: .milliseconds(500))   // let the feed's spring finish before the voice starts
-                if !Task.isCancelled { player.play() }
+                if !Task.isCancelled { Launch.share ? shareVideo() : player.play() }
             } else {
-                player.rewind(); beat = 0
+                share.cancel(); player.rewind(); beat = 0
             }
         }
     }
@@ -218,25 +229,24 @@ struct VoiceTopicView: View {
         .allowsHitTesting(false)
     }
 
+    /// Make this topic's film, then open the share sheet.
+    private func shareVideo() {
+        player?.pause()
+        share.start(topic: topic, narration: narration, audio: audio)
+    }
+
     private func togglePlay() {
         guard let player else { return }
         UIImpactFeedbackGenerator(style: .light).impactOccurred()
         player.playing ? player.pause() : player.play()
     }
 
-    /// The line being spoken: words already said in full colour, the rest faint.
     private func caption(_ t: Double) -> some View {
-        let w = narration.word(at: t)
-        let line = lines.first { $0.contains(w) } ?? lines.first ?? 0..<0
-        let text = line.reduce(Text("")) { acc, i in
-            let said = narration.words[i].start <= t
-            return acc + Text((i == line.lowerBound ? "" : " ") + narration.words[i].text).foregroundColor(said ? S.text : S.text.opacity(0.32))
-        }
-        return text
+        narration.captionText(at: t, lines: lines)
             .font(S.rounded(22, .semibold)).lineSpacing(4)
             .multilineTextAlignment(.center)
             .frame(maxWidth: .infinity, minHeight: 64, alignment: .center)
-            .animation(nil, value: w)
+            .animation(nil, value: narration.word(at: t))
     }
 
     /// Laid out like X's video player: a full-width bar with a notch at each beat (drag along it to jump), and under it
@@ -259,7 +269,7 @@ struct VoiceTopicView: View {
                 .gesture(DragGesture(minimumDistance: 0).onChanged { v in player?.seek(Double(v.location.x / w) * total) })
             }
             .frame(height: 24)
-            HStack(spacing: 18) {
+            HStack(spacing: 8) {
                 Button { togglePlay() } label: {
                     Image(systemName: playing ? "pause.fill" : (player?.finished ?? false) ? "arrow.counterclockwise" : "play.fill")
                         .font(.system(size: 20, weight: .semibold)).frame(width: 32, height: 36).contentShape(Rectangle())
@@ -269,6 +279,15 @@ struct VoiceTopicView: View {
                 Spacer()
                 shelfButton("heart", on: shelf.liked.contains(topic.id), tint: Color(hex: 0xF43F5E), label: "Like") { shelf.toggleLike(topic.id) }
                 shelfButton("bookmark", on: shelf.saved.contains(topic.id), tint: S.text, label: "Save") { shelf.toggleSave(topic.id) }
+                Button {
+                    UIImpactFeedbackGenerator(style: .light).impactOccurred()
+                    shareVideo()
+                } label: {
+                    Image(systemName: "square.and.arrow.up")
+                        .font(.system(size: 18, weight: .medium)).frame(width: 36, height: 36).contentShape(Rectangle())
+                }
+                .disabled(share.progress != nil)
+                .accessibilityLabel("Share as a video")
                 Button { player?.nextRate() } label: {
                     Text(rateLabel).font(.system(size: 17, weight: .semibold)).frame(minWidth: 36, minHeight: 36).contentShape(Rectangle())
                 }
