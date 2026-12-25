@@ -3,10 +3,17 @@ import AVFoundation
 
 // Share a topic as a video: the narrated topic drawn frame by frame into a vertical film with its voice, ready for the share sheet.
 // Every picture is a pure function of the narration's clock (`\.pictureClock`), so the film is the same drawing code the player uses,
-// asked for one moment after another. `--share` makes the first topic's film at launch and prints where it is (for checking).
+// asked for one moment after another. `--share` makes the first topic's film at launch and prints where it is, without the share sheet (for checking, debug builds only).
 
 extension Launch {
-    static var share: Bool { ProcessInfo.processInfo.arguments.contains("--share") }
+    #if DEBUG
+    static let share = ProcessInfo.processInfo.arguments.contains("--share")
+    #else
+    static let share = false
+    #endif
+    @MainActor private static var shareWaits = share
+    /// True once per launch with `--share`: only the first topic is filmed, the ones after it play as usual.
+    @MainActor static func takeShare() -> Bool { defer { shareWaits = false }; return shareWaits }
 }
 
 /// Draws one topic into an .mp4, 1080 x 1920 at 30 frames a second.
@@ -215,9 +222,13 @@ private final class VoiceTrack {
     private var task: Task<Void, Never>?
     private var made: URL?
 
-    func start(topic: Topic, narration: Narration, audio: URL) {
+    /// `open`: hand the film over in the share sheet once it's made.
+    func start(topic: Topic, narration: Narration, audio: URL, open: Bool = true) {
         guard task == nil else { return }
-        if let made, FileManager.default.fileExists(atPath: made.path) { return Self.present(made) }
+        if let made, FileManager.default.fileExists(atPath: made.path) {
+            if open { Self.present(made) }
+            return
+        }
         failed = false; progress = 0
         task = Task {
             UIApplication.shared.isIdleTimerDisabled = true     // a locked phone would stop the film
@@ -229,7 +240,7 @@ private final class VoiceTrack {
                 try Task.checkCancellation()
                 made = url
                 if Launch.share { print("SHARE \(topic.id) \(String(format: "%.1f", Date().timeIntervalSince(from))) s \(url.path)") }
-                Self.present(url)
+                if open { Self.present(url) }
             } catch {
                 failed = !Task.isCancelled
                 if Launch.share { print("SHARE \(topic.id) failed: \(error)") }

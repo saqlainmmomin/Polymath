@@ -212,7 +212,7 @@ struct VoiceTopicView: View {
                 player.seek(s); chrome = false
             } else if isCurrent {
                 try? await Task.sleep(for: .milliseconds(500))   // let the feed's spring finish before the voice starts
-                if !Task.isCancelled { if held { resume = true } else if Launch.share { shareVideo() } else { player.play() } }
+                if !Task.isCancelled { if held { resume = true } else if Launch.takeShare() { shareVideo(open: false) } else { player.play() } }
             } else {
                 share.cancel(); player.rewind(); beat = 0
             }
@@ -242,10 +242,10 @@ struct VoiceTopicView: View {
         .allowsHitTesting(false)
     }
 
-    /// Make this topic's film, then open the share sheet.
-    private func shareVideo() {
+    /// Make this topic's film, then open the share sheet (only ever for a tap on the share button).
+    private func shareVideo(open: Bool = true) {
         player?.pause()
-        share.start(topic: topic, narration: narration, audio: audio)
+        share.start(topic: topic, narration: narration, audio: audio, open: open)
     }
 
     private func togglePlay() {
