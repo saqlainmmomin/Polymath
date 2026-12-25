@@ -527,10 +527,10 @@
         74
        ],
        "at": [
-        28,
+        60,
         108
        ],
-       "align": "leading",
+       "align": "center",
        "word": "satellite's"
       },
       {
@@ -555,7 +555,7 @@
        "label": "DISTANCE",
        "anchor": [
         166,
-        122
+        113
        ],
        "at": [
         190,
