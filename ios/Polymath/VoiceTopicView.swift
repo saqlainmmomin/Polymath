@@ -92,6 +92,19 @@ struct Narration: Decodable {
     func nextRate() {
         let steps: [Float] = [1, 1.25, 1.5, 2]
         rate = steps[((steps.firstIndex(of: rate) ?? 0) + 1) % steps.count]
+        player.rate = fast ? max(rate, Self.holdRate) : rate
+    }
+    /// Speed while a finger is held on the screen. The voice keeps its pitch, and the pictures and captions follow the voice's time.
+    static let holdRate: Float = 2
+    private(set) var fast = false
+    func startFast() {
+        guard playing else { return }
+        fast = true
+        player.rate = max(rate, Self.holdRate)
+    }
+    func endFast() {
+        guard fast else { return }
+        fast = false
         player.rate = rate
     }
     var muted = false { didSet { player.volume = muted ? 0 : 1 } }
@@ -102,11 +115,11 @@ struct Narration: Decodable {
         try? AVAudioSession.sharedInstance().setActive(true)
         player.play(); playing = true
     }
-    func pause() { player.pause(); playing = false }
-    func rewind() { player.stop(); player.currentTime = 0; playing = false; finished = false }
+    func pause() { endFast(); player.pause(); playing = false }
+    func rewind() { endFast(); player.stop(); player.currentTime = 0; playing = false; finished = false }
     func seek(_ t: Double) { player.currentTime = min(max(0, t), player.duration - 0.05); finished = false; seeks += 1 }
 
-    func audioPlayerDidFinishPlaying(_ p: AVAudioPlayer, successfully: Bool) { playing = false; finished = true }
+    func audioPlayerDidFinishPlaying(_ p: AVAudioPlayer, successfully: Bool) { endFast(); playing = false; finished = true }
 }
 
 struct VoiceTopicView: View {
@@ -137,6 +150,7 @@ struct VoiceTopicView: View {
                 .fixedSize(horizontal: false, vertical: true)
                 .frame(maxWidth: .infinity, alignment: .leading)
                 .padding(.horizontal, 21).padding(.top, 16)   // 12pt more than the cards, so the title clears the top bar
+                .overlay { holdSurface() }
             // One clock for everything: the picture, caption and bar all read the voice's time, so pausing or seeking moves them together.
             TimelineView(.animation(paused: !(player?.playing ?? false))) { _ in
                 let t = player?.time ?? 0
@@ -151,12 +165,12 @@ struct VoiceTopicView: View {
                     .environment(\.stage, topic.look.stage)
                     .frame(maxWidth: .infinity, maxHeight: .infinity)
                     .overlay {   // tap the picture to hide or show the player, as on X; a layer on top so the picture's own replay tap can't take it
-                        Color.clear.contentShape(Rectangle())
-                            .onTapGesture { withAnimation(.easeInOut(duration: 0.2)) { chrome.toggle() } }
+                        holdSurface { withAnimation(.easeInOut(duration: 0.2)) { chrome.toggle() } }
                     }
+                    .overlay(alignment: .top) { if player?.fast ?? false { fastBadge } }
                     .padding(.horizontal, 8).padding(.vertical, 8)
                     VStack(spacing: 14) {
-                        caption(t)
+                        caption(t).overlay { holdSurface() }
                         controls(t)
                             .opacity(chrome ? 1 : 0).allowsHitTesting(chrome)   // hidden in place, so the picture and caption don't jump
                     }
@@ -179,6 +193,29 @@ struct VoiceTopicView: View {
                 player.rewind(); beat = 0
             }
         }
+    }
+
+    /// Press and hold to play faster, let go for the normal speed again.
+    private func holdSurface(tap: (() -> Void)? = nil) -> some View {
+        HoldSurface(tap: tap, hold: { down in
+            guard down else { player?.endFast(); return }
+            player?.startFast()
+            if player?.fast ?? false { UIImpactFeedbackGenerator(style: .light).impactOccurred() }
+        })
+        .accessibilityHidden(true)
+    }
+
+    /// Shown over the picture while the voice plays fast.
+    private var fastBadge: some View {
+        HStack(spacing: 5) {
+            Text(speedLabel(NarrationPlayer.holdRate))
+            Image(systemName: "forward.fill").font(.system(size: 12, weight: .semibold))
+        }
+        .font(.system(size: 15, weight: .semibold)).foregroundStyle(S.text)
+        .padding(.horizontal, 12).padding(.vertical, 6)
+        .background(Capsule().fill(.ultraThinMaterial))
+        .padding(.top, 8)
+        .allowsHitTesting(false)
     }
 
     private func togglePlay() {
@@ -260,12 +297,49 @@ struct VoiceTopicView: View {
         .accessibilityAddTraits(on ? .isSelected : [])
     }
 
-    private var rateLabel: String {
-        let r = player?.rate ?? 1
-        return (r == r.rounded() ? String(Int(r)) : String(r)) + "x"
-    }
+    private var rateLabel: String { speedLabel(player?.rate ?? 1) }
+
+    /// "2x" or "1.5x".
+    private func speedLabel(_ r: Float) -> String { (r == r.rounded() ? String(Int(r)) : String(r)) + "x" }
 
     /// "1:05" from seconds.
     private func clock(_ s: Double) -> String { let n = Int(s.rounded(.up)); return "\(n / 60):" + String(format: "%02d", n % 60) }
 
+}
+
+/// A clear layer that reports a tap and a press-and-hold. UIKit's recognizers rather than SwiftUI's, so a swipe still scrolls the feed
+/// and the hold ends however the touch ends, including when the system cancels it.
+private struct HoldSurface: UIViewRepresentable {
+    var tap: (() -> Void)?
+    let hold: (Bool) -> Void
+
+    func makeCoordinator() -> Coordinator { Coordinator() }
+
+    func makeUIView(context: Context) -> UIView {
+        let v = UIView()
+        v.backgroundColor = .clear
+        let press = UILongPressGestureRecognizer(target: context.coordinator, action: #selector(Coordinator.pressed))
+        press.minimumPressDuration = 0.3
+        v.addGestureRecognizer(press)
+        v.addGestureRecognizer(UITapGestureRecognizer(target: context.coordinator, action: #selector(Coordinator.tapped)))
+        return v
+    }
+
+    func updateUIView(_ v: UIView, context: Context) {
+        context.coordinator.tap = tap
+        context.coordinator.hold = hold
+    }
+
+    final class Coordinator: NSObject {
+        var tap: (() -> Void)?
+        var hold: ((Bool) -> Void)?
+        @objc func tapped() { tap?() }
+        @objc func pressed(_ g: UILongPressGestureRecognizer) {
+            switch g.state {
+            case .began: hold?(true)
+            case .ended, .cancelled, .failed: hold?(false)
+            default: break
+            }
+        }
+    }
 }
