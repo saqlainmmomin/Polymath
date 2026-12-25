@@ -83,7 +83,7 @@ private struct InterestsStep: View {
                         .accessibilityLabel("Back")
                     Text("Tell us your interests, \(name.trimmingCharacters(in: .whitespaces))").font(.system(size: 24, weight: .medium, design: .rounded)).foregroundStyle(title)
                         .fixedSize(horizontal: false, vertical: true)
-                    Text("Pick up to \(maximum) topics. We'll fill your feed with them.").font(.system(size: 16, design: .rounded)).foregroundStyle(body2)
+                    Text("Pick up to \(maximum) subjects you're curious about.").font(.system(size: 16, design: .rounded)).foregroundStyle(body2)
                         .lineSpacing(3).fixedSize(horizontal: false, vertical: true)
                 }
                 LazyVGrid(columns: [GridItem(.flexible(), spacing: 12), GridItem(.flexible(), spacing: 12)], spacing: 12) {

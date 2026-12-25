@@ -112,7 +112,8 @@
      ],
      "size": 38,
      "word": "none",
-     "onpicture": true
+     "onpicture": true,
+     "stroke": "ink"
     },
     {
      "label": "SKIN",
@@ -271,8 +272,7 @@
       "w": 180,
       "d": 80,
       "hair": 0
-     },
-     "word": "Water"
+     }
     },
     {
      "id": "drop",
@@ -283,8 +283,7 @@
      ],
      "params": {
       "s": 11
-     },
-     "word": "Water"
+     }
     },
     {
      "id": "puddle",

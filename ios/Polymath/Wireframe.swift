@@ -286,8 +286,8 @@ struct SeasonsWFSteps: View {
         var eq = Path(); eq.move(to: pt(ctr.x - r, ctr.y + 4)); eq.addLine(to: pt(ctr.x + r, ctr.y - 4))
         WF.draw(&c, eq, p: k, width: WF.fine, alpha: 0.7, dash: [2, 2])
         WF.dot(&c, pt(ctr.x - 12, ctr.y - 22), alpha: k); WF.dot(&c, pt(ctr.x + 14, ctr.y + 22), alpha: k)
-        WF.label(&c, "canada · winter", anchor: pt(ctr.x - 12, ctr.y - 22), length: 52, left: true, p: BP.pr(t, 2.5, 2.9))
-        WF.label(&c, "australia · summer", anchor: pt(ctr.x + 14, ctr.y + 22), length: 40, p: BP.pr(t, 2.7, 3.1))
+        WF.label(&c, "canada · winter", anchor: pt(ctr.x - 12, ctr.y - 22), length: 44, left: true, p: BP.pr(t, 2.5, 2.9))
+        WF.label(&c, "australia · summer", anchor: pt(ctr.x + 14, ctr.y + 22), length: 26, p: BP.pr(t, 2.7, 3.1))
     }
 }
 
@@ -338,11 +338,12 @@ struct SeasonsWFLean: View {
         WF.text(&c, "23°", at: CGPoint(x: j.x + 12, y: j.y - er - 22), anchor: .leading, alpha: BP.pr(t, 1.0, 1.3))
 
         let d = cam.p(R, er, 0)
-        WF.text(&c, "june", at: CGPoint(x: j.x, y: j.y + er + 16), alpha: BP.pr(t, 0.8, 1.2))
-        WF.text(&c, "north leans in", at: CGPoint(x: j.x, y: j.y + er + 28), size: 8.5, alpha: BP.pr(t, 0.9, 1.3) * 0.7)
+        // the words sit below the path, so it never runs through them
+        WF.text(&c, "june", at: CGPoint(x: j.x, y: j.y + er + 39), alpha: BP.pr(t, 0.8, 1.2))
+        WF.text(&c, "north leans in", at: CGPoint(x: j.x, y: j.y + er + 51), size: 8.5, alpha: BP.pr(t, 0.9, 1.3) * 0.7)
         let dk = BP.pr(t, 3.1, 3.5)
-        WF.text(&c, "december", at: CGPoint(x: d.x, y: d.y + er + 16), alpha: dk)
-        WF.text(&c, "north leans away", at: CGPoint(x: d.x - 8, y: d.y + er + 28), size: 8.5, alpha: dk * 0.7)
+        WF.text(&c, "december", at: CGPoint(x: d.x, y: d.y + er + 39), alpha: dk)
+        WF.text(&c, "north leans away", at: CGPoint(x: d.x - 8, y: d.y + er + 51), size: 8.5, alpha: dk * 0.7)
     }
 }
 
@@ -398,7 +399,7 @@ struct SeasonsWFTorch: View {
         }
 
         // RIGHT: the same torch tilting; its rays spread into a long patch that pales as it spreads
-        let tilt = 0.85 * BP.eio(BP.pr(t, 1.5, 2.6)) * (1 - 0.06 * sin(clock * 0.8))
+        let tilt = 0.85 * BP.eio(BP.pr(t, 1.5, 2.6)) * (1 - 0.03 * (1 + sin(clock * 0.8)))      // sways inward only, so the patch never leaves the table
         let tr = pt(170, 120)      // lower and further left, so the spread patch stays on the table
         torch(&c, tip: tr, a: tilt, p: on)      // body up and to the left, so it shines down and to the right
         let h = top - tr.y

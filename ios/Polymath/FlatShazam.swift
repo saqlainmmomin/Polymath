@@ -285,7 +285,8 @@ struct ShazamListen: View {
 
         // leader labels, in open space: CHATTER points at whichever left-table bubble is up, MUSIC at the right speaker
         let wl = vL2 / max(0.001, vL1 + vL2), tl1 = BP.pt(l1.x, l1.y - 80), tl2 = BP.pt(l2.x, l2.y - 80)
-        bpLeader(&c, anchor: BP.mixp(tl1, tl2, wl), elbow: BP.pt(114, 97), tail: -1, text: "CHATTER", ink: BP.Hue.ice, p: BP.pr(t, 1.0, 1.5))
+        let first = wl < 0.5      // the words stay put; the line comes from their near side, so it never crosses them
+        bpLeader(&c, anchor: first ? BP.pt(tl1.x - 10, tl1.y) : tl2, elbow: BP.pt(first ? 55.7 : 112, 90), tail: first ? 0 : -0.01, text: "CHATTER", ink: BP.Hue.ice, p: BP.pr(t, 1.0, 1.5))
         bpLeader(&c, anchor: iso.p(10.95, 0.35, 8.2), elbow: BP.pt(300, 58), tail: -10, text: "MUSIC", ink: BP.Hue.mustard, p: BP.pr(t, 1.1, 1.6))
     }
 }
@@ -415,8 +416,9 @@ struct ShazamPair: View {
             let b = at(k), len = hypot(b.x - a.x, b.y - a.y), ux = (b.x - a.x) / len, uy = (b.y - a.y) / len
             let from = BP.pt(a.x + ux * 7, a.y + uy * 7), to = BP.pt(b.x - ux * 7, b.y - uy * 7)
             let isPick = k == chosen
-            bpDimension(&c, from: from, to: to, tick: BP.pt(-uy * 3.5, ux * 3.5), text: isPick ? "A PAIR" : "", labelWidth: isPick ? 44 : 0,
-                        ink: isPick ? pal.accent : ink, p: BP.eio(BP.pr(t, 1.3 + 0.3 * Double(n), 1.7 + 0.3 * Double(n))))
+            let grow = BP.eio(BP.pr(t, 1.3 + 0.3 * Double(n), 1.7 + 0.3 * Double(n)))
+            bpDimension(&c, from: from, to: to, tick: BP.pt(-uy * 3.5, ux * 3.5), text: "", labelWidth: 0, ink: isPick ? pal.accent : ink, p: grow)
+            if isPick { bpText(&c, "A PAIR", BP.pt(b.x + 10, b.y), ink: pal.accent, alpha: BP.pr(grow, 0.8, 1), anchor: .leading) }
         }
         // the gap of the picked pair: along the time axis
         let b = at(chosen), pg = BP.pr(t, 1.9, 2.4)
@@ -542,8 +544,8 @@ struct ShazamIndex: View {
             let q = BP.eout(BP.pr(t, 2.2 + 0.15 * Double(i), 2.6 + 0.15 * Double(i))), y = panel.minY + 16 + 32 * Double(i) + (1 - q) * 14
             var l = Path(); l.move(to: BP.pt(gs.x + 16, gs.y - 2)); l.addLine(to: BP.pt(204, panel.minY + 16 + 32 * Double(i)))
             bpTrace(&c, l, p: BP.pr(t, 2.3 + 0.1 * Double(i), 2.8 + 0.1 * Double(i)), color: BP.Hue.ice, width: BP.hair)
-            bpCode(&c, BP.pt(218, y), width: 18, a: [-0.1, 0.1, 0.0][i], b: [0.08, -0.08, 0.1][i], r: 2.2, color: pal.accent, alpha: q)
-            bpText(&c, s, BP.pt(236, y), ink: BP.Hue.ice, alpha: q, anchor: .leading)
+            bpCode(&c, BP.pt(216.5, y), width: 18, a: [-0.1, 0.1, 0.0][i], b: [0.08, -0.08, 0.1][i], r: 2.2, color: pal.accent, alpha: q)
+            bpText(&c, s, BP.pt(231, y), ink: BP.Hue.ice, alpha: q, anchor: .leading)
         }
         let pm = BP.pr(t, 2.6, 3.0)      // under the times column, clear of the drawer
         bpText(&c, "THE MOMENT", BP.pt(panel.maxX, 204), ink: ink, alpha: pm, anchor: .trailing)

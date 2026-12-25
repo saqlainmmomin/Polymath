@@ -13,8 +13,8 @@
         {"id": "drop", "part": "tear", "at": [282, 34], "params": {"size": 9}, "hidden": true},
         {"id": "bead", "part": "bead", "at": [282, 127.3], "params": {"w": 8, "h": 13, "hard": 0}, "hidden": true},
         {"id": "watch", "part": "stopwatch", "at": [318, 52], "params": {"seconds": 0, "readout": 0}},
-        {"label": "IN THE TUBE\nRUNNY FOR MONTHS", "anchor": [96, 146], "at": [80, 268], "align": "center", "word": "runny"},
-        {"label": "ON YOUR FINGER\nHARD IN SECONDS", "anchor": [270, 192], "at": [276, 268], "align": "center", "word": "finger"}
+        {"label": "IN THE TUBE\nRUNNY FOR MONTHS", "anchor": [96, 146], "at": [80, 224], "align": "center", "word": "runny"},
+        {"label": "ON YOUR FINGER\nHARD IN SECONDS", "anchor": [270, 192], "at": [276, 220], "align": "center", "word": "finger"}
       ],
       "moves": [
         {"move": "cal", "prop": "page", "to": 3, "word": "runny", "dur": 1.2, "ease": "linear"},
@@ -107,9 +107,9 @@
           {"id": "bead", "part": "bead", "at": [200, 170], "params": {"w": 14, "h": 22, "hard": 0, "fromBottom": 1}, "hidden": true}
         ]},
         {"circle": [196, 148, 96], "width": 1.85},
-        {"label": "SKIN", "anchor": [262, 222], "at": [290, 268], "align": "center", "word": "skin"},
-        {"label": "WATER FILM", "anchor": [128, 170], "at": [66, 268], "align": "center", "word": "film"},
-        {"label": "GLUE", "anchor": [200, 160], "at": [184, 280], "align": "center", "word": "glue"}
+        {"label": "SKIN", "anchor": [262, 222], "at": [268, 262], "align": "center", "word": "skin"},
+        {"label": "WATER FILM", "anchor": [128, 170], "at": [66, 262], "align": "center", "word": "film"},
+        {"label": "GLUE", "anchor": [200, 160], "at": [190, 262], "align": "center", "word": "glue"}
       ],
       "moves": [
         {"move": "drop", "prop": "opacity", "to": 1, "word": "superglue", "dur": 0.05},

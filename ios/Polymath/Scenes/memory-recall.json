@@ -1911,15 +1911,13 @@
       72,
       8
      ],
-     "fill": "skin",
-     "word": "video"
+     "fill": "skin"
     },
     {
      "id": "road",
      "path": "M114 70 L230 70",
      "stroke": "ink",
-     "width": 1.6,
-     "word": "video"
+     "width": 1.6
     },
     {
      "id": "carA",
@@ -1955,8 +1953,7 @@
       128,
       64
      ],
-     "scale": 0.6,
-     "word": "video"
+     "scale": 0.6
     },
     {
      "id": "carB",
@@ -1993,7 +1990,6 @@
       64
      ],
      "scale": 0.6,
-     "word": "video",
      "mirror": true
     },
     {

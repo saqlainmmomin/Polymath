@@ -32,16 +32,16 @@
       "card": 1,
       "label": "A line drawing: your two cards at the bottom turn over, two kings. Above them, five cards turn face up in a row, first three, then one, then one more. Then your best five cards light up yellow: three kings and two sevens. Labels: your two, everyone's, your hand.",
       "elements": [
-        {"id": "s0", "part": "playingCard", "at": [103, 112], "params": {"rank": 13, "suit": 2, "up": 0, "lit": 0}, "word": "five"},
-        {"id": "s1", "part": "playingCard", "at": [137, 112], "params": {"rank": 7, "suit": 3, "up": 0, "lit": 0}, "word": "five"},
-        {"id": "s2", "part": "playingCard", "at": [171, 112], "params": {"rank": 7, "suit": 1, "up": 0, "lit": 0}, "word": "five"},
-        {"id": "s3", "part": "playingCard", "at": [205, 112], "params": {"rank": 2, "suit": 0, "up": 0, "lit": 0}, "word": "five"},
-        {"id": "s4", "part": "playingCard", "at": [239, 112], "params": {"rank": 9, "suit": 2, "up": 0, "lit": 0}, "word": "five"},
-        {"id": "m0", "part": "playingCard", "at": [154, 196], "params": {"rank": 13, "suit": 1, "up": 0, "lit": 0}},
-        {"id": "m1", "part": "playingCard", "at": [188, 196], "params": {"rank": 13, "suit": 0, "up": 0, "lit": 0}},
-        {"label": "YOUR TWO", "anchor": [171, 218], "at": [110, 268], "align": "center", "word": "two"},
-        {"label": "EVERYONE'S", "anchor": [171, 91], "at": [228, 50], "align": "leading", "word": "everyone"},
-        {"label": "YOUR HAND", "anchor": [171, 133], "at": [250, 268], "align": "center", "word": "hand"}
+        {"id": "s0", "part": "playingCard", "at": [71, 94], "params": {"rank": 13, "suit": 2, "up": 0, "lit": 0}, "word": "five", "scale": 1.45},
+        {"id": "s1", "part": "playingCard", "at": [121, 94], "params": {"rank": 7, "suit": 3, "up": 0, "lit": 0}, "word": "five", "scale": 1.45},
+        {"id": "s2", "part": "playingCard", "at": [171, 94], "params": {"rank": 7, "suit": 1, "up": 0, "lit": 0}, "word": "five", "scale": 1.45},
+        {"id": "s3", "part": "playingCard", "at": [221, 94], "params": {"rank": 2, "suit": 0, "up": 0, "lit": 0}, "word": "five", "scale": 1.45},
+        {"id": "s4", "part": "playingCard", "at": [271, 94], "params": {"rank": 9, "suit": 2, "up": 0, "lit": 0}, "word": "five", "scale": 1.45},
+        {"id": "m0", "part": "playingCard", "at": [146, 192], "params": {"rank": 13, "suit": 1, "up": 0, "lit": 0}, "scale": 1.45},
+        {"id": "m1", "part": "playingCard", "at": [196, 192], "params": {"rank": 13, "suit": 0, "up": 0, "lit": 0}, "scale": 1.45},
+        {"label": "YOUR TWO", "anchor": [171, 222], "at": [110, 262], "align": "center", "word": "two"},
+        {"label": "EVERYONE'S", "anchor": [171, 64], "at": [228, 28], "align": "leading", "word": "everyone"},
+        {"label": "YOUR HAND", "anchor": [186, 122], "at": [252, 160], "align": "leading", "word": "hand"}
       ],
       "moves": [
         {"move": "s0", "prop": "up", "to": 1, "word": "first"},

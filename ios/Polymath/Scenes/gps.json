@@ -415,8 +415,8 @@
     {
      "label": "TIME SENT",
      "anchor": [
-      172,
-      100
+      166,
+      112
      ],
      "at": [
       128,
@@ -523,8 +523,8 @@
       {
        "label": "SATELLITE",
        "anchor": [
-        56,
-        86
+        62,
+        74
        ],
        "at": [
         28,
@@ -1378,7 +1378,7 @@
      "label": "FOURTH\nSATELLITE",
      "anchor": [
       282,
-      112
+      100
      ],
      "at": [
       262,

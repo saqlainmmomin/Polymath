@@ -795,8 +795,7 @@
       "beach": 1,
       "beachAt": 90,
       "spin": 0
-     },
-     "word": "Earth"
+     }
     },
     {
      "id": "moon",
@@ -808,8 +807,7 @@
      "params": {
       "r": 22,
       "spin": 0.4
-     },
-     "word": "Earth"
+     }
     },
     {
      "label": "MOON",

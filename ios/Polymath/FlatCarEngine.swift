@@ -326,7 +326,7 @@ struct CarStart: View {
 
         // labels
         bpLeader(&c, anchor: BP.pt(150, 101), elbow: BP.pt(150, 62), tail: 0, text: "ENGINE", ink: ink, p: BP.pr(t, 0.1, 0.55))
-        bpLeader(&c, anchor: BP.pt(52, motor.y - 20), elbow: BP.pt(30, 126), tail: 0, text: "ELECTRIC\nMOTOR", ink: acc, p: BP.pr(t, 0.15, 0.6))
+        bpLeader(&c, anchor: BP.pt(46, motor.y - 13), elbow: BP.pt(46, 126), tail: 0, text: "ELECTRIC\nMOTOR", ink: acc, p: BP.pr(t, 0.15, 0.6))
         bpLeader(&c, anchor: BP.pt(253, 139), elbow: BP.pt(253, 86), tail: 0, text: "START", ink: BP.Hue.ice, p: BP.pr(t, 0.2, 0.65))
         bpLeader(&c, anchor: BP.pt(150, geo.p(0, CE.base).y), elbow: BP.pt(150, 250), tail: 0, text: "RUNS BY ITSELF", ink: ink, p: BP.pr(t, 2.0, 2.6))
     }
@@ -398,7 +398,7 @@ struct CarPiston: View {
         bpLeader(&c, anchor: pistonAt, elbow: BP.pt(104, 106), tail: -4, text: "PISTON", ink: acc, p: BP.pr(t, 0.3, 0.8))
         bpLeader(&c, anchor: rodMid, elbow: BP.pt(104, 138), tail: -4, text: "ROD", ink: ink, p: BP.pr(t, 0.4, 0.9))
         bpLeader(&c, anchor: armMid, elbow: BP.pt(104, 174), tail: -4, text: "BENT SHAFT", ink: ink, p: BP.pr(t, 0.5, 1.0))
-        bpLeader(&c, anchor: BP.pt(ctr.x - 8, ctr.y + 18), elbow: BP.pt(222, 216), tail: 0, text: "BIKE PEDAL", ink: BP.Hue.pistachio, p: BP.pr(t, 0.6, 1.1))
+        bpLeader(&c, anchor: BP.pt(ctr.x - 8, ctr.y + 13.9), elbow: BP.pt(222, 216), tail: 0, text: "BIKE PEDAL", ink: BP.Hue.pistachio, p: BP.pr(t, 0.6, 1.1))
     }
 }
 

@@ -2291,9 +2291,7 @@
       171,
       28
      ],
-     "size": 17,
-     "word": "classic",
-     "hidden": true
+     "size": 17
     },
     {
      "id": "c1",
@@ -2338,8 +2336,7 @@
       "col": 0,
       "upto": 1,
       "phase": 0
-     },
-     "hidden": true
+     }
     },
     {
      "id": "l0",
@@ -2348,9 +2345,7 @@
       171,
       150
      ],
-     "size": 17,
-     "word": "low",
-     "hidden": true
+     "size": 17
     },
     {
      "id": "l1",
@@ -2547,10 +2542,10 @@
    ],
    "moves": [
     {
-     "move": "c0",
+     "move": "wci",
      "prop": "opacity",
-     "to": 1,
-     "word": "classic",
+     "to": 0,
+     "word": "streams",
      "dur": 0.3
     },
     {
@@ -2572,13 +2567,6 @@
      "prop": "opacity",
      "to": 1,
      "word": "headphones",
-     "dur": 0.3
-    },
-    {
-     "move": "l0",
-     "prop": "opacity",
-     "to": 1,
-     "word": "low",
      "dur": 0.3
     },
     {

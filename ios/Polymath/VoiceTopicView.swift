@@ -111,6 +111,7 @@ struct Narration: Decodable {
 
 struct VoiceTopicView: View {
     @Environment(Store.self) private var store
+    @Environment(Shelf.self) private var shelf
     let topic: Topic
     let narration: Narration
     let isCurrent: Bool
@@ -224,23 +225,39 @@ struct VoiceTopicView: View {
             HStack(spacing: 18) {
                 Button { togglePlay() } label: {
                     Image(systemName: playing ? "pause.fill" : (player?.finished ?? false) ? "arrow.counterclockwise" : "play.fill")
-                        .font(.system(size: 20, weight: .semibold)).frame(width: 32, height: 36)
+                        .font(.system(size: 20, weight: .semibold)).frame(width: 32, height: 36).contentShape(Rectangle())
                 }
                 .accessibilityLabel(playing ? "Pause" : "Play")
                 Text("-" + clock(max(0, total - t))).font(.system(size: 15, weight: .medium).monospacedDigit()).foregroundStyle(S.text2)
                 Spacer()
+                shelfButton("heart", on: shelf.liked.contains(topic.id), tint: Color(hex: 0xF43F5E), label: "Like") { shelf.toggleLike(topic.id) }
+                shelfButton("bookmark", on: shelf.saved.contains(topic.id), tint: S.text, label: "Save") { shelf.toggleSave(topic.id) }
                 Button { player?.nextRate() } label: {
-                    Text(rateLabel).font(.system(size: 17, weight: .semibold)).frame(minWidth: 36, minHeight: 36)
+                    Text(rateLabel).font(.system(size: 17, weight: .semibold)).frame(minWidth: 36, minHeight: 36).contentShape(Rectangle())
                 }
                 .accessibilityLabel("Speed \(rateLabel)")
                 Button { player?.muted.toggle() } label: {
                     Image(systemName: (player?.muted ?? false) ? "speaker.slash" : "speaker.wave.2")
-                        .font(.system(size: 18, weight: .medium)).frame(width: 36, height: 36)
+                        .font(.system(size: 18, weight: .medium)).frame(width: 36, height: 36).contentShape(Rectangle())
                 }
                 .accessibilityLabel((player?.muted ?? false) ? "Unmute" : "Mute")
             }
             .buttonStyle(.plain).foregroundStyle(S.text)
         }
+    }
+
+    /// Like and save, drawn like the other player buttons; filled when on.
+    private func shelfButton(_ symbol: String, on: Bool, tint: Color, label: String, action: @escaping () -> Void) -> some View {
+        Button {
+            UIImpactFeedbackGenerator(style: .light).impactOccurred()
+            action()
+        } label: {
+            Image(systemName: on ? symbol + ".fill" : symbol)
+                .font(.system(size: 18, weight: .medium)).foregroundStyle(on ? tint : S.text).frame(width: 36, height: 36)
+                .contentShape(Rectangle())   // the whole square takes the tap, not just the icon
+        }
+        .accessibilityLabel(label)
+        .accessibilityAddTraits(on ? .isSelected : [])
     }
 
     private var rateLabel: String {

@@ -75,7 +75,7 @@ struct PayDRTap: View {
 
         DR.label(&c, "CARD READER", anchor: pt(term.x + 71, 176), at: pt(250, 204), align: .center, p: BP.pr(u, 0.5, 1.0))
         DR.label(&c, "MESSAGE", anchor: pt(m3.x, m3.y - 13), at: pt(262, 22), align: .leading, p: BP.pr(u, 2.9, 3.3))
-        DR.label(&c, "CAN THIS CARD PAY?", anchor: pt(m3.x, m3.y + 13), at: pt(224, 98), align: .leading, p: BP.pr(u, 3.8, 4.3))
+        DR.label(&c, "CAN THIS CARD PAY?", anchor: pt(m3.x, m3.y + 13), at: pt(267, 106), align: .center, p: BP.pr(u, 3.8, 4.3))
     }
 }
 
@@ -191,7 +191,7 @@ struct PayDRPromise: View {
 
         DR.label(&c, "YOUR BANK", anchor: pt(bankX - 14, base - 54), at: pt(258, 56), align: .leading, p: BP.pr(u, 0.4, 1.0))
         DR.label(&c, "WHAT YOU CAN SPEND", anchor: pt(250, 184), at: pt(268, 214), align: .center, p: BP.pr(u, 2.2, 2.8))
-        DR.label(&c, "YOUR BANK'S YES", anchor: pt(at.x, base - 48), at: pt(142, 80), align: .leading, p: BP.pr(u, 4.6, 5.2))
+        DR.label(&c, "YOUR BANK'S YES", anchor: pt(at.x, base - 48), at: pt(200, 80), align: .trailing, p: BP.pr(u, 4.6, 5.2))
         DR.label(&c, "THE SHOP", anchor: pt(shopX, base + 3), at: pt(shopX, 190), align: .center, p: BP.pr(u, 3.8, 4.4))
     }
 }
@@ -261,8 +261,9 @@ struct PayDRTotals: View {
             DR.slip(&c, at: pt(BP.mix(bx, targets[i], e), pileY - 6 + 36 * BP.eio(BP.pr(u, 9.6, 10.2))), big: true, set: m, alpha: ta)
         }
 
-        DR.label(&c, "MANY PAYMENTS", anchor: pt(banks[1], pileY - 10), at: pt(228, 36), align: .leading, p: BP.pr(u, 0.3, 1.0))
-        DR.label(&c, "TOTALS", anchor: pt(banks[0] - 8, pileY - 14), at: pt(150, 40), align: .leading, p: BP.pr(u, 2.6, 3.2))
+        DR.label(&c, "MANY PAYMENTS", anchor: pt(banks[1], pileY - 10), at: pt(292, 36), align: .trailing, p: min(BP.pr(u, 0.3, 1.0), 1 - BP.pr(u, 2.6, 3.0)))   // leaves with its slips
+        let total = pt(BP.mix(banks[0], targets[0], e) - 8, pileY - 14 + 36 * BP.eio(BP.pr(u, 9.6, 10.2)))       // rides with the first total
+        DR.label(&c, "TOTALS", anchor: total, at: pt(total.x - 35, total.y - 16), align: .trailing, p: BP.pr(u, 2.6, 3.2))
         DR.label(&c, "A FEW WORKING DAYS", anchor: pt(194, cal.maxY + 2), at: pt(190, 246), align: .center, p: BP.pr(u, 4.2, 4.9))
         DR.label(&c, "THE SHOP", anchor: pt(shopX, base + 3), at: pt(shopX + 6, 188), align: .center, p: BP.pr(u, 3.4, 4.0))
     }

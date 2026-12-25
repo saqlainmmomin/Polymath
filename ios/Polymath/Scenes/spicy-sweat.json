@@ -21,14 +21,12 @@
     {
      "id": "pod",
      "path": "M40 84 C66 72 100 90 112 128 C96 114 72 104 44 108 C32 100 32 90 40 84 Z",
-     "fill": "salmon",
-     "word": "chili"
+     "fill": "salmon"
     },
     {
      "id": "stem",
      "path": "M40 84 C34 78 30 72 34 66 L44 70 C44 76 44 80 46 84 Z",
-     "fill": "lime",
-     "word": "chili"
+     "fill": "lime"
     },
     {
      "id": "d0",

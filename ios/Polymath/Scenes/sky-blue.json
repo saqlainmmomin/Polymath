@@ -1054,32 +1054,58 @@
      "delay": 0.8
     },
     {
-     "label": "BLUE SCATTERED\nOFF",
-     "anchor": [
-      100,
-      178
-     ],
-     "at": [
-      60,
-      238
-     ],
-     "align": "center",
      "word": "scattered",
-     "onpicture": true
+     "group": [
+      {
+       "text": "BLUE SCATTERED\nOFF",
+       "at": [
+        60,
+        238
+       ],
+       "size": 17,
+       "stroke": "ink",
+       "onpicture": true
+      },
+      {
+       "path": "M84 222 L130 180",
+       "width": 1.6
+      },
+      {
+       "circle": [
+        130,
+        180,
+        2.2
+       ],
+       "fill": "ink"
+      }
+     ]
     },
     {
-     "label": "RED AND\nORANGE",
-     "anchor": [
-      150,
-      182
-     ],
-     "at": [
-      172,
-      232
-     ],
-     "align": "center",
      "word": "Red",
-     "onpicture": true
+     "group": [
+      {
+       "text": "RED AND\nORANGE",
+       "at": [
+        172,
+        232
+       ],
+       "size": 17,
+       "stroke": "ink",
+       "onpicture": true
+      },
+      {
+       "path": "M172 216 L150 182",
+       "width": 1.6
+      },
+      {
+       "circle": [
+        150,
+        182,
+        2.2
+       ],
+       "fill": "ink"
+      }
+     ]
     },
     {
      "part": "scatter",

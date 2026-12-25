@@ -61,7 +61,7 @@ struct BirthDRRoom: View {
         for (f, s) in [(0.0, "0"), (0.5, "50"), (1.0, "100")] {
             let q = onDial(f, radius - 28)
             var tg = c; tg.opacity = BP.pr(u, 0.4, 0.9)
-            tg.draw(tg.resolve(Text(s).font(.system(size: 8, weight: .semibold, design: .rounded)).foregroundColor(DR.ink.opacity(0.7))), at: pt(q.x, q.y + (f == 0.5 ? 2 : -1)), anchor: .center)
+            tg.draw(tg.resolve(Text(s).font(.system(size: 8, weight: .semibold, design: .rounded)).foregroundColor(DR.ink.opacity(0.7))), at: pt(q.x - (f == 0.5 ? 10 : 0), q.y + (f == 0.5 ? 2 : -8)), anchor: .center)
         }
 
         // the needle: a low guess, a swing up to 50%, a hold
@@ -90,8 +90,8 @@ struct BirthDRRoom: View {
             DR.person(&c, x: x, feet: row == 0 ? 224 : 254, s: 0.5, variant: (i * 7 + row) % 3 == 0 ? 1 : 0, on: d, alpha: d)
         }
 
-        DR.label(&c, "23 PEOPLE", anchor: pt(66, 214), at: pt(24, 176), align: .leading, p: BP.pr(u, 0.3, 0.9))
-        DR.label(&c, "CHANCE", anchor: pt(centre.x + 40, centre.y - 22), at: pt(250, 172), align: .leading, p: BP.pr(u, 0.2, 0.8))
+        DR.label(&c, "23 PEOPLE", anchor: pt(66, 214), at: pt(84, 174), align: .trailing, p: BP.pr(u, 0.3, 0.9))
+        DR.label(&c, "CHANCE", anchor: onDial(0.9, radius + 1), at: pt(250, 172), align: .leading, p: BP.pr(u, 0.2, 0.8))
         DR.label(&c, "ABOUT 50%", anchor: onDial(0.5, radius + 1), at: pt(centre.x + 34, 40), align: .leading, p: BP.pr(u, 1.8, 2.4))
     }
 }
@@ -172,7 +172,7 @@ struct BirthDRYours: View {
 
         // you, with a gold hat
         DR.person(&c, x: 62, feet: 140, s: 1.0, variant: 0, gold: true, on: on, alpha: on)
-        DR.label(&c, "YOU", anchor: pt(62, 78), at: pt(62, 46), align: .center, p: BP.pr(u, 0.2, 0.7))
+        DR.label(&c, "YOU", anchor: pt(62, 78), at: pt(72, 52), align: .leading, p: BP.pr(u, 0.2, 0.7))
         word(&c, "LESS THAN 6%", pt(62, 176), size: 10, alpha: BP.pr(u, 3.6, 4.3), anchor: .center, tracking: 0.6)
 
         // the 22 strangers, each sending a birthday to the calendar
@@ -274,8 +274,8 @@ struct BirthDRPairs: View {
         word(&c, "\(count)", pt(centre.x, centre.y - 6), size: 24, alpha: on, anchor: .center, tracking: 0)
         word(&c, "HANDSHAKES", pt(centre.x, centre.y + 14), size: 8.5, alpha: BP.pr(u, 1.2, 1.7), anchor: .center, tracking: 0.6)
 
-        DR.label(&c, "23 PEOPLE", anchor: pt(112, 78), at: pt(36, 44), align: .leading, p: BP.pr(u, 0.3, 0.9))
-        DR.label(&c, "22 INCLUDE YOU", anchor: pt(164, 254), at: pt(60, 288), align: .leading, p: BP.pr(u, 3.0, 3.5))
+        DR.label(&c, "23 PEOPLE", anchor: pt(112, 78), at: pt(96, 44), align: .trailing, p: BP.pr(u, 0.3, 0.9))
+        DR.label(&c, "22 INCLUDE YOU", anchor: pt(164, 254), at: pt(146, 284), align: .trailing, p: BP.pr(u, 3.0, 3.5))
     }
 }
 
@@ -379,7 +379,7 @@ struct BirthDRRooms: View {
         var half = Path(); half.move(to: pt(bar.midX, bar.minY - 3)); half.addLine(to: pt(bar.midX, bar.maxY + 3))
         bg.stroke(half, with: .color(DR.ink), style: StrokeStyle(lineWidth: DR.hair, dash: [2, 2]))
         word(&c, "ABOUT 50%", pt(200, 273.5), size: 9, alpha: BP.pr(u, 3.1, 3.7), tracking: 0.6)
-        DR.label(&c, "253 PAIRS", anchor: pt(61, 54), at: pt(52, 30), align: .leading, p: BP.pr(u, 0.0, 0.3))
+        DR.label(&c, "253 PAIRS", anchor: pt(52, 54), at: pt(52, 30), align: .leading, p: BP.pr(u, 0.0, 0.3))
     }
 }
 

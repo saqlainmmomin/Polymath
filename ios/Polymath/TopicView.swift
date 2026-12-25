@@ -143,9 +143,9 @@ struct Logo: View {
 struct NativeGlass: ViewModifier {
     func body(content: Content) -> some View {
         if #available(iOS 26, *) {
-            content.buttonStyle(.plain).glassEffect(.regular.interactive(), in: .circle)   // the effect, not .glass style, so the circle stays exactly its frame size
+            content.buttonStyle(.plain).contentShape(Circle()).glassEffect(.regular.interactive(), in: .circle)   // the effect, not .glass style, so the circle stays exactly its frame size
         } else {
-            content.buttonStyle(.plain).glass()
+            content.buttonStyle(.plain).contentShape(Circle()).glass()
         }
     }
 }
